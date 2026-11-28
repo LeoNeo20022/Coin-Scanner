@@ -2765,6 +2765,42 @@
    "age_hours": 21.35,
    "checks": {},
    "done": false
+  },
+  "6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j": {
+   "mint": "6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j",
+   "symbol": "KarenBench",
+   "pair": "8evpnVy7ZSXzq3NfvR7ny75b4wscsVraTQAQBVMEj1WA",
+   "dex": "pumpswap",
+   "rejected_at": "2026-11-28T22:00:34+00:00",
+   "rejected_ts": 1795903234,
+   "stage": "market",
+   "reason": "too_new",
+   "reason_key": "market:too_new",
+   "sources": "token-profiles",
+   "price_usd": 0.0001839,
+   "mcap_usd": 183908,
+   "liquidity_usd": 38133.79,
+   "age_hours": 0.62,
+   "checks": {},
+   "done": false
+  },
+  "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump": {
+   "mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
+   "symbol": "MoonGirl",
+   "pair": "Atej7FWJKe3WMjpAse61xjSaGd2HiSttLDGf6ZrvmpkR",
+   "dex": "pumpswap",
+   "rejected_at": "2026-11-28T22:00:34+00:00",
+   "rejected_ts": 1795903234,
+   "stage": "market",
+   "reason": "volume_h1_low",
+   "reason_key": "market:volume_h1_low",
+   "sources": "token-boosts,token-boosts/top",
+   "price_usd": 5.094e-05,
+   "mcap_usd": 50858,
+   "liquidity_usd": 26744.03,
+   "age_hours": 5.36,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -3073,7 +3109,7 @@
    }
   },
   "2026-11-28": {
-   "total": 21,
+   "total": 23,
    "hours": {
     "00": 3,
     "00|market:pumpfun_bonding_curve": 1,
@@ -3097,16 +3133,20 @@
     "21": 3,
     "21|market:mcap_too_low": 1,
     "21|market:pumpfun_bonding_curve": 1,
-    "21|market:liquidity_low": 1
+    "21|market:liquidity_low": 1,
+    "22": 2,
+    "22|market:too_new": 1,
+    "22|market:volume_h1_low": 1
    },
    "reasons": {
     "market:pumpfun_bonding_curve": 6,
     "market:mcap_too_low": 6,
     "market:liquidity_low": 3,
-    "market:too_new": 2,
+    "market:too_new": 3,
     "rugcheck:insiders": 1,
     "rugcheck:lp_unlocked": 1,
-    "rugcheck:top10": 2
+    "rugcheck:top10": 2,
+    "market:volume_h1_low": 1
    }
   }
  }
