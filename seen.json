@@ -175,10 +175,6 @@
   "market_logged": 1795374820.940913,
   "market_reason": "too_new"
  },
- "FuKY3dk7QmpbDdQRjzbjB3G6PiCuqKNvN4dAWDpwpump": {
-  "judged": 1795374221.058628,
-  "symbol": "OpenIndex"
- },
  "smJ8bHgekWZUwQRvQgAymAvN8kpcxgmnAX3erZybonk": {
   "market_logged": 1795374820.940913,
   "market_reason": "mcap_too_low"
@@ -3066,7 +3062,9 @@
  },
  "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ": {
   "market_logged": 1795978357.599023,
-  "market_reason": "too_new"
+  "market_reason": "too_new",
+  "judged": 1795979254.1407943,
+  "symbol": "GROKTIMUS"
  },
  "FfJJnJ22yzB3SkHqKCmfn6DnAktLB8RXwNmaei4Kpump": {
   "market_logged": 1795978357.599023,
@@ -3119,5 +3117,9 @@
  "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump": {
   "symbol": "GROKTIMUS",
   "judged": 1795978954.2601469
+ },
+ "3NUuDAWptNfL73P9JpjzeWN3kD4kqrHEaZkw6oaupump": {
+  "market_logged": 1795979254.1407943,
+  "market_reason": "pumpfun_bonding_curve"
  }
 }
