@@ -2225,7 +2225,14 @@
    "mcap_usd": 2290.64,
    "liquidity_usd": null,
    "age_hours": 0.33,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-11-30T09:20:06+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "pumpfun_bonding_curve"
+    }
+   },
    "done": false
   },
   "4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump": {
@@ -2243,7 +2250,14 @@
    "mcap_usd": 21724,
    "liquidity_usd": 12381.95,
    "age_hours": 1.0,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-11-30T09:20:06+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump": {
@@ -2261,7 +2275,14 @@
    "mcap_usd": 518120,
    "liquidity_usd": 50805.58,
    "age_hours": 1.96,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-11-30T09:20:06+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": {
@@ -2279,7 +2300,14 @@
    "mcap_usd": 225768,
    "liquidity_usd": 36618.74,
    "age_hours": 3.11,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-11-30T09:20:06+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "lp_unlocked"
+    }
+   },
    "done": false
   },
   "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump": {
@@ -2297,7 +2325,14 @@
    "mcap_usd": 103600,
    "liquidity_usd": 21883.84,
    "age_hours": 4.57,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-11-30T09:20:08+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_low"
+    }
+   },
    "done": false
   },
   "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ": {
@@ -2315,7 +2350,14 @@
    "mcap_usd": 230345,
    "liquidity_usd": 34443.96,
    "age_hours": 27.19,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-11-30T09:20:08+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "volume_h1_low"
+    }
+   },
    "done": false
   },
   "BQmx4aSWbo7izpBxf7uxaC6BMwfUWb8wHrvMNFssFX6G": {
