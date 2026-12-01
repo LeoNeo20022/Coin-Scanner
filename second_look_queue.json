@@ -1974,9 +1974,15 @@
      "would_pass": "0",
      "dead": "1",
      "result": "missing:volume_h1_usd"
+    },
+    "48h": {
+     "time": "2026-12-01T11:16:02+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
     }
    },
-   "done": false
+   "done": true
   },
   "B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk": {
    "mint": "B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk",
@@ -1999,9 +2005,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "liquidity_low"
+    },
+    "48h": {
+     "time": "2026-12-01T11:16:02+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_low"
     }
    },
-   "done": false
+   "done": true
   },
   "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF": {
    "mint": "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF",
@@ -2024,9 +2036,15 @@
      "would_pass": "0",
      "dead": "1",
      "result": "mcap_too_low"
+    },
+    "48h": {
+     "time": "2026-12-01T11:16:02+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "mcap_too_low"
     }
    },
-   "done": false
+   "done": true
   },
   "83N7cHqXe4pTSnDoiTEx7bp9pF26rJ5fFyBFg3E6pump": {
    "mint": "83N7cHqXe4pTSnDoiTEx7bp9pF26rJ5fFyBFg3E6pump",
@@ -2049,9 +2067,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "pumpfun_bonding_curve"
+    },
+    "48h": {
+     "time": "2026-12-01T11:16:02+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "pumpfun_bonding_curve"
     }
    },
-   "done": false
+   "done": true
   },
   "9qXQCUDwgkyQM9yPWeXQVLpaU6ndoMN1JJpz4cqpump": {
    "mint": "9qXQCUDwgkyQM9yPWeXQVLpaU6ndoMN1JJpz4cqpump",
@@ -2074,9 +2098,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "mcap_too_low"
+    },
+    "48h": {
+     "time": "2026-12-01T11:16:02+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_low"
     }
    },
-   "done": false
+   "done": true
   },
   "EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod": {
    "mint": "EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
@@ -2099,9 +2129,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "mcap_too_low"
+    },
+    "48h": {
+     "time": "2026-12-01T11:16:02+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_low"
     }
    },
-   "done": false
+   "done": true
   },
   "F5oW4SQECG2ETA1hvtAfRvr56XfigHbq4SiD6obgpump": {
    "mint": "F5oW4SQECG2ETA1hvtAfRvr56XfigHbq4SiD6obgpump",
@@ -2293,7 +2329,14 @@
    "mcap_usd": 4053.12,
    "liquidity_usd": null,
    "age_hours": 264.17,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-01T11:16:02+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "pumpfun_bonding_curve"
+    }
+   },
    "done": false
   },
   "CMfGCUAbxAQsxJXPYJKK8cyPS91DXUXSajtmRSAfpump": {
@@ -2311,7 +2354,14 @@
    "mcap_usd": 9308,
    "liquidity_usd": 5680.19,
    "age_hours": 0.29,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-01T11:16:02+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_low"
+    }
+   },
    "done": false
   },
   "AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump": {
