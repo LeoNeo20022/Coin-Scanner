@@ -1835,6 +1835,24 @@
    "age_hours": 3.52,
    "checks": {},
    "done": false
+  },
+  "JCHeY54hMRjrzfYnwLorUhpeV9MwhNarzu7H79h8pump": {
+   "mint": "JCHeY54hMRjrzfYnwLorUhpeV9MwhNarzu7H79h8pump",
+   "symbol": "SHORTME",
+   "pair": "3JY71bXv9hZuMrn1xHHx3pgqA5RuKCXF6f29tobwz9vS",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-04T16:17:17+00:00",
+   "rejected_ts": 1796401037,
+   "stage": "grok",
+   "reason": "258% h6 gain with cooling m5 price and volume suggests fading early pump. Buys remain strong but chart looks like exit liquidity.",
+   "reason_key": "grok:skip",
+   "sources": "token-profiles",
+   "price_usd": 0.0002229,
+   "mcap_usd": 222891,
+   "liquidity_usd": 32110.56,
+   "age_hours": 2.65,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2109,7 +2127,7 @@
    }
   },
   "2026-12-04": {
-   "total": 12,
+   "total": 13,
    "hours": {
     "07": 3,
     "07|market:pumpfun_bonding_curve": 1,
@@ -2126,7 +2144,7 @@
     "market:volume_h1_low": 1,
     "rugcheck:insiders": 2,
     "rugcheck:lp_unlocked": 2,
-    "grok:skip": 1,
+    "grok:skip": 2,
     "rugcheck:top10": 1,
     "market:sells_ge_buys_h1": 1
    }
