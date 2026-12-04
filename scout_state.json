@@ -1,5 +1,13 @@
 {
  "watch": {
+  "H9Gwx2hKRb6w6x7eL3Rw4NRXTETunbXJoZKgqKwke7N5": {
+   "t": 1796368958,
+   "src": "gt:new_pools"
+  },
+  "c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump": {
+   "t": 1796368958,
+   "src": "scanner"
+  },
   "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq": {
    "t": 1796368678,
    "src": "gt:trending_pools"
@@ -686,12 +694,20 @@
   "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": 1796368678,
   "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": 1796368678,
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796368678,
-  "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump": 1796368678
+  "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump": 1796368678,
+  "c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump": 1796368958,
+  "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796368958,
+  "Fy3dE3PZJJs1dK2ZrVXeZajNPdeLKE12daHk9YHNGnaW": 1796368958,
+  "AcyacVvTrGgUp2XWPqMCrmzBNdKeuJj3Um1sNnCHLH8d": 1796368958,
+  "AUjM4bZpYBCSzsT4gLJUHfh61PJ4HnJXhCTenc15pump": 1796368958,
+  "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump": 1796368958
  },
  "cool": {
   "pool|AcyacVvTrGgUp2XWPqMCrmzBNdKeuJj3Um1sNnCHLH8d": 1796390278,
   "pool|Fy3dE3PZJJs1dK2ZrVXeZajNPdeLKE12daHk9YHNGnaW": 1796390278,
-  "pool|8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796390278
+  "pool|8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796390278,
+  "pool|AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": 1796390558,
+  "pool|7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796390558
  },
  "decimals": {
   "VFck39CHFLoX74ws4YzioK61TAGe1QTQB3tma7Rpump": 6,
@@ -1001,7 +1017,8 @@
   "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": 6,
   "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": 6,
   "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": 6,
-  "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": 6
+  "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": 6,
+  "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": 6
  },
  "w3_seen": {
   "HmGQsYJyeiWrV6jABUY2Cb3bEmVxwk6LzVxCchsCpump": 1795872000.0,
@@ -1191,7 +1208,8 @@
    "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796078621,
    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": 1796124084,
    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": 1796201857,
-   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": 1796295543
+   "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": 1796295543,
+   "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": 1796368972
   },
   "wait3": {
    "CPZguakzrJSPZDvyB2BY7wdk25eKFwuwtYxSPYHmpump": 1793801074,
@@ -1294,9 +1312,11 @@
    ]
   },
   "2026-12-04": {
-   "pool": 0,
+   "pool": 1,
    "wait3": 0,
-   "pool_slots": []
+   "pool_slots": [
+    "3"
+   ]
   }
  }
 }
