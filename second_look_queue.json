@@ -1833,6 +1833,24 @@
    "age_hours": 13.68,
    "checks": {},
    "done": false
+  },
+  "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": {
+   "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+   "symbol": "OPCAT",
+   "pair": "8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-04T07:27:41+00:00",
+   "rejected_ts": 1796369261,
+   "stage": "rugcheck",
+   "reason": "top10",
+   "reason_key": "rugcheck:top10",
+   "sources": "token-profiles",
+   "price_usd": 8.937e-05,
+   "mcap_usd": 89379,
+   "liquidity_usd": 26485.95,
+   "age_hours": 10.12,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2107,7 +2125,7 @@
    }
   },
   "2026-12-04": {
-   "total": 7,
+   "total": 8,
    "hours": {
     "07": 3,
     "07|market:pumpfun_bonding_curve": 1,
@@ -2120,7 +2138,8 @@
     "market:volume_h1_low": 1,
     "rugcheck:insiders": 2,
     "rugcheck:lp_unlocked": 1,
-    "grok:skip": 1
+    "grok:skip": 1,
+    "rugcheck:top10": 1
    }
   }
  }
