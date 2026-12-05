@@ -1756,6 +1756,42 @@
    "age_hours": 4.94,
    "checks": {},
    "done": false
+  },
+  "H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS": {
+   "mint": "H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS",
+   "symbol": "UNKN",
+   "pair": "GakDvwPnKfscqmvxShtqMUnNfxXRkHk7U88BEjsqz2w6",
+   "dex": "meteora",
+   "rejected_at": "2026-12-05T21:26:22+00:00",
+   "rejected_ts": 1796505982,
+   "stage": "rugcheck",
+   "reason": "danger:Large Amount of LP Unlocked",
+   "reason_key": "rugcheck:danger",
+   "sources": "token-profiles",
+   "price_usd": 0.001795,
+   "mcap_usd": 1795019,
+   "liquidity_usd": 23885.56,
+   "age_hours": 1.04,
+   "checks": {},
+   "done": false
+  },
+  "EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump": {
+   "mint": "EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump",
+   "symbol": "QLEP",
+   "pair": "BX7eF99j192S1vj8RtuDXdpQEshJRebGNtja3m48FL8U",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-05T21:26:24+00:00",
+   "rejected_ts": 1796505984,
+   "stage": "rugcheck",
+   "reason": "danger:Creator history of rugged tokens",
+   "reason_key": "rugcheck:danger",
+   "sources": "token-profiles",
+   "price_usd": 0.0001058,
+   "mcap_usd": 105799,
+   "liquidity_usd": 20124.69,
+   "age_hours": 2.0,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2023,7 +2059,7 @@
    }
   },
   "2026-12-05": {
-   "total": 17,
+   "total": 19,
    "hours": {
     "04": 3,
     "04|market:pumpfun_bonding_curve": 1,
@@ -2047,7 +2083,7 @@
     "rugcheck:top10": 2,
     "grok:skip": 3,
     "market:too_new": 1,
-    "rugcheck:danger": 1
+    "rugcheck:danger": 3
    }
   }
  }
