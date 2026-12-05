@@ -1506,6 +1506,42 @@
    "age_hours": 1.66,
    "checks": {},
    "done": false
+  },
+  "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": {
+   "mint": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump",
+   "symbol": "QBTC",
+   "pair": "2RSfpku7fRSoB964TsJWNXm3zc1NS89UmNXK6DQETahr",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-05T04:40:02+00:00",
+   "rejected_ts": 1796445602,
+   "stage": "grok",
+   "reason": "Huge 505% 6h pump already reversing (-17% h1) with high holder correlation warning; volume still elevated but momentum fading fast.",
+   "reason_key": "grok:skip",
+   "sources": "token-profiles",
+   "price_usd": 0.0005597,
+   "mcap_usd": 559646,
+   "liquidity_usd": 48319.48,
+   "age_hours": 1.07,
+   "checks": {},
+   "done": false
+  },
+  "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump": {
+   "mint": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
+   "symbol": "Potatude",
+   "pair": "2cGdmFsJgrXiuwAGjjNuJvDWeQUKRtWtLaLeYi9aD5Be",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-05T04:40:14+00:00",
+   "rejected_ts": 1796445614,
+   "stage": "grok",
+   "reason": "361% h6 pump followed by -36% h1 and -52% m5 crash with sells overtaking buys in m5 shows classic blow-off top.",
+   "reason_key": "grok:skip",
+   "sources": "token-profiles,token-boosts,token-boosts/top",
+   "price_usd": 0.0001081,
+   "mcap_usd": 108048,
+   "liquidity_usd": 20908.95,
+   "age_hours": 2.33,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -1773,7 +1809,7 @@
    }
   },
   "2026-12-05": {
-   "total": 6,
+   "total": 8,
    "hours": {
     "04": 3,
     "04|market:pumpfun_bonding_curve": 1,
@@ -1786,7 +1822,8 @@
     "market:liquidity_low": 1,
     "rugcheck:insiders": 1,
     "rugcheck:lp_unlocked": 1,
-    "rugcheck:top10": 1
+    "rugcheck:top10": 1,
+    "grok:skip": 2
    }
   }
  }
