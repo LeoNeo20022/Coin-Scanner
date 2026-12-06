@@ -1644,6 +1644,24 @@
    "age_hours": 35.3,
    "checks": {},
    "done": false
+  },
+  "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump": {
+   "mint": "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
+   "symbol": "QUANTONK",
+   "pair": "GYkK5N1CSHVk6QJ5eRVL1D21ScLhXZZdYikPt4iSF56m",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-06T02:47:27+00:00",
+   "rejected_ts": 1796525247,
+   "stage": "grok",
+   "reason": "Sharp 59% h1 pump after modest h6 gain looks like momentum spike. Strong buy/sell ratio but volume and price action suggest fading interest.",
+   "reason_key": "grok:skip",
+   "sources": "token-boosts",
+   "price_usd": 0.0006247,
+   "mcap_usd": 624782,
+   "liquidity_usd": 52378.99,
+   "age_hours": 11.42,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -1915,7 +1933,7 @@
    }
   },
   "2026-12-06": {
-   "total": 4,
+   "total": 5,
    "hours": {
     "02": 3,
     "02|market:liquidity_low": 1,
@@ -1926,7 +1944,8 @@
     "market:liquidity_low": 1,
     "market:pumpfun_bonding_curve": 1,
     "market:mcap_too_low": 1,
-    "rugcheck:top10": 1
+    "rugcheck:top10": 1,
+    "grok:skip": 1
    }
   }
  }

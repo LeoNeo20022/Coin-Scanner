@@ -1,14 +1,3 @@
-[2026-11-18T11:48:53+00:00] scout: pass end {"watch": 350, "a_qualify": 31, "a_open": 0, "b_eval": 3, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=110s
-[2026-11-18T11:51:45+00:00] run start (LOG ONLY)
-[2026-11-18T11:51:55+00:00] discovered=52 fresh=46 market_pass=1
-[2026-11-18T11:51:55+00:00] grok daily budget 6/40 used, 0 no-response, $0.0163 (2026-11-18 UTC)
-[2026-11-18T11:52:07+00:00] grok call 10.3s model=grok-4.3 tokens=993+73 reasoning=562
-[2026-11-18T11:52:07+00:00] grok [rugcheck] GTAVI 6wiaCq8o… -> SKIP (0.75) Price steadily dumping (-26% h6, -11% h1, -9% m5) despite heavy buy counts; looks like fading spike or distribution. | risk: Thin liquidity (5.3%) amplifies downside on any continued selling
-[2026-11-18T11:52:08+00:00] run end {"discovered": 52, "skipped_recent": 6, "no_pair": 1, "market": {"too_new": 2, "pumpfun_bonding_curve": 18, "mcap_too_low": 13, "too_old": 6, "mcap_too_high": 2, "missing:liquidity_usd": 1, "liquidity_low": 1, "missing:volume_h1_usd": 1}, "rug": {}, "grok": 1, "BUY": 0, "SKIP": 1, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 1} elapsed=23s
-[2026-11-18T11:52:15+00:00] second_look: pass end {"queued": 241, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=6s
-[2026-11-18T11:52:15+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-11-18T11:53:06+00:00] scout: paper: candles unavailable EVbsBwxq (RuntimeError)
-[2026-11-18T11:53:06+00:00] scout: paper: [pool/tp50_sl30] Leonida closed take_profit +4.66 after fees
 [2026-11-18T11:53:06+00:00] scout: paper: [pool/target5] Leonida closed take_profit +4.66 after fees
 [2026-11-18T11:53:17+00:00] scout: feed error trending_pools?page=1: 429
 [2026-11-18T11:53:17+00:00] scout: feed error trending_pools?page=1&duration=1h: 429
@@ -4998,3 +4987,14 @@
 [2026-12-06T02:42:29+00:00] scout: feed error new_pools?page=1: 429
 [2026-12-06T02:43:05+00:00] scout: wait3 candles error FDb8yi6J RuntimeError
 [2026-12-06T02:43:55+00:00] scout: pass end {"watch": 267, "a_qualify": 25, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=96s
+[2026-12-06T02:47:07+00:00] run start (LOG ONLY)
+[2026-12-06T02:47:18+00:00] discovered=53 fresh=51 market_pass=1
+[2026-12-06T02:47:18+00:00] grok daily budget 0/40 used, 0 no-response, $0.0000 (2026-12-06 UTC)
+[2026-12-06T02:47:27+00:00] grok call 7.2s model=grok-4.3 tokens=1002+68 reasoning=610
+[2026-12-06T02:47:27+00:00] grok [rugcheck] QUANTONK 2z2dXiCV… -> SKIP (0.75) Sharp 59% h1 pump after modest h6 gain looks like momentum spike. Strong buy/sell ratio but volume and price action suggest fading interest. | risk: Entering after vertical h1 move risks catching the exit liquidity
+[2026-12-06T02:47:28+00:00] run end {"discovered": 53, "skipped_recent": 2, "no_pair": 2, "market": {"mcap_too_low": 21, "pumpfun_bonding_curve": 12, "too_new": 1, "liquidity_low": 4, "missing:mcap_usd": 1, "too_old": 6, "missing:liquidity_usd": 1, "missing:volume_h1_usd": 2}, "rug": {}, "grok": 1, "BUY": 0, "SKIP": 1, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 1} elapsed=22s
+[2026-12-06T02:47:29+00:00] second_look: pass end {"queued": 67, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
+[2026-12-06T02:47:29+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-06T02:47:39+00:00] scout: feed error new_pools?page=1: 429
+[2026-12-06T02:48:16+00:00] scout: wait3 candles error 2z2dXiCV RuntimeError
+[2026-12-06T02:49:00+00:00] scout: pass end {"watch": 269, "a_qualify": 26, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=91s
