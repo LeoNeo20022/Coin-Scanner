@@ -1872,6 +1872,60 @@
    "age_hours": 1.68,
    "checks": {},
    "done": false
+  },
+  "5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump": {
+   "mint": "5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump",
+   "symbol": "ELEVENPAY",
+   "pair": "23s9sLHngVZrGPRpD132nf8zDxQqSXX6y25imMuf5H1T",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-06T19:02:35+00:00",
+   "rejected_ts": 1796583755,
+   "stage": "market",
+   "reason": "mcap_too_low",
+   "reason_key": "market:mcap_too_low",
+   "sources": "token-profiles",
+   "price_usd": 4.598e-05,
+   "mcap_usd": 45984,
+   "liquidity_usd": 13187.94,
+   "age_hours": 2.26,
+   "checks": {},
+   "done": false
+  },
+  "9hrjmnLrou72rEkAHfxTbwybGEw9APmJ2t56hegYpump": {
+   "mint": "9hrjmnLrou72rEkAHfxTbwybGEw9APmJ2t56hegYpump",
+   "symbol": "attentionho",
+   "pair": "GEjebZYT65PTXS4zPNNSUvgTGU9eSuU6Ta9UUgupyujE",
+   "dex": "pumpfun",
+   "rejected_at": "2026-12-06T19:02:35+00:00",
+   "rejected_ts": 1796583755,
+   "stage": "market",
+   "reason": "pumpfun_bonding_curve",
+   "reason_key": "market:pumpfun_bonding_curve",
+   "sources": "token-profiles",
+   "price_usd": 1.938e-05,
+   "mcap_usd": 19388.55,
+   "liquidity_usd": null,
+   "age_hours": 0.44,
+   "checks": {},
+   "done": false
+  },
+  "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump": {
+   "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
+   "symbol": "QROLL",
+   "pair": "44L49U6GBnBwDG56TmePHC2k4m6gL291hyR3iLfJ1V4P",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-06T19:02:35+00:00",
+   "rejected_ts": 1796583755,
+   "stage": "market",
+   "reason": "sells_ge_buys_h1",
+   "reason_key": "market:sells_ge_buys_h1",
+   "sources": "token-boosts,token-boosts/top",
+   "price_usd": 0.0005504,
+   "mcap_usd": 550273,
+   "liquidity_usd": 49585.39,
+   "age_hours": 6.6,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2143,7 +2197,7 @@
    }
   },
   "2026-12-06": {
-   "total": 18,
+   "total": 21,
    "hours": {
     "02": 3,
     "02|market:liquidity_low": 1,
@@ -2162,15 +2216,20 @@
     "18": 3,
     "18|market:pumpfun_bonding_curve": 1,
     "18|market:mcap_too_low": 1,
-    "18|market:liquidity_low": 1
+    "18|market:liquidity_low": 1,
+    "19": 3,
+    "19|market:mcap_too_low": 1,
+    "19|market:pumpfun_bonding_curve": 1,
+    "19|market:sells_ge_buys_h1": 1
    },
    "reasons": {
     "market:liquidity_low": 2,
-    "market:pumpfun_bonding_curve": 5,
-    "market:mcap_too_low": 5,
+    "market:pumpfun_bonding_curve": 6,
+    "market:mcap_too_low": 6,
     "rugcheck:top10": 2,
     "grok:skip": 3,
-    "market:too_new": 1
+    "market:too_new": 1,
+    "market:sells_ge_buys_h1": 1
    }
   }
  }
