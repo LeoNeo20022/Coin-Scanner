@@ -97,12 +97,6 @@
   "market_logged": 1796125558.5508945,
   "market_reason": "mcap_too_low"
  },
- "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ": {
-  "market_logged": 1795822625.595968,
-  "market_reason": "missing:liquidity_usd",
-  "judged": 1795919325.1593199,
-  "symbol": "BITGOIN"
- },
  "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump": {
   "market_logged": 1796476962.9576635,
   "market_reason": "pumpfun_bonding_curve"
@@ -1408,8 +1402,8 @@
   "market_reason": "missing:mcap_usd"
  },
  "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump": {
-  "market_logged": 1796505976.8430321,
-  "market_reason": "mcap_too_low"
+  "market_logged": 1796524335.6518815,
+  "market_reason": "liquidity_low"
  },
  "6n9wscGtUoa82fC8U9r75RSdzUJ6mcNGVJrWZp5pbsVY": {
   "market_logged": 1796368659.5848012,
@@ -2356,5 +2350,13 @@
  "434tNTr9XrobFbZuj2FJZ3Eap9qYossmReqFxSxRpump": {
   "market_logged": 1796524037.318425,
   "market_reason": "mcap_too_low"
+ },
+ "Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump": {
+  "market_logged": 1796524335.6518815,
+  "market_reason": "too_new"
+ },
+ "HXApoK3VQgXgBmWiY4nF3drCpH9zBKoPnzuXLhCPvjfz": {
+  "market_logged": 1796524335.6518815,
+  "market_reason": "pumpfun_bonding_curve"
  }
 }
