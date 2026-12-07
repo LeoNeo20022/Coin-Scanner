@@ -1,24 +1,3 @@
-[2026-11-19T10:14:57+00:00] grok daily budget 4/40 used, 0 no-response, $0.0109 (2026-11-19 UTC)
-[2026-11-19T10:14:57+00:00] run end {"discovered": 54, "skipped_recent": 5, "no_pair": 0, "market": {"pumpfun_bonding_curve": 15, "too_new": 1, "mcap_too_low": 19, "liquidity_low": 1, "too_old": 8, "mcap_too_high": 1, "missing:volume_h1_usd": 2, "missing:age_hours": 1, "missing:mcap_usd": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=9s
-[2026-11-19T10:14:59+00:00] second_look: 48h bul Dys6SYbj… (rejected market:too_new) -> fail: mcap_too_low [dead: price_-90%]
-[2026-11-19T10:14:59+00:00] second_look: 48h WANTED 9jhs5qoJ… (rejected rugcheck:insiders) -> fail: mcap_too_low
-[2026-11-19T10:14:59+00:00] second_look: 48h WANTED Fwfi8QaJ… (rejected market:pumpfun_bonding_curve) -> fail: no_solana_pair [dead: no_pair]
-[2026-11-19T10:14:59+00:00] second_look: 48h 6STAR 9ASEjk3r… (rejected market:mcap_too_low) -> fail: mcap_too_low
-[2026-11-19T10:14:59+00:00] second_look: 48h VI 3yjHj9s9… (rejected market:liquidity_low) -> fail: missing:volume_h1_usd [dead: price_-90%]
-[2026-11-19T10:14:59+00:00] second_look: 48h Mischio EULWnfX3… (rejected grok:skip) -> fail: mcap_too_low [dead: no_volume_24h]
-[2026-11-19T10:14:59+00:00] second_look: 48h TRADITION 7mThe7fp… (rejected market:volume_h1_low) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
-[2026-11-19T10:14:59+00:00] second_look: 48h KATIA 9a5uUXxa… (rejected market:too_new) -> fail: mcap_too_low
-[2026-11-19T10:14:59+00:00] second_look: pass end {"queued": 209, "due": 34, "rechecked": 8, "pass": 0, "opened": 0} elapsed=2s
-[2026-11-19T10:14:59+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-11-19T10:15:41+00:00] scout: paper: candles unavailable A4jXnWk1 (RuntimeError)
-[2026-11-19T10:15:53+00:00] scout: feed error trending_pools?page=1: 429
-[2026-11-19T10:15:53+00:00] scout: feed error trending_pools?page=1&duration=1h: 429
-[2026-11-19T10:15:53+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
-[2026-11-19T10:15:53+00:00] scout: feed error new_pools?page=1: 429
-[2026-11-19T10:16:54+00:00] scout: pass end {"watch": 289, "a_qualify": 51, "a_open": 0, "b_eval": 5, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=115s
-[2026-11-19T10:19:48+00:00] run start (LOG ONLY)
-[2026-11-19T10:19:57+00:00] discovered=54 fresh=49 market_pass=1
-[2026-11-19T10:19:57+00:00] grok daily budget 4/40 used, 0 no-response, $0.0109 (2026-11-19 UTC)
 [2026-11-19T10:19:59+00:00] run end {"discovered": 54, "skipped_recent": 5, "no_pair": 0, "market": {"pumpfun_bonding_curve": 15, "too_new": 1, "mcap_too_low": 19, "too_old": 8, "mcap_too_high": 1, "missing:volume_h1_usd": 2, "missing:age_hours": 1, "missing:mcap_usd": 1}, "rug": {"insiders": 1}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 1} elapsed=11s
 [2026-11-19T10:20:01+00:00] second_look: 48h cepump DQRNzNt2… (rejected grok:skip) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
 [2026-11-19T10:20:01+00:00] second_look: 48h SUPERPLUMB 3ghMZsrH… (rejected market:liquidity_low) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
@@ -4998,3 +4977,24 @@
 [2026-12-07T09:34:43+00:00] scout: wait3 candles error 2GSyGDZs RuntimeError
 [2026-12-07T09:35:14+00:00] scout: wait3 candles error wjtfbqJa RuntimeError
 [2026-12-07T09:35:18+00:00] scout: pass end {"watch": 301, "a_qualify": 38, "a_open": 0, "b_eval": 4, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=78s
+[2026-12-07T22:31:51+00:00] run start (LOG ONLY)
+[2026-12-07T22:32:01+00:00] discovered=44 fresh=43 market_pass=2
+[2026-12-07T22:32:01+00:00] grok daily budget 7/40 used, 0 no-response, $0.0189 (2026-12-07 UTC)
+[2026-12-07T22:32:11+00:00] grok call 6.1s model=grok-4.3 tokens=997+57 reasoning=426
+[2026-12-07T22:32:11+00:00] grok [rugcheck] LAURA HaPNBJRy… -> SKIP (0.75) Sharp -57% drop over 6h followed by partial h1 recovery; high holder correlation warning present. | risk: Coordinated holders likely to sell into any bounce
+[2026-12-07T22:32:12+00:00] run end {"discovered": 44, "skipped_recent": 1, "no_pair": 1, "market": {"liquidity_low": 5, "pumpfun_bonding_curve": 9, "missing:liquidity_usd": 2, "missing:mcap_usd": 1, "mcap_too_low": 15, "mcap_too_high": 2, "too_old": 5, "volume_h1_low": 1}, "rug": {"top10": 1}, "grok": 1, "BUY": 0, "SKIP": 1, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 5} elapsed=21s
+[2026-12-07T22:32:14+00:00] second_look: 48h BTCTO Zxk9ExCp… (rejected market:pumpfun_bonding_curve) -> fail: mcap_too_low
+[2026-12-07T22:32:14+00:00] second_look: 48h MARS 55kQE7ZN… (rejected market:mcap_too_low) -> fail: missing:volume_h1_usd
+[2026-12-07T22:32:14+00:00] second_look: 48h SAFEMOON E8YhnZMp… (rejected market:liquidity_low) -> fail: mcap_too_low [dead: price_-90%]
+[2026-12-07T22:32:14+00:00] second_look: 48h Satoshi 4p8HC2Bv… (rejected rugcheck:top10) -> fail: mcap_too_low
+[2026-12-07T22:32:14+00:00] second_look: 48h MEMESTONK CqsfiKuJ… (rejected market:too_new) -> fail: missing:volume_h1_usd [dead: price_-90%]
+[2026-12-07T22:32:14+00:00] second_look: 48h BUNKERS 6GerJL6S… (rejected market:mcap_too_low) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
+[2026-12-07T22:32:14+00:00] second_look: 48h CUTEHOODCAT 2xZwrm45… (rejected market:pumpfun_bonding_curve) -> fail: pumpfun_bonding_curve [dead: no_volume_24h]
+[2026-12-07T22:32:14+00:00] second_look: 48h QCHAN BsdVq2Yc… (rejected rugcheck:danger) -> fail: no_solana_pair [dead: no_pair]
+[2026-12-07T22:32:14+00:00] second_look: pass end {"queued": 92, "due": 24, "rechecked": 8, "pass": 0, "opened": 0} elapsed=2s
+[2026-12-07T22:32:14+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-07T22:32:16+00:00] scout: paper: [pool/tp50_sl30] LAURA closed take_profit +4.66 after fees
+[2026-12-07T22:32:16+00:00] scout: paper: [pool/target5] LAURA closed take_profit +4.66 after fees
+[2026-12-07T22:32:16+00:00] scout: paper: [pool/hold] LAURA closed stop_loss -5.11 after fees
+[2026-12-07T22:33:02+00:00] scout: wait3 candles error 4it4auVM RuntimeError
+[2026-12-07T22:33:51+00:00] scout: pass end {"watch": 237, "a_qualify": 35, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=97s
