@@ -1,18 +1,3 @@
-[2026-11-19T02:24:21+00:00] scout: pass end {"watch": 330, "a_qualify": 35, "a_open": 0, "b_eval": 5, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=115s
-[2026-11-19T02:27:12+00:00] run start (LOG ONLY)
-[2026-11-19T02:27:22+00:00] discovered=52 fresh=43 market_pass=0
-[2026-11-19T02:27:22+00:00] grok daily budget 2/40 used, 0 no-response, $0.0057 (2026-11-19 UTC)
-[2026-11-19T02:27:22+00:00] run end {"discovered": 52, "skipped_recent": 9, "no_pair": 0, "market": {"pumpfun_bonding_curve": 13, "too_new": 2, "mcap_too_low": 15, "liquidity_low": 2, "missing:mcap_usd": 1, "too_old": 5, "missing:age_hours": 1, "volume_h1_low": 2, "mcap_too_high": 2}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=9s
-[2026-11-19T02:27:26+00:00] second_look: pass end {"queued": 228, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=4s
-[2026-11-19T02:27:26+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-11-19T02:28:06+00:00] scout: paper: candles unavailable Fn95NtGX (RuntimeError)
-[2026-11-19T02:28:15+00:00] scout: feed error trending_pools?page=1: 429
-[2026-11-19T02:28:15+00:00] scout: feed error new_pools?page=1: 429
-[2026-11-19T02:29:01+00:00] scout: wait3 candles error Eyp4dHQD RuntimeError
-[2026-11-19T02:29:06+00:00] scout: pass end {"watch": 330, "a_qualify": 34, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=100s
-[2026-11-19T02:32:12+00:00] run start (LOG ONLY)
-[2026-11-19T02:32:21+00:00] discovered=53 fresh=44 market_pass=0
-[2026-11-19T02:32:21+00:00] grok daily budget 2/40 used, 0 no-response, $0.0057 (2026-11-19 UTC)
 [2026-11-19T02:32:21+00:00] run end {"discovered": 53, "skipped_recent": 9, "no_pair": 0, "market": {"pumpfun_bonding_curve": 13, "mcap_too_low": 16, "too_new": 2, "liquidity_low": 2, "missing:mcap_usd": 1, "too_old": 5, "missing:age_hours": 1, "volume_h1_low": 2, "mcap_too_high": 2}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=9s
 [2026-11-19T02:32:25+00:00] second_look: pass end {"queued": 228, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=4s
 [2026-11-19T02:32:26+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
@@ -4998,3 +4983,18 @@
 [2026-12-07T08:59:16+00:00] scout: paper: [pool/hold] WBTC closed stop_loss -5.11 after fees
 [2026-12-07T09:00:01+00:00] scout: wait3 candles error CiYjMv6g RuntimeError
 [2026-12-07T09:01:00+00:00] scout: pass end {"watch": 280, "a_qualify": 43, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=106s
+[2026-12-07T09:03:39+00:00] run start (LOG ONLY)
+[2026-12-07T09:03:49+00:00] discovered=52 fresh=49 market_pass=0
+[2026-12-07T09:03:49+00:00] grok daily budget 5/40 used, 0 no-response, $0.0135 (2026-12-07 UTC)
+[2026-12-07T09:03:49+00:00] run end {"discovered": 52, "skipped_recent": 3, "no_pair": 1, "market": {"mcap_too_low": 23, "pumpfun_bonding_curve": 12, "liquidity_low": 4, "volume_h1_low": 1, "too_old": 5, "sells_ge_buys_h1": 1, "mcap_too_high": 1, "missing:volume_h1_usd": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 3} elapsed=9s
+[2026-12-07T09:03:51+00:00] second_look: 24h CHUCHU 7Bcg2Veh… (rejected market:liquidity_low) -> fail: missing:volume_h1_usd [dead: price_-90%]
+[2026-12-07T09:03:51+00:00] second_look: 24h STRKT Cy1NGp6K… (rejected market:pumpfun_bonding_curve) -> fail: pumpfun_bonding_curve [dead: no_price]
+[2026-12-07T09:03:51+00:00] second_look: 24h guy gyTSukXe… (rejected market:mcap_too_low) -> fail: mcap_too_low
+[2026-12-07T09:03:51+00:00] second_look: 24h TENDIES 7xJyitSg… (rejected rugcheck:top10) -> fail: sells_ge_buys_h1
+[2026-12-07T09:03:51+00:00] second_look: 24h QUANTONK 2z2dXiCV… (rejected grok:skip) -> fail: mcap_too_low [dead: price_-90%]
+[2026-12-07T09:03:51+00:00] second_look: 24h Mousetronauts A7gfS9h1… (rejected market:pumpfun_bonding_curve) -> fail: missing:volume_h1_usd
+[2026-12-07T09:03:51+00:00] second_look: 24h Q6900 Fm4r41eX… (rejected market:mcap_too_low) -> fail: mcap_too_low [dead: no_volume_24h]
+[2026-12-07T09:03:51+00:00] second_look: 24h GBTC Au9ssNw7… (rejected market:too_new) -> fail: mcap_too_low [dead: no_volume_24h]
+[2026-12-07T09:03:51+00:00] second_look: pass end {"queued": 86, "due": 8, "rechecked": 8, "pass": 0, "opened": 0} elapsed=2s
+[2026-12-07T09:03:51+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-07T09:05:08+00:00] scout: pass end {"watch": 286, "a_qualify": 40, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=77s
