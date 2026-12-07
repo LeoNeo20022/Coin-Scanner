@@ -1,36 +1,5 @@
 {
  "entries": {
-  "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": {
-   "mint": "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-   "symbol": "AI",
-   "pair": "8FBaTmnjMYbHvftxjRufsbkazojj3G7tijAkSndgfSdt",
-   "dex": "raydium",
-   "rejected_at": "2026-12-02T09:06:20+00:00",
-   "rejected_ts": 1796202380,
-   "stage": "rugcheck",
-   "reason": "top10",
-   "reason_key": "rugcheck:top10",
-   "sources": "token-boosts,token-boosts/top",
-   "price_usd": 7.667e-05,
-   "mcap_usd": 76676,
-   "liquidity_usd": 20985.96,
-   "age_hours": 12.59,
-   "checks": {
-    "24h": {
-     "time": "2026-12-03T11:08:49+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "volume_h1_low"
-    },
-    "48h": {
-     "time": "2026-12-04T16:07:09+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "mcap_too_low"
-    }
-   },
-   "done": true
-  },
   "9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN": {
    "mint": "9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN",
    "symbol": "Quantcum",
@@ -2135,6 +2104,42 @@
    "age_hours": 5.42,
    "checks": {},
    "done": false
+  },
+  "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": {
+   "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+   "symbol": "LAURA",
+   "pair": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-07T09:33:50+00:00",
+   "rejected_ts": 1796636030,
+   "stage": "rugcheck",
+   "reason": "top10",
+   "reason_key": "rugcheck:top10",
+   "sources": "token-profiles",
+   "price_usd": 9.068e-05,
+   "mcap_usd": 90682,
+   "liquidity_usd": 25634.6,
+   "age_hours": 39.05,
+   "checks": {},
+   "done": false
+  },
+  "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": {
+   "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
+   "symbol": "PumpFrog",
+   "pair": "4jMyuPXzdcK9y2h3RZVNYLvyqvE1RighzCsbwQYVt6NR",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-07T09:33:58+00:00",
+   "rejected_ts": 1796636038,
+   "stage": "grok",
+   "reason": "High holder correlation warning present. Recent m5 reversal after h1/h6 gains suggests fading momentum.",
+   "reason_key": "grok:skip",
+   "sources": "token-boosts,token-boosts/top",
+   "price_usd": 0.001913,
+   "mcap_usd": 1913339,
+   "liquidity_usd": 95566.04,
+   "age_hours": 7.37,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2401,7 +2406,7 @@
    }
   },
   "2026-12-07": {
-   "total": 19,
+   "total": 21,
    "hours": {
     "00": 3,
     "00|market:too_new": 1,
@@ -2425,8 +2430,8 @@
     "market:pumpfun_bonding_curve": 4,
     "market:mcap_too_low": 4,
     "rugcheck:insiders": 1,
-    "grok:skip": 4,
-    "rugcheck:top10": 2,
+    "grok:skip": 5,
+    "rugcheck:top10": 3,
     "market:liquidity_low": 2
    }
   }

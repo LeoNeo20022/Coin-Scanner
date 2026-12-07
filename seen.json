@@ -139,10 +139,6 @@
   "market_logged": 1796553680.8849957,
   "market_reason": "mcap_too_low"
  },
- "GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ": {
-  "market_logged": 1796031001.9581957,
-  "market_reason": "mcap_too_low"
- },
  "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": {
   "market_logged": 1796078288.8030667,
   "market_reason": "missing:volume_h1_usd"
@@ -2392,7 +2388,9 @@
  },
  "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": {
   "market_logged": 1796633929.6293275,
-  "market_reason": "volume_h1_low"
+  "market_reason": "volume_h1_low",
+  "judged": 1796636026.0082188,
+  "symbol": "LAURA"
  },
  "7Py3J8MmTZ1KqFAWDrdpwigw9wnn8JDzoSurXv7dpump": {
   "market_logged": 1796633929.6293275,
@@ -2456,7 +2454,9 @@
  },
  "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": {
   "market_logged": 1796635726.2473204,
-  "market_reason": "mcap_too_high"
+  "market_reason": "mcap_too_high",
+  "symbol": "PumpFrog",
+  "judged": 1796636026.0082188
  },
  "FjCgHtCNVCQCCbTEsnqf6TPQnYgyahyKC9yhsm3Ypump": {
   "market_logged": 1796633929.6293275,
@@ -2471,8 +2471,8 @@
   "market_reason": "too_old"
  },
  "GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump": {
-  "market_logged": 1796635726.2473204,
-  "market_reason": "liquidity_low"
+  "market_logged": 1796636026.0082188,
+  "market_reason": "too_new"
  },
  "4j1pKtG6qinjX1QZ2p1RgJS2qXYbaXKm8QC24mvopump": {
   "market_logged": 1796634825.3210714,
