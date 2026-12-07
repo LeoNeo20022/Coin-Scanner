@@ -1562,7 +1562,14 @@
    "mcap_usd": 387442,
    "liquidity_usd": 39751.6,
    "age_hours": 4.94,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-07T00:49:02+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS": {
@@ -1580,7 +1587,14 @@
    "mcap_usd": 1795019,
    "liquidity_usd": 23885.56,
    "age_hours": 1.04,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-07T00:49:02+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "top10"
+    }
+   },
    "done": false
   },
   "EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump": {
@@ -1598,7 +1612,14 @@
    "mcap_usd": 105799,
    "liquidity_usd": 20124.69,
    "age_hours": 2.0,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-07T00:49:04+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "7Bcg2VehDntfFrpjB7nr4Y9S9daiZbSf6BZRuKvxpump": {
@@ -2068,6 +2089,42 @@
    "age_hours": 2.75,
    "checks": {},
    "done": false
+  },
+  "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT": {
+   "mint": "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT",
+   "symbol": "Cockroach",
+   "pair": "B9XJNJJ4YnwziZ91UpA89Lusx55VbUiEaKRktYyjbEZg",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-07T00:48:59+00:00",
+   "rejected_ts": 1796604539,
+   "stage": "rugcheck",
+   "reason": "top10",
+   "reason_key": "rugcheck:top10",
+   "sources": "token-profiles",
+   "price_usd": 0.0001068,
+   "mcap_usd": 106669,
+   "liquidity_usd": 22082.44,
+   "age_hours": 2.61,
+   "checks": {},
+   "done": false
+  },
+  "6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H": {
+   "mint": "6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H",
+   "symbol": "SAT",
+   "pair": "AitjCV1suTUhMaQ5SanfmQsE14R1jNJY4NSMTAjxqtTE",
+   "dex": "raydium",
+   "rejected_at": "2026-12-07T00:49:01+00:00",
+   "rejected_ts": 1796604541,
+   "stage": "rugcheck",
+   "reason": "top10",
+   "reason_key": "rugcheck:top10",
+   "sources": "token-profiles",
+   "price_usd": 9.857e-05,
+   "mcap_usd": 98575,
+   "liquidity_usd": 21421.7,
+   "age_hours": 1.87,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2334,7 +2391,7 @@
    }
   },
   "2026-12-07": {
-   "total": 5,
+   "total": 7,
    "hours": {
     "00": 3,
     "00|market:too_new": 1,
@@ -2346,7 +2403,8 @@
     "market:pumpfun_bonding_curve": 1,
     "market:mcap_too_low": 1,
     "rugcheck:insiders": 1,
-    "grok:skip": 1
+    "grok:skip": 1,
+    "rugcheck:top10": 2
    }
   }
  }
