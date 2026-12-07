@@ -2179,6 +2179,24 @@
    "age_hours": 2.24,
    "checks": {},
    "done": false
+  },
+  "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": {
+   "mint": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
+   "symbol": "SCHROD",
+   "pair": "JCdUsEnmiR6EdBcoULLXqutLgSbfxS3cL7ptHZtE9UUf",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-07T01:19:04+00:00",
+   "rejected_ts": 1796606344,
+   "stage": "grok",
+   "reason": "310% 6h / 97% 1h gains with m5 already -9.6% point to blow-off top. Strong buy counts but volume and price action look like exit liquidity.",
+   "reason_key": "grok:skip",
+   "sources": "token-profiles",
+   "price_usd": 0.0002224,
+   "mcap_usd": 222419,
+   "liquidity_usd": 30527.24,
+   "age_hours": 1.07,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2445,7 +2463,7 @@
    }
   },
   "2026-12-07": {
-   "total": 10,
+   "total": 11,
    "hours": {
     "00": 3,
     "00|market:too_new": 1,
@@ -2461,7 +2479,7 @@
     "market:pumpfun_bonding_curve": 2,
     "market:mcap_too_low": 2,
     "rugcheck:insiders": 1,
-    "grok:skip": 1,
+    "grok:skip": 2,
     "rugcheck:top10": 2
    }
   }
