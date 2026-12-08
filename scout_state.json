@@ -1,5 +1,13 @@
 {
  "watch": {
+  "BrX94XC9jhptyZZJquKMjF8p2pDZeDn1NoQvUf5CFRtV": {
+   "t": 1796760867,
+   "src": "gt:pools"
+  },
+  "FB8FFXxjiuyniZxw5mzedhu3GwZJsqHM3Looy3dkpump": {
+   "t": 1796760867,
+   "src": "gt:new_pools"
+  },
   "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp": {
    "t": 1796760569,
    "src": "gt:trending_pools"
@@ -1171,7 +1179,9 @@
   "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": 1796759397,
   "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796759669,
   "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump": 1796759669,
-  "6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1": 1796759974
+  "6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1": 1796759974,
+  "BrX94XC9jhptyZZJquKMjF8p2pDZeDn1NoQvUf5CFRtV": 1796760867,
+  "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": 1796760867
  },
  "cool": {
   "pool|6itiiRbJ2tDdDjSdFeu1pM3wdBX4se7YSrTc7gVBskug": 1796780997,
@@ -1188,7 +1198,9 @@
   "pool|CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796781867,
   "pool|2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": 1796782169,
   "pool|CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796782169,
-  "pool|BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T": 1796782169
+  "pool|BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T": 1796782169,
+  "pool|BrX94XC9jhptyZZJquKMjF8p2pDZeDn1NoQvUf5CFRtV": 1796782467,
+  "pool|GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1796782467
  },
  "decimals": {
   "VFck39CHFLoX74ws4YzioK61TAGe1QTQB3tma7Rpump": 6,
@@ -1512,7 +1524,8 @@
   "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": 6,
   "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 6,
   "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 6,
-  "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 6
+  "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 6,
+  "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump": 6
  },
  "w3_seen": {
   "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": 1796400000.0,
@@ -1675,7 +1688,8 @@
    "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": 1796604560,
    "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 1796634559,
    "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796683039,
-   "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 1796716867
+   "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 1796716867,
+   "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump": 1796760883
   },
   "wait3": {
    "JBUe4NZu4rm4Ej5AsLZECZLHvnWpFRmhn9oPLXCVpump": 1794292295,
@@ -1770,10 +1784,11 @@
    ]
   },
   "2026-12-08": {
-   "pool": 1,
+   "pool": 2,
    "wait3": 0,
    "pool_slots": [
-    "4"
+    "4",
+    "10"
    ]
   }
  }
