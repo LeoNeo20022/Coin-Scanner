@@ -2759,6 +2759,24 @@
    "age_hours": 9.33,
    "checks": {},
    "done": false
+  },
+  "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH": {
+   "mint": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH",
+   "symbol": "SATS",
+   "pair": "2tUdX36xs36grMVtJFS7m9KwmK3SDpqfZaPTDmbnwg4Q",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-08T20:24:29+00:00",
+   "rejected_ts": 1796761469,
+   "stage": "rugcheck",
+   "reason": "top10",
+   "reason_key": "rugcheck:top10",
+   "sources": "token-profiles",
+   "price_usd": 0.0001781,
+   "mcap_usd": 178141,
+   "liquidity_usd": 34814.34,
+   "age_hours": 23.17,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -3022,7 +3040,7 @@
    }
   },
   "2026-12-08": {
-   "total": 18,
+   "total": 19,
    "hours": {
     "07": 3,
     "07|market:mcap_too_low": 1,
@@ -3047,7 +3065,7 @@
     "market:sells_ge_buys_h1": 1,
     "grok:skip": 4,
     "market:liquidity_low": 3,
-    "rugcheck:top10": 2
+    "rugcheck:top10": 3
    }
   }
  }
