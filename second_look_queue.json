@@ -2741,6 +2741,24 @@
    "age_hours": 575.07,
    "checks": {},
    "done": false
+  },
+  "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": {
+   "mint": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF",
+   "symbol": "URANUS",
+   "pair": "4U33wkMUtZDi8WV4ziQ4EkbYAfxJKUchbM8eX4ovZs8y",
+   "dex": "raydium",
+   "rejected_at": "2026-12-08T20:09:29+00:00",
+   "rejected_ts": 1796760569,
+   "stage": "rugcheck",
+   "reason": "top10",
+   "reason_key": "rugcheck:top10",
+   "sources": "token-boosts,token-boosts/top",
+   "price_usd": 0.0001807,
+   "mcap_usd": 180704,
+   "liquidity_usd": 29417.58,
+   "age_hours": 9.33,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -3004,7 +3022,7 @@
    }
   },
   "2026-12-08": {
-   "total": 17,
+   "total": 18,
    "hours": {
     "07": 3,
     "07|market:mcap_too_low": 1,
@@ -3029,7 +3047,7 @@
     "market:sells_ge_buys_h1": 1,
     "grok:skip": 4,
     "market:liquidity_low": 3,
-    "rugcheck:top10": 1
+    "rugcheck:top10": 2
    }
   }
  }
