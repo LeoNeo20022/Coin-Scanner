@@ -2720,6 +2720,24 @@
    "age_hours": 0.31,
    "checks": {},
    "done": false
+  },
+  "4Sbf8k333496oVVrL152txSpkbFbmCBkz93N8SJSpump": {
+   "mint": "4Sbf8k333496oVVrL152txSpkbFbmCBkz93N8SJSpump",
+   "symbol": "SAH",
+   "pair": "GYakh4BviAKaBFWMzKfAgq8uVF3NEYnZmWFYinhBhDEV",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-09T18:38:43+00:00",
+   "rejected_ts": 1796841523,
+   "stage": "rugcheck",
+   "reason": "insiders",
+   "reason_key": "rugcheck:insiders",
+   "sources": "token-profiles",
+   "price_usd": 0.0001584,
+   "mcap_usd": 158437,
+   "liquidity_usd": 27675.01,
+   "age_hours": 1.0,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2978,7 +2996,7 @@
    }
   },
   "2026-12-09": {
-   "total": 6,
+   "total": 7,
    "hours": {
     "04": 3,
     "04|market:mcap_too_low": 1,
@@ -2993,7 +3011,8 @@
     "market:mcap_too_low": 2,
     "market:pumpfun_bonding_curve": 2,
     "market:too_new": 1,
-    "market:liquidity_low": 1
+    "market:liquidity_low": 1,
+    "rugcheck:insiders": 1
    }
   }
  }
