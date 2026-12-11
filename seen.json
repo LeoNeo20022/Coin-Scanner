@@ -84,8 +84,8 @@
   "market_reason": "too_old"
  },
  "GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f": {
-  "market_logged": 1796949197.3875043,
-  "market_reason": "missing:volume_h1_usd"
+  "market_logged": 1796949797.8103693,
+  "market_reason": "mcap_too_low"
  },
  "ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump": {
   "market_logged": 1796400122.3313758,
@@ -2681,7 +2681,9 @@
  },
  "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump": {
   "market_logged": 1796949197.3875043,
-  "market_reason": "too_new"
+  "market_reason": "too_new",
+  "judged": 1796949797.8103693,
+  "symbol": "CLAVTOSHI"
  },
  "248tmXFeWEPUYfa9z9qU8in1XGDaeNxC8q3RSkZHpump": {
   "market_logged": 1796949197.3875043,
@@ -2854,5 +2856,9 @@
  "6xHmLC1E6H4q6Zn39L1RNUxGp9K6rVYh4bf43zbRpump": {
   "market_logged": 1796949498.2484646,
   "market_reason": "too_new"
+ },
+ "2DahZEnN1aDUNV5rTF9KD5Cuw2BYz1tMU4zqrXfNpump": {
+  "market_logged": 1796949797.8103693,
+  "market_reason": "mcap_too_low"
  }
 }
