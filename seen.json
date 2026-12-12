@@ -2205,7 +2205,9 @@
  },
  "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": {
   "market_logged": 1797061834.7601225,
-  "market_reason": "liquidity_low"
+  "market_reason": "liquidity_low",
+  "judged": 1797119666.9454648,
+  "symbol": "METH"
  },
  "AUY2ErFbmapMzZX7YRn51iGCENzvZmmpd6aYCgUpump": {
   "market_logged": 1797062131.3291178,
@@ -2388,8 +2390,8 @@
   "market_reason": "mcap_too_low"
  },
  "HXxJdaQbrYRvwTAM8M8mUPyoRPvmyuUbPFBRkiAAMASS": {
-  "market_logged": 1797119067.1557732,
-  "market_reason": "liquidity_low"
+  "market_logged": 1797119666.9454648,
+  "market_reason": "mcap_too_low"
  },
  "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump": {
   "market_logged": 1797117866.8644104,
@@ -2434,5 +2436,13 @@
  "DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump": {
   "market_logged": 1797119067.1557732,
   "market_reason": "too_new"
+ },
+ "2mcNM3oNfyeGpw8S3sdsLtPgpRB9XXfjw9KBQs28pump": {
+  "market_logged": 1797119666.9454648,
+  "market_reason": "pumpfun_bonding_curve"
+ },
+ "9gpUapKiRq6XLC1mU8MBXH2BDy5Vg2nFaX4N9aHDpump": {
+  "market_logged": 1797119666.9454648,
+  "market_reason": "pumpfun_bonding_curve"
  }
 }
