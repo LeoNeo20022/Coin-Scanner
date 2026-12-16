@@ -1,15 +1,3 @@
-[2026-11-22T23:48:11+00:00] paper SHADOW BUY [scalp] $10 UCASH @ 0.001058
-[2026-11-22T23:48:21+00:00] grok call 6.3s model=grok-4.3 tokens=992+69 reasoning=590
-[2026-11-22T23:48:21+00:00] grok [rugcheck] COPIUM BAKsQryn… -> SKIP (0.75) 1885% h6 gain after only 2h age screams blow-off top; recent m5 flat with declining momentum vs h1. | risk: Thin 9% liq/mcap leaves little cushion if early buyers exit
-[2026-11-22T23:48:22+00:00] run end {"discovered": 48, "skipped_recent": 2, "no_pair": 0, "market": {"pumpfun_bonding_curve": 12, "mcap_too_low": 15, "missing:mcap_usd": 1, "mcap_too_high": 5, "missing:liquidity_usd": 1, "too_old": 6, "missing:volume_h1_usd": 1, "volume_h1_low": 1}, "rug": {}, "grok": 3, "BUY": 1, "SKIP": 2, "deferred": 1, "deferred_budget": 0, "fallback": 0, "second_look_queued": 2} elapsed=47s
-[2026-11-22T23:48:24+00:00] second_look: 48h GTAMAS 62sSLmq5… (rejected market:pumpfun_bonding_curve) -> fail: no_solana_pair [dead: no_pair]
-[2026-11-22T23:48:24+00:00] second_look: 48h MONKE 5kLah7PH… (rejected market:too_new) -> fail: no_solana_pair [dead: no_pair]
-[2026-11-22T23:48:24+00:00] second_look: 48h Singularity HuN5y4fJ… (rejected market:mcap_too_low) -> fail: sells_ge_buys_h1
-[2026-11-22T23:48:24+00:00] second_look: 48h CoT 5kqi4kDq… (rejected rugcheck:top10) -> fail: mcap_too_high
-[2026-11-22T23:48:24+00:00] second_look: 48h BTC CUfphqsw… (rejected grok:skip) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
-[2026-11-22T23:48:24+00:00] second_look: 48h Trader BYKQkHKM… (rejected rugcheck:top10) -> fail: mcap_too_low [dead: price_-90%]
-[2026-11-22T23:48:24+00:00] second_look: 48h Singularity 7R4MP6VX… (rejected grok:skip) -> fail: sells_ge_buys_h1
-[2026-11-22T23:48:26+00:00] second_look: 48h HUGH Fpzcd2R1… (rejected rugcheck:insiders) -> fail: insiders
 [2026-11-22T23:48:26+00:00] second_look: pass end {"queued": 138, "due": 15, "rechecked": 8, "pass": 0, "opened": 0} elapsed=4s
 [2026-11-22T23:48:26+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
 [2026-11-22T23:48:32+00:00] scout: paper: [pool/hold] PushCoin closed stop_loss -5.11 after fees
@@ -4998,3 +4986,15 @@
 [2026-12-16T06:09:37+00:00] second_look: pass end {"queued": 55, "due": 13, "rechecked": 8, "pass": 0, "opened": 0} elapsed=2s
 [2026-12-16T06:09:37+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
 [2026-12-16T06:10:55+00:00] scout: pass end {"watch": 140, "a_qualify": 37, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=78s
+[2026-12-16T06:14:20+00:00] run start (LOG ONLY)
+[2026-12-16T06:14:29+00:00] discovered=44 fresh=41 market_pass=0
+[2026-12-16T06:14:29+00:00] grok daily budget 0/40 used, 0 no-response, $0.0000 (2026-12-16 UTC)
+[2026-12-16T06:14:29+00:00] run end {"discovered": 44, "skipped_recent": 3, "no_pair": 1, "market": {"pumpfun_bonding_curve": 12, "missing:liquidity_usd": 1, "too_old": 5, "mcap_too_low": 17, "liquidity_low": 2, "missing:volume_h1_usd": 3}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=10s
+[2026-12-16T06:14:31+00:00] second_look: 24h PICO 28qsRZYy… (rejected market:pumpfun_bonding_curve) -> fail: pumpfun_bonding_curve [dead: no_volume_24h]
+[2026-12-16T06:14:31+00:00] second_look: 24h Chiikawa GWdyPxmc… (rejected market:volume_h1_low) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
+[2026-12-16T06:14:31+00:00] second_look: 24h Steve Evk3fBN2… (rejected market:mcap_too_low) -> fail: mcap_too_low
+[2026-12-16T06:14:31+00:00] second_look: 24h BDOG Ft6GmRyP… (rejected rugcheck:top10) -> fail: mcap_too_low
+[2026-12-16T06:14:31+00:00] second_look: 24h TWENIGHT 3vWQUNi1… (rejected rugcheck:danger) -> fail: missing:volume_h1_usd [dead: price_-90%]
+[2026-12-16T06:14:31+00:00] second_look: pass end {"queued": 55, "due": 5, "rechecked": 5, "pass": 0, "opened": 0} elapsed=2s
+[2026-12-16T06:14:31+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-16T06:16:00+00:00] scout: pass end {"watch": 144, "a_qualify": 36, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=89s
