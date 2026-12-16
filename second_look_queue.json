@@ -1384,6 +1384,24 @@
    "age_hours": 2.95,
    "checks": {},
    "done": false
+  },
+  "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": {
+   "mint": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+   "symbol": "BROK",
+   "pair": "GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-16T17:25:53+00:00",
+   "rejected_ts": 1797441953,
+   "stage": "rugcheck",
+   "reason": "lp_unlocked",
+   "reason_key": "rugcheck:lp_unlocked",
+   "sources": "token-profiles",
+   "price_usd": 0.001953,
+   "mcap_usd": 1949809,
+   "liquidity_usd": 210531.75,
+   "age_hours": 68.93,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -1609,7 +1627,7 @@
    }
   },
   "2026-12-16": {
-   "total": 9,
+   "total": 10,
    "hours": {
     "06": 3,
     "06|market:pumpfun_bonding_curve": 1,
@@ -1624,7 +1642,7 @@
     "market:pumpfun_bonding_curve": 2,
     "market:mcap_too_low": 2,
     "market:liquidity_low": 2,
-    "rugcheck:lp_unlocked": 2,
+    "rugcheck:lp_unlocked": 3,
     "rugcheck:top10": 1
    }
   }
