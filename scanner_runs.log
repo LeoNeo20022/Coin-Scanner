@@ -1,10 +1,3 @@
-[2026-11-23T00:17:49+00:00] discovered=50 fresh=43 market_pass=0
-[2026-11-23T00:17:49+00:00] grok daily budget 0/40 used, 0 no-response, $0.0000 (2026-11-23 UTC)
-[2026-11-23T00:17:49+00:00] run end {"discovered": 50, "skipped_recent": 7, "no_pair": 1, "market": {"mcap_too_low": 15, "liquidity_low": 2, "pumpfun_bonding_curve": 11, "missing:mcap_usd": 1, "mcap_too_high": 4, "too_old": 6, "missing:volume_h1_usd": 2, "volume_h1_low": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=14s
-[2026-11-23T00:17:49+00:00] second_look: pass end {"queued": 144, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
-[2026-11-23T00:17:49+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-11-23T00:18:06+00:00] scout: feed error trending_pools?page=1: 429
-[2026-11-23T00:18:06+00:00] scout: feed error trending_pools?page=1&duration=1h: 429
 [2026-11-23T00:18:06+00:00] scout: feed error new_pools?page=1: 429
 [2026-11-23T00:19:18+00:00] scout: pass end {"watch": 244, "a_qualify": 31, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=89s
 [2026-11-23T00:22:35+00:00] run start (LOG ONLY)
@@ -4998,3 +4991,10 @@
 [2026-12-16T17:10:53+00:00] second_look: pass end {"queued": 50, "due": 5, "rechecked": 5, "pass": 0, "opened": 0} elapsed=2s
 [2026-12-16T17:10:53+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
 [2026-12-16T17:12:06+00:00] scout: pass end {"watch": 150, "a_qualify": 35, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=73s
+[2026-12-16T17:15:42+00:00] run start (LOG ONLY)
+[2026-12-16T17:15:51+00:00] discovered=42 fresh=40 market_pass=0
+[2026-12-16T17:15:51+00:00] grok daily budget 0/40 used, 0 no-response, $0.0000 (2026-12-16 UTC)
+[2026-12-16T17:15:51+00:00] run end {"discovered": 42, "skipped_recent": 2, "no_pair": 1, "market": {"pumpfun_bonding_curve": 7, "mcap_too_low": 22, "volume_h1_low": 1, "mcap_too_high": 3, "missing:liquidity_usd": 1, "too_old": 4, "missing:mcap_usd": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=9s
+[2026-12-16T17:15:52+00:00] second_look: pass end {"queued": 50, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
+[2026-12-16T17:15:52+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-16T17:17:05+00:00] scout: pass end {"watch": 152, "a_qualify": 32, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=73s
