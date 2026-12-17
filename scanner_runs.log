@@ -1,12 +1,3 @@
-[2026-11-23T14:25:08+00:00] scout: paper: [pool/tp50_sl30] NOHR closed stop_loss -3.16 after fees
-[2026-11-23T14:25:08+00:00] scout: paper: [pool/target5] NOHR closed stop_loss -5.11 after fees
-[2026-11-23T14:25:08+00:00] scout: paper: [pool/hold] NOHR closed stop_loss -5.11 after fees
-[2026-11-23T14:25:08+00:00] scout: paper: [pool/tp50_sl30] MINELIUS closed take_profit +4.66 after fees
-[2026-11-23T14:25:08+00:00] scout: paper: [pool/target5] MINELIUS closed take_profit +4.66 after fees
-[2026-11-23T14:25:08+00:00] scout: paper: [pool/hold] UCASH closed stop_loss +2.22 after fees
-[2026-11-23T14:25:08+00:00] scout: paper: [pool/tp50_sl30] FSDV15 closed take_profit +4.66 after fees
-[2026-11-23T14:25:08+00:00] scout: paper: [pool/target5] FSDV15 closed take_profit +4.66 after fees
-[2026-11-23T14:25:08+00:00] scout: paper: [pool/hold] FSDV15 closed stop_loss -5.11 after fees
 [2026-11-23T14:25:53+00:00] scout: wait3 candles error 93uamrbD RuntimeError
 [2026-11-23T14:26:27+00:00] scout: pass end {"watch": 214, "a_qualify": 35, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=88s
 [2026-11-23T14:29:35+00:00] run start (LOG ONLY)
@@ -4998,3 +4989,12 @@
 [2026-12-17T03:32:16+00:00] scout: feed error new_pools?page=1: 429
 [2026-12-17T03:32:56+00:00] scout: wait3 candles error 4ABYVsSb RuntimeError
 [2026-12-17T03:33:51+00:00] scout: pass end {"watch": 224, "a_qualify": 29, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=105s
+[2026-12-17T03:36:56+00:00] run start (LOG ONLY)
+[2026-12-17T03:37:05+00:00] discovered=51 fresh=48 market_pass=0
+[2026-12-17T03:37:05+00:00] grok daily budget 0/40 used, 0 no-response, $0.0000 (2026-12-17 UTC)
+[2026-12-17T03:37:05+00:00] run end {"discovered": 51, "skipped_recent": 3, "no_pair": 0, "market": {"mcap_too_low": 26, "pumpfun_bonding_curve": 11, "missing:mcap_usd": 1, "too_old": 3, "liquidity_low": 3, "missing:volume_h1_usd": 3, "mcap_too_high": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=9s
+[2026-12-17T03:37:05+00:00] second_look: pass end {"queued": 60, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
+[2026-12-17T03:37:06+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-17T03:37:16+00:00] scout: feed error new_pools?page=1: 429
+[2026-12-17T03:37:56+00:00] scout: wait3 candles error FfyvE49z RuntimeError
+[2026-12-17T03:38:51+00:00] scout: pass end {"watch": 225, "a_qualify": 25, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=105s
