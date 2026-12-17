@@ -1768,6 +1768,24 @@
    "age_hours": 0.28,
    "checks": {},
    "done": false
+  },
+  "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": {
+   "mint": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
+   "symbol": "BITCAT",
+   "pair": "BHdg5uGFq8TknjxffQ2DQG2ZZH1Gz68txb7brVyZSwGe",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-17T21:17:25+00:00",
+   "rejected_ts": 1797542245,
+   "stage": "rugcheck",
+   "reason": "danger:Creator history of rugged tokens",
+   "reason_key": "rugcheck:danger",
+   "sources": "token-boosts,token-boosts/top",
+   "price_usd": 0.0001919,
+   "mcap_usd": 191984,
+   "liquidity_usd": 27091.37,
+   "age_hours": 3.83,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -1980,7 +1998,7 @@
    }
   },
   "2026-12-17": {
-   "total": 27,
+   "total": 28,
    "hours": {
     "03": 3,
     "03|market:mcap_too_low": 1,
@@ -2011,7 +2029,7 @@
     "market:mcap_too_low": 6,
     "market:pumpfun_bonding_curve": 6,
     "market:liquidity_low": 3,
-    "rugcheck:danger": 5,
+    "rugcheck:danger": 6,
     "rugcheck:lp_unlocked": 1,
     "rugcheck:top10": 1,
     "grok:skip": 2,
