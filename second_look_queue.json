@@ -1696,6 +1696,24 @@
    "age_hours": 1.35,
    "checks": {},
    "done": false
+  },
+  "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump": {
+   "mint": "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump",
+   "symbol": "XMAS",
+   "pair": "4fgZnCbYArdSiYggErqUacyREYeFhMXn1DEva38rGbRP",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-17T20:57:26+00:00",
+   "rejected_ts": 1797541046,
+   "stage": "rugcheck",
+   "reason": "danger:Low Liquidity",
+   "reason_key": "rugcheck:danger",
+   "sources": "token-profiles",
+   "price_usd": 0.0001389,
+   "mcap_usd": 138891,
+   "liquidity_usd": 23686.39,
+   "age_hours": 1.08,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -1908,7 +1926,7 @@
    }
   },
   "2026-12-17": {
-   "total": 23,
+   "total": 24,
    "hours": {
     "03": 3,
     "03|market:mcap_too_low": 1,
@@ -1935,7 +1953,7 @@
     "market:mcap_too_low": 5,
     "market:pumpfun_bonding_curve": 5,
     "market:liquidity_low": 3,
-    "rugcheck:danger": 4,
+    "rugcheck:danger": 5,
     "rugcheck:lp_unlocked": 1,
     "rugcheck:top10": 1,
     "grok:skip": 2,
