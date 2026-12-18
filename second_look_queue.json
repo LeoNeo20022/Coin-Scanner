@@ -1785,6 +1785,24 @@
    "age_hours": 0.51,
    "checks": {},
    "done": false
+  },
+  "2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump": {
+   "mint": "2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump",
+   "symbol": "BTC",
+   "pair": "52h6DeHBozsQSpVEbiqMdB4x5eomdTG6HuoxB3afibN",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-18T02:58:48+00:00",
+   "rejected_ts": 1797562728,
+   "stage": "rugcheck",
+   "reason": "danger:Low Liquidity",
+   "reason_key": "rugcheck:danger",
+   "sources": "token-profiles",
+   "price_usd": 0.0001186,
+   "mcap_usd": 118604,
+   "liquidity_usd": 21055.79,
+   "age_hours": 1.21,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2009,7 +2027,7 @@
    }
   },
   "2026-12-18": {
-   "total": 6,
+   "total": 7,
    "hours": {
     "00": 3,
     "00|market:liquidity_low": 1,
@@ -2024,7 +2042,8 @@
     "market:liquidity_low": 1,
     "market:mcap_too_low": 2,
     "market:pumpfun_bonding_curve": 2,
-    "market:too_new": 1
+    "market:too_new": 1,
+    "rugcheck:danger": 1
    }
   }
  }
