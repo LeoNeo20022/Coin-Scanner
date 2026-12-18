@@ -2378,6 +2378,24 @@
    "age_hours": 2.68,
    "checks": {},
    "done": false
+  },
+  "8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV": {
+   "mint": "8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV",
+   "symbol": "SAFEMARS",
+   "pair": "9iMuFE3G3aygLAKyykEYLxjLPSsPRL9wD9F46A9XkMeu",
+   "dex": "raydium",
+   "rejected_at": "2026-12-18T23:38:51+00:00",
+   "rejected_ts": 1797637131,
+   "stage": "market",
+   "reason": "sells_ge_buys_h1",
+   "reason_key": "market:sells_ge_buys_h1",
+   "sources": "token-profiles",
+   "price_usd": 0.0002109,
+   "mcap_usd": 210930,
+   "liquidity_usd": 29090.9,
+   "age_hours": 1.06,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2602,7 +2620,7 @@
    }
   },
   "2026-12-18": {
-   "total": 32,
+   "total": 33,
    "hours": {
     "00": 3,
     "00|market:liquidity_low": 1,
@@ -2636,8 +2654,9 @@
     "20": 2,
     "20|market:too_new": 1,
     "20|market:volume_h1_low": 1,
-    "23": 1,
-    "23|market:too_new": 1
+    "23": 2,
+    "23|market:too_new": 1,
+    "23|market:sells_ge_buys_h1": 1
    },
    "reasons": {
     "market:liquidity_low": 6,
@@ -2649,7 +2668,8 @@
     "market:volume_h1_low": 2,
     "rugcheck:insiders": 2,
     "rugcheck:lp_unlocked": 1,
-    "grok:skip": 1
+    "grok:skip": 1,
+    "market:sells_ge_buys_h1": 1
    }
   }
  }
