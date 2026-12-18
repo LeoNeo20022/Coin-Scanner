@@ -2158,6 +2158,24 @@
    "age_hours": 0.69,
    "checks": {},
    "done": false
+  },
+  "FoLiouEEwAbCRfjTwmVMCYD5Q6cpVHeGfh2gLZXMmeta": {
+   "mint": "FoLiouEEwAbCRfjTwmVMCYD5Q6cpVHeGfh2gLZXMmeta",
+   "symbol": "FOLIO",
+   "pair": "C9XqxtezY2dp4dzqYPrWgd5pFewHHVSSKfCj1Xcqq4Px",
+   "dex": "meteora",
+   "rejected_at": "2026-12-18T20:09:59+00:00",
+   "rejected_ts": 1797624599,
+   "stage": "market",
+   "reason": "volume_h1_low",
+   "reason_key": "market:volume_h1_low",
+   "sources": "token-profiles",
+   "price_usd": 0.02499,
+   "mcap_usd": 644964,
+   "liquidity_usd": 22498.73,
+   "age_hours": 1.07,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2382,7 +2400,7 @@
    }
   },
   "2026-12-18": {
-   "total": 25,
+   "total": 26,
    "hours": {
     "00": 3,
     "00|market:liquidity_low": 1,
@@ -2413,8 +2431,9 @@
     "19": 2,
     "19|market:too_new": 1,
     "19|market:liquidity_low": 1,
-    "20": 1,
-    "20|market:too_new": 1
+    "20": 2,
+    "20|market:too_new": 1,
+    "20|market:volume_h1_low": 1
    },
    "reasons": {
     "market:liquidity_low": 6,
@@ -2423,7 +2442,7 @@
     "market:too_new": 3,
     "rugcheck:danger": 1,
     "rugcheck:top10": 1,
-    "market:volume_h1_low": 1,
+    "market:volume_h1_low": 2,
     "rugcheck:insiders": 1
    }
   }
