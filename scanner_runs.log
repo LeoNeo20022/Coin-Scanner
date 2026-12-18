@@ -1,23 +1,3 @@
-[2026-11-25T15:20:45+00:00] scout: pass end {"watch": 172, "a_qualify": 25, "a_open": 0, "b_eval": 5, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=94s
-[2026-11-25T15:23:58+00:00] run start (LOG ONLY)
-[2026-11-25T15:24:07+00:00] discovered=53 fresh=50 market_pass=0
-[2026-11-25T15:24:07+00:00] grok daily budget 1/40 used, 0 no-response, $0.0027 (2026-11-25 UTC)
-[2026-11-25T15:24:07+00:00] run end {"discovered": 53, "skipped_recent": 3, "no_pair": 2, "market": {"pumpfun_bonding_curve": 20, "mcap_too_low": 12, "too_new": 1, "liquidity_low": 3, "too_old": 8, "mcap_too_high": 2, "missing:volume_h1_usd": 1, "missing:mcap_usd": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=10s
-[2026-11-25T15:24:10+00:00] second_look: pass end {"queued": 124, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=2s
-[2026-11-25T15:24:10+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-11-25T15:24:22+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
-[2026-11-25T15:24:22+00:00] scout: feed error new_pools?page=1: 429
-[2026-11-25T15:24:56+00:00] scout: wait3 candles error FaWEANo8 RuntimeError
-[2026-11-25T15:25:51+00:00] scout: pass end {"watch": 172, "a_qualify": 26, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=102s
-[2026-11-25T23:22:34+00:00] run start (LOG ONLY)
-[2026-11-25T23:22:46+00:00] discovered=69 fresh=68 market_pass=1
-[2026-11-25T23:22:46+00:00] grok daily budget 1/40 used, 0 no-response, $0.0027 (2026-11-25 UTC)
-[2026-11-25T23:22:56+00:00] grok call 8.7s model=grok-4.3 tokens=997+84 reasoning=646
-[2026-11-25T23:22:56+00:00] grok [rugcheck] NORFEATH 3gmFG4sF… -> BUY (0.75) Strong sustained buys (13k h1, 769 m5) vs sells with clean distribution (top10 8.3%) and zero warnings. Volume remains elevated relative to mcap after early spike. | risk: 1398% h6 run-up leaves room for profit-taking despite recent cooling
-[2026-11-25T23:22:56+00:00] paper BUY $10 NORFEATH @ 0.0006876
-[2026-11-25T23:22:56+00:00] paper SHADOW BUY [target5] $10 NORFEATH @ 0.0006876
-[2026-11-25T23:22:56+00:00] paper SHADOW BUY [scalp] $10 NORFEATH @ 0.0006876
-[2026-11-25T23:22:58+00:00] run end {"discovered": 69, "skipped_recent": 1, "no_pair": 0, "market": {"pumpfun_bonding_curve": 25, "too_new": 2, "mcap_too_low": 21, "liquidity_low": 3, "missing:liquidity_usd": 1, "missing:mcap_usd": 3, "too_old": 8, "mcap_too_high": 3, "volume_h1_low": 1}, "rug": {}, "grok": 1, "BUY": 1, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 3} elapsed=23s
 [2026-11-25T23:23:00+00:00] second_look: 24h Claudium GDBny2qK… (rejected market:pumpfun_bonding_curve) -> fail: pumpfun_bonding_curve [dead: no_volume_24h]
 [2026-11-25T23:23:00+00:00] second_look: 24h JOEY CR4Tks2H… (rejected market:mcap_too_low) -> fail: mcap_too_low
 [2026-11-25T23:23:00+00:00] second_look: 24h Noiz Adgt7dse… (rejected market:liquidity_low) -> fail: liquidity_low
@@ -4998,3 +4978,23 @@
 [2026-12-18T20:30:44+00:00] scout: wait3 candles error 2kt3KXz3 RuntimeError
 [2026-12-18T20:31:15+00:00] scout: wait3 candles error EHVvZCYe RuntimeError
 [2026-12-18T20:31:43+00:00] scout: pass end {"watch": 325, "a_qualify": 35, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=104s
+[2026-12-18T23:13:42+00:00] run start (LOG ONLY)
+[2026-12-18T23:13:51+00:00] discovered=51 fresh=51 market_pass=4
+[2026-12-18T23:13:51+00:00] grok daily budget 0/40 used, 0 no-response, $0.0000 (2026-12-18 UTC)
+[2026-12-18T23:13:59+00:00] grok call 6.3s model=grok-4.3 tokens=996+78 reasoning=566
+[2026-12-18T23:13:59+00:00] grok [rugcheck] ATTENTION AuTqcAXu… -> SKIP (0.75) 82% h1 and 416% h6 gains on a 1.15h token point to blow-off top already in progress. Buying pressure remains but volume and price action look like late-stage spike. | risk: Entering after parabolic move often means catching the exit liquidity
+[2026-12-18T23:14:07+00:00] run end {"discovered": 51, "skipped_recent": 0, "no_pair": 3, "market": {"pumpfun_bonding_curve": 17, "mcap_too_low": 15, "too_new": 1, "missing:mcap_usd": 3, "mcap_too_high": 1, "too_old": 4, "liquidity_low": 1, "missing:volume_h1_usd": 1, "volume_h1_low": 1}, "rug": {"danger:Creator history of rugged tokens": 2, "insiders": 1}, "grok": 1, "BUY": 0, "SKIP": 1, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 5} elapsed=25s
+[2026-12-18T23:14:08+00:00] second_look: 24h bob AtzmPjrm… (rejected market:pumpfun_bonding_curve) -> fail: pumpfun_bonding_curve [dead: no_volume_24h]
+[2026-12-18T23:14:08+00:00] second_look: 24h absorb E6J6Ud1N… (rejected market:mcap_too_low) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
+[2026-12-18T23:14:08+00:00] second_look: 24h TOYS JAup4CEo… (rejected market:too_new) -> fail: mcap_too_low [dead: price_-90%]
+[2026-12-18T23:14:08+00:00] second_look: 24h AssCoin 6CTVRy1p… (rejected rugcheck:danger) -> fail: mcap_too_low [dead: price_-90%]
+[2026-12-18T23:14:08+00:00] second_look: 24h DOOM AfBoqdfR… (rejected rugcheck:danger) -> fail: missing:volume_h1_usd [dead: price_-90%]
+[2026-12-18T23:14:08+00:00] second_look: 24h XMAS DtdhEpRo… (rejected rugcheck:danger) -> fail: missing:volume_h1_usd [dead: price_-90%]
+[2026-12-18T23:14:08+00:00] second_look: 24h SHROOM E49uyRUf… (rejected market:pumpfun_bonding_curve) -> fail: mcap_too_low
+[2026-12-18T23:14:08+00:00] second_look: 24h CHRISTMASS 35yYMzNE… (rejected market:too_new) -> fail: missing:volume_h1_usd [dead: price_-90%]
+[2026-12-18T23:14:08+00:00] second_look: pass end {"queued": 96, "due": 10, "rechecked": 8, "pass": 0, "opened": 0} elapsed=2s
+[2026-12-18T23:14:08+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-18T23:14:10+00:00] scout: paper: [pool/target5] pixel closed stop_loss -5.11 after fees
+[2026-12-18T23:14:10+00:00] scout: paper: [pool/hold] pixel closed stop_loss -5.11 after fees
+[2026-12-18T23:14:56+00:00] scout: wait3 candles error Dzsv2RBK RuntimeError
+[2026-12-18T23:15:50+00:00] scout: pass end {"watch": 313, "a_qualify": 45, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=102s
