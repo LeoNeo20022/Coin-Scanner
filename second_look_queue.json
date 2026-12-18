@@ -2018,6 +2018,24 @@
    "age_hours": 0.14,
    "checks": {},
    "done": false
+  },
+  "AVgi5hmrcp5Qb1VS5tWgqc3i7v51DySWPqRSa1cQETCH": {
+   "mint": "AVgi5hmrcp5Qb1VS5tWgqc3i7v51DySWPqRSa1cQETCH",
+   "symbol": "BCAT",
+   "pair": "4QxnWPzXuFNsMDELF2LUp3ZDopTvrjfu1vV3EQ2ryosf",
+   "dex": "meteora",
+   "rejected_at": "2026-12-18T09:18:19+00:00",
+   "rejected_ts": 1797585499,
+   "stage": "market",
+   "reason": "liquidity_low",
+   "reason_key": "market:liquidity_low",
+   "sources": "token-profiles",
+   "price_usd": 5.394e-05,
+   "mcap_usd": 53945,
+   "liquidity_usd": 15187.42,
+   "age_hours": 108.24,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2242,7 +2260,7 @@
    }
   },
   "2026-12-18": {
-   "total": 15,
+   "total": 16,
    "hours": {
     "00": 3,
     "00|market:liquidity_low": 1,
@@ -2259,12 +2277,13 @@
     "08": 2,
     "08|market:pumpfun_bonding_curve": 1,
     "08|market:mcap_too_low": 1,
-    "09": 2,
+    "09": 3,
     "09|market:mcap_too_low": 1,
-    "09|market:pumpfun_bonding_curve": 1
+    "09|market:pumpfun_bonding_curve": 1,
+    "09|market:liquidity_low": 1
    },
    "reasons": {
-    "market:liquidity_low": 2,
+    "market:liquidity_low": 3,
     "market:mcap_too_low": 5,
     "market:pumpfun_bonding_curve": 5,
     "market:too_new": 1,
