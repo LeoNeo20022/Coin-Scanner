@@ -1,5 +1,17 @@
 {
  "watch": {
+  "ARN36appEFL3o7x93bhsEL24Wdtkb6jCM7RUyBbuETCH": {
+   "t": 1797624298,
+   "src": "gt:trending_pools"
+  },
+  "GL3mhFMoUT6756B5wqW5EKu1cZxkfJTgmiDV9tBCm3gq": {
+   "t": 1797624298,
+   "src": "gt:new_pools"
+  },
+  "J9cTn8jbHaQBTSYQUqE5fUTooqA4neivMXQzeWYtpump": {
+   "t": 1797624298,
+   "src": "scanner"
+  },
   "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": {
    "t": 1797624000,
    "src": "gt:trending_pools"
@@ -1387,18 +1399,6 @@
   "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump": {
    "t": 1797463491,
    "src": "gt:trending_pools"
-  },
-  "3VWnq8UhvSsF3LHKtzGcZqSUUV9PGKDoCuwCBFEkYaja": {
-   "t": 1797463491,
-   "src": "scanner"
-  },
-  "Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump": {
-   "t": 1797463491,
-   "src": "scanner"
-  },
-  "21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump": {
-   "t": 1797463491,
-   "src": "scanner"
   }
  },
  "evals": {
@@ -1417,7 +1417,7 @@
   "Eu5M91QVi13iFKue3mW9LugygZwan6VJr9i3YsWUKJDk": 1797479526,
   "4ABZqKuyAqphffXWNXK3ZfViPAWygEM6yvJJfproJ5sb": 1797479526,
   "EEKw8i912uKz17Mewak4MrYFxoQZhjsowcyPMqxzpump": 1797477734,
-  "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump": 1797608483,
+  "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump": 1797624298,
   "APKu58T8JotvU8ua9LoJejH3ktzSTxFmcmF9P9sTpump": 1797478925,
   "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump": 1797478925,
   "JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump": 1797503972,
@@ -1430,7 +1430,7 @@
   "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797525012,
   "FZaLk4cFmdiAC84E4XWTnaHvL6aZFYWoNMRhUpx16Zer": 1797525012,
   "5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump": 1797525012,
-  "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump": 1797608183,
+  "AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump": 1797624298,
   "Bf8jtQqWvNHkxVPfXcasxKkFkbrvuMNVbaq6EDxnpump": 1797541343,
   "3fgkgqHanXxAZeU4VrCQxqahJ6iXBdY5zhtwYoibpump": 1797541946,
   "BHF5Z9irpsygdPuFrNLoTUYXh68NdWWBoPJ1rcPVKDJD": 1797541946,
@@ -1449,7 +1449,7 @@
   "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump": 1797608483,
   "3pFhYK2maQYyVfuNJDs6FgutLPaMhfvR6PbZco5ppump": 1797551619,
   "64mWsEy5xqPX5Ysvo3624pXsUL1aVn9b9zBm4xxjpump": 1797553716,
-  "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": 1797608483,
+  "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": 1797624298,
   "FCuRnHGymnLEhemtVm1P3wvLLz7PZEJPA6mA7D2jpump": 1797608783,
   "FH35e98wcQnL743HvpkcpAX8Nh9wKSKjtkBhQrDFpump": 1797551619,
   "87teUipoqS1vFDDDRSgNRmKKdNysNA4cC3iUTMy1Wqno": 1797562425,
@@ -1460,13 +1460,12 @@
   "9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump": 1797551914,
   "8xochELe6NSu6rY27L4JRJfEnbpoy8ZCGqh6ztzxpump": 1797552214,
   "AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch": 1797609384,
-  "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": 1797608183,
+  "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": 1797624298,
   "H3wbaX1bs6Djv5waLCpjVWn8Q1oPnvTBdfzZfk8npump": 1797562728,
   "9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump": 1797552214,
   "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": 1797608183,
   "76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump": 1797585199,
   "7vQVyJtye33J1wYihCwCEd8f5hKm6nG67doDHvXFpump": 1797552814,
-  "3VWnq8UhvSsF3LHKtzGcZqSUUV9PGKDoCuwCBFEkYaja": 1797608183,
   "2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump": 1797563925,
   "nCCavdnbMmES3rCE4PKtxhphvCGuyJqBHm93zNHpump": 1797608783,
   "BEjY7UpzkHYdxihFbb39mZymWUJackgPPXeZbyZdK5bt": 1797562126,
@@ -1500,7 +1499,7 @@
   "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": 1797609683,
   "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump": 1797607883,
   "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": 1797607883,
-  "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump": 1797608183,
+  "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump": 1797624298,
   "HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": 1797609384,
   "F8NPLbmkDMoetcmH4pivpiRKJyzD81WUxmepmqGvSmqd": 1797609384,
   "FDzVCoigr5633pjLx3j35N1XbXuatnSaSothpTHJFhPw": 1797609683,
@@ -1514,7 +1513,8 @@
   "9uShinH4akNZ83hv6BrqYU1H51tf6bNct4Q68e5wdLWX": 1797624000,
   "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump": 1797624000,
   "5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump": 1797624000,
-  "4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump": 1797624000
+  "4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump": 1797624000,
+  "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump": 1797624298
  },
  "cool": {
   "pool|GaNKmUiCCXAfiZUaJF33P36ETAe78XQA4iMUAA7EqRMe": 1797629185,
@@ -1528,7 +1528,10 @@
   "pool|Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm": 1797645304,
   "pool|HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797645600,
   "pool|2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797645600,
-  "pool|9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797645600
+  "pool|9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797645600,
+  "pool|A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump": 1797645898,
+  "pool|AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch": 1797645898,
+  "pool|C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": 1797645898
  },
  "decimals": {
   "VFck39CHFLoX74ws4YzioK61TAGe1QTQB3tma7Rpump": 6,
