@@ -1977,6 +1977,42 @@
    "age_hours": 1.18,
    "checks": {},
    "done": false
+  },
+  "QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump": {
+   "mint": "QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump",
+   "symbol": "RTM",
+   "pair": "CMYPDERVWcxaBMJ3uvgZaozp1nnC2PkSR5gkisfjsAzr",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-18T16:01:23+00:00",
+   "rejected_ts": 1797609683,
+   "stage": "market",
+   "reason": "liquidity_low",
+   "reason_key": "market:liquidity_low",
+   "sources": "token-profiles,token-boosts,token-boosts/top",
+   "price_usd": 5.291e-05,
+   "mcap_usd": 52919,
+   "liquidity_usd": 14333.81,
+   "age_hours": 1.7,
+   "checks": {},
+   "done": false
+  },
+  "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": {
+   "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
+   "symbol": "Matrioshka",
+   "pair": "HptCNkbHeCKARmC6nzNRaRKDBtxk5qHDuVJ9224MjNKq",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-18T16:01:23+00:00",
+   "rejected_ts": 1797609683,
+   "stage": "market",
+   "reason": "volume_h1_low",
+   "reason_key": "market:volume_h1_low",
+   "sources": "community-takeovers",
+   "price_usd": 0.0001465,
+   "mcap_usd": 146450,
+   "liquidity_usd": 27194.12,
+   "age_hours": 60.98,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2201,7 +2237,7 @@
    }
   },
   "2026-12-18": {
-   "total": 19,
+   "total": 21,
    "hours": {
     "00": 3,
     "00|market:liquidity_low": 1,
@@ -2225,15 +2261,19 @@
     "15": 3,
     "15|market:pumpfun_bonding_curve": 1,
     "15|market:liquidity_low": 1,
-    "15|market:mcap_too_low": 1
+    "15|market:mcap_too_low": 1,
+    "16": 2,
+    "16|market:liquidity_low": 1,
+    "16|market:volume_h1_low": 1
    },
    "reasons": {
-    "market:liquidity_low": 4,
+    "market:liquidity_low": 5,
     "market:mcap_too_low": 6,
     "market:pumpfun_bonding_curve": 6,
     "market:too_new": 1,
     "rugcheck:danger": 1,
-    "rugcheck:top10": 1
+    "rugcheck:top10": 1,
+    "market:volume_h1_low": 1
    }
   }
  }
