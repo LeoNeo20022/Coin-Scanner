@@ -2176,6 +2176,24 @@
    "age_hours": 1.07,
    "checks": {},
    "done": false
+  },
+  "A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump": {
+   "mint": "A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump",
+   "symbol": "CLANKER",
+   "pair": "4c4E8AvMUxAiXuNTMYVfyGRHYUi2T4eEArcr1prwCT1B",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-18T20:15:01+00:00",
+   "rejected_ts": 1797624901,
+   "stage": "rugcheck",
+   "reason": "lp_unlocked",
+   "reason_key": "rugcheck:lp_unlocked",
+   "sources": "token-profiles",
+   "price_usd": 0.0001239,
+   "mcap_usd": 123985,
+   "liquidity_usd": 31895.18,
+   "age_hours": 1.03,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2400,7 +2418,7 @@
    }
   },
   "2026-12-18": {
-   "total": 26,
+   "total": 27,
    "hours": {
     "00": 3,
     "00|market:liquidity_low": 1,
@@ -2443,7 +2461,8 @@
     "rugcheck:danger": 1,
     "rugcheck:top10": 1,
     "market:volume_h1_low": 2,
-    "rugcheck:insiders": 1
+    "rugcheck:insiders": 1,
+    "rugcheck:lp_unlocked": 1
    }
   }
  }
