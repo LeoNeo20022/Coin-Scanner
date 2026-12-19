@@ -2687,6 +2687,24 @@
    "age_hours": 0.68,
    "checks": {},
    "done": false
+  },
+  "FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump": {
+   "mint": "FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump",
+   "symbol": "HUG",
+   "pair": "9MBQrnzokQtjvAdgRJMx9pJBefFwJxXuNeHRGaW8f2BJ",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-19T18:18:08+00:00",
+   "rejected_ts": 1797704288,
+   "stage": "market",
+   "reason": "liquidity_low",
+   "reason_key": "market:liquidity_low",
+   "sources": "token-profiles",
+   "price_usd": 5.387e-05,
+   "mcap_usd": 53811,
+   "liquidity_usd": 14692.99,
+   "age_hours": 2.1,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -2944,7 +2962,7 @@
    }
   },
   "2026-12-19": {
-   "total": 23,
+   "total": 24,
    "hours": {
     "02": 3,
     "02|market:too_new": 1,
@@ -2969,8 +2987,9 @@
     "17|market:mcap_too_low": 1,
     "17|market:pumpfun_bonding_curve": 1,
     "17|market:liquidity_low": 1,
-    "18": 1,
-    "18|market:too_new": 1
+    "18": 2,
+    "18|market:too_new": 1,
+    "18|market:liquidity_low": 1
    },
    "reasons": {
     "market:too_new": 2,
@@ -2978,7 +2997,7 @@
     "market:pumpfun_bonding_curve": 6,
     "rugcheck:lp_unlocked": 3,
     "grok:skip": 1,
-    "market:liquidity_low": 4,
+    "market:liquidity_low": 5,
     "rugcheck:danger": 1
    }
   }
