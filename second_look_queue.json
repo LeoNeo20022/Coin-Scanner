@@ -3541,6 +3541,24 @@
    "age_hours": 3.17,
    "checks": {},
    "done": false
+  },
+  "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH": {
+   "mint": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH",
+   "symbol": "ETHCH",
+   "pair": "JAJAEj3FMvMod3FvJoWCHFA3AAx8WuRH7dYyLWXCHfhe",
+   "dex": "raydium",
+   "rejected_at": "2026-12-20T21:52:51+00:00",
+   "rejected_ts": 1797803571,
+   "stage": "rugcheck",
+   "reason": "lp_unlocked",
+   "reason_key": "rugcheck:lp_unlocked",
+   "sources": "token-profiles,token-boosts,token-boosts/top",
+   "price_usd": 0.0001193,
+   "mcap_usd": 119342,
+   "liquidity_usd": 24486.93,
+   "age_hours": 1.07,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -3825,7 +3843,7 @@
    }
   },
   "2026-12-20": {
-   "total": 24,
+   "total": 25,
    "hours": {
     "00": 3,
     "00|market:mcap_too_low": 1,
@@ -3859,7 +3877,7 @@
     "market:pumpfun_bonding_curve": 6,
     "market:too_new": 4,
     "rugcheck:insiders": 1,
-    "rugcheck:lp_unlocked": 3,
+    "rugcheck:lp_unlocked": 4,
     "grok:skip": 1,
     "market:liquidity_low": 3
    }
