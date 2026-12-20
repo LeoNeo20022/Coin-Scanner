@@ -3010,7 +3010,14 @@
    "mcap_usd": 141501,
    "liquidity_usd": 25480.1,
    "age_hours": 34.96,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-20T21:42:51+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_low"
+    }
+   },
    "done": false
   },
   "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": {
