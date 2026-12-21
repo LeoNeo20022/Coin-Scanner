@@ -3654,7 +3654,9 @@
  },
  "BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump": {
   "market_logged": 1797868022.683071,
-  "market_reason": "too_new"
+  "market_reason": "too_new",
+  "judged": 1797868326.714557,
+  "symbol": "CTOLY"
  },
  "uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump": {
   "market_logged": 1797868022.683071,
@@ -3700,8 +3702,8 @@
   "market_reason": "missing:mcap_usd"
  },
  "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump": {
-  "market_logged": 1797868022.683071,
-  "market_reason": "mcap_too_low"
+  "market_logged": 1797868326.714557,
+  "market_reason": "liquidity_low"
  },
  "BxBPb7SiGWqXJCDVbuRuqVbaFCgL2qZUuUGYJrVZpump": {
   "market_logged": 1797868022.683071,
@@ -3734,5 +3736,9 @@
  "EZYmWw5ZhNAAsm3RVrPUQJZkJu6W31YZFjV5LvW4pump": {
   "market_logged": 1797868022.683071,
   "market_reason": "missing:volume_h1_usd"
+ },
+ "6CrLyQMzHXfkGJhUsURCNP5jvsovFHYCZZVhWtaApump": {
+  "market_logged": 1797868326.714557,
+  "market_reason": "pumpfun_bonding_curve"
  }
 }
