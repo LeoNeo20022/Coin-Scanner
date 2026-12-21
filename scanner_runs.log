@@ -1,13 +1,3 @@
-[2026-11-30T00:56:03+00:00] scout: paper: [pool/target5] WINTER closed stop_loss -5.11 after fees
-[2026-11-30T00:56:03+00:00] scout: paper: [pool/hold] WINTER closed stop_loss -5.11 after fees
-[2026-11-30T00:56:03+00:00] scout: paper: [pool/tp50_sl30] MoonDoge closed stop_loss -3.16 after fees
-[2026-11-30T00:56:03+00:00] scout: paper: [pool/target5] MoonDoge closed stop_loss -5.11 after fees
-[2026-11-30T00:56:03+00:00] scout: paper: [pool/hold] MoonDoge closed stop_loss -5.11 after fees
-[2026-11-30T00:56:15+00:00] scout: feed error trending_pools?page=1: 429
-[2026-11-30T00:56:15+00:00] scout: feed error trending_pools?page=1&duration=1h: 429
-[2026-11-30T00:56:15+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
-[2026-11-30T00:56:15+00:00] scout: feed error new_pools?page=1: 429
-[2026-11-30T00:57:15+00:00] scout: pass end {"watch": 201, "a_qualify": 29, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=85s
 [2026-11-30T01:00:04+00:00] run start (LOG ONLY)
 [2026-11-30T01:00:13+00:00] discovered=42 fresh=36 market_pass=1
 [2026-11-30T01:00:13+00:00] grok daily budget 2/40 used, 0 no-response, $0.0058 (2026-11-30 UTC)
@@ -4998,3 +4988,13 @@
 [2026-12-21T23:05:31+00:00] scout: feed error new_pools?page=1: 429
 [2026-12-21T23:06:07+00:00] scout: wait3 candles error 6tnF34oy RuntimeError
 [2026-12-21T23:06:57+00:00] scout: pass end {"watch": 301, "a_qualify": 38, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=100s
+[2026-12-21T23:10:08+00:00] run start (LOG ONLY)
+[2026-12-21T23:10:17+00:00] discovered=58 fresh=54 market_pass=0
+[2026-12-21T23:10:17+00:00] grok daily budget 5/40 used, 0 no-response, $0.0132 (2026-12-21 UTC)
+[2026-12-21T23:10:17+00:00] run end {"discovered": 58, "skipped_recent": 4, "no_pair": 0, "market": {"pumpfun_bonding_curve": 18, "mcap_too_low": 23, "liquidity_low": 4, "too_new": 1, "missing:liquidity_usd": 1, "too_old": 5, "missing:volume_h1_usd": 1, "mcap_too_high": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=10s
+[2026-12-21T23:10:17+00:00] second_look: pass end {"queued": 151, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
+[2026-12-21T23:10:17+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-21T23:10:31+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
+[2026-12-21T23:10:31+00:00] scout: feed error new_pools?page=1: 429
+[2026-12-21T23:11:08+00:00] scout: wait3 candles error 6wwCquzW RuntimeError
+[2026-12-21T23:11:17+00:00] scout: pass end {"watch": 301, "a_qualify": 42, "a_open": 0, "b_eval": 3, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=60s
