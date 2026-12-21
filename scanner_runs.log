@@ -1,13 +1,3 @@
-[2026-11-29T19:27:27+00:00] run start (LOG ONLY)
-[2026-11-29T19:27:37+00:00] discovered=47 fresh=41 market_pass=0
-[2026-11-29T19:27:37+00:00] grok daily budget 5/40 used, 0 no-response, $0.0147 (2026-11-29 UTC)
-[2026-11-29T19:27:37+00:00] run end {"discovered": 47, "skipped_recent": 6, "no_pair": 1, "market": {"pumpfun_bonding_curve": 15, "mcap_too_low": 14, "too_old": 6, "mcap_too_high": 2, "missing:volume_h1_usd": 2, "liquidity_low": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=10s
-[2026-11-29T19:27:39+00:00] second_look: pass end {"queued": 111, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=2s
-[2026-11-29T19:27:39+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-11-29T19:28:15+00:00] scout: feed error trending_pools?page=1: 429
-[2026-11-29T19:28:15+00:00] scout: feed error trending_pools?page=1&duration=1h: 429
-[2026-11-29T19:28:15+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
-[2026-11-29T19:28:15+00:00] scout: feed error new_pools?page=1: 429
 [2026-11-29T19:29:14+00:00] scout: pass end {"watch": 211, "a_qualify": 35, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=95s
 [2026-11-30T00:55:04+00:00] run start (LOG ONLY)
 [2026-11-30T00:55:14+00:00] discovered=43 fresh=41 market_pass=4
@@ -4998,3 +4988,13 @@
 [2026-12-21T22:51:19+00:00] scout: wait3 candles error 9MX6LvQ3 RuntimeError
 [2026-12-21T22:52:15+00:00] scout: wait3 candles error 6mfa9Hkj RuntimeError
 [2026-12-21T22:52:16+00:00] scout: pass end {"watch": 299, "a_qualify": 40, "a_open": 0, "b_eval": 5, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=116s
+[2026-12-21T22:55:07+00:00] run start (LOG ONLY)
+[2026-12-21T22:55:17+00:00] discovered=57 fresh=53 market_pass=0
+[2026-12-21T22:55:17+00:00] grok daily budget 5/40 used, 0 no-response, $0.0132 (2026-12-21 UTC)
+[2026-12-21T22:55:17+00:00] run end {"discovered": 57, "skipped_recent": 4, "no_pair": 0, "market": {"too_new": 2, "mcap_too_low": 24, "missing:liquidity_usd": 1, "pumpfun_bonding_curve": 16, "liquidity_low": 3, "too_old": 5, "missing:volume_h1_usd": 1, "mcap_too_high": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=9s
+[2026-12-21T22:55:18+00:00] second_look: 24h Hoppy DeSpDvi6… (rejected market:liquidity_low) -> fail: mcap_too_low
+[2026-12-21T22:55:18+00:00] second_look: pass end {"queued": 149, "due": 1, "rechecked": 1, "pass": 0, "opened": 0} elapsed=2s
+[2026-12-21T22:55:18+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-21T22:55:29+00:00] scout: feed error new_pools?page=1: 429
+[2026-12-21T22:56:07+00:00] scout: wait3 candles error dj32WX6v RuntimeError
+[2026-12-21T22:56:57+00:00] scout: pass end {"watch": 301, "a_qualify": 37, "a_open": 1, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=98s
