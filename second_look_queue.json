@@ -3498,7 +3498,14 @@
    "mcap_usd": 141539,
    "liquidity_usd": 23590.08,
    "age_hours": 0.24,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-22T23:01:38+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump": {
@@ -3516,7 +3523,14 @@
    "mcap_usd": 62005,
    "liquidity_usd": 17698.18,
    "age_hours": 890.01,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-22T23:01:38+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "liquidity_low"
+    }
+   },
    "done": false
   },
   "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": {
@@ -4058,6 +4072,42 @@
    "age_hours": 1.06,
    "checks": {},
    "done": false
+  },
+  "3zH8zYYakfdYh7muotDEjkUVY2bBT21f2aLu4YoSPHCE": {
+   "mint": "3zH8zYYakfdYh7muotDEjkUVY2bBT21f2aLu4YoSPHCE",
+   "symbol": "ZINU",
+   "pair": "CV3R5UYZhzW5qWjTXVWHx2VTgPxU5GfU5zzQ1Z7kZkXR",
+   "dex": "raydium",
+   "rejected_at": "2026-12-22T23:01:36+00:00",
+   "rejected_ts": 1797980496,
+   "stage": "market",
+   "reason": "liquidity_low",
+   "reason_key": "market:liquidity_low",
+   "sources": "token-profiles",
+   "price_usd": 5.554e-05,
+   "mcap_usd": 55549,
+   "liquidity_usd": 15756.12,
+   "age_hours": 0.26,
+   "checks": {},
+   "done": false
+  },
+  "DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW": {
+   "mint": "DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW",
+   "symbol": "KISHU",
+   "pair": "HTfJcYktsabfgfg9eS4E6aBv4moJZS4xwkGX3mvodVrT",
+   "dex": "raydium",
+   "rejected_at": "2026-12-22T23:01:36+00:00",
+   "rejected_ts": 1797980496,
+   "stage": "market",
+   "reason": "too_new",
+   "reason_key": "market:too_new",
+   "sources": "token-profiles",
+   "price_usd": 0.0001082,
+   "mcap_usd": 108214,
+   "liquidity_usd": 23208.25,
+   "age_hours": 0.74,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4373,7 +4423,7 @@
    }
   },
   "2026-12-22": {
-   "total": 30,
+   "total": 32,
    "hours": {
     "03": 3,
     "03|market:too_new": 1,
@@ -4401,11 +4451,14 @@
     "22": 3,
     "22|market:too_new": 1,
     "22|market:mcap_too_low": 1,
-    "22|market:volume_h1_low": 1
+    "22|market:volume_h1_low": 1,
+    "23": 2,
+    "23|market:liquidity_low": 1,
+    "23|market:too_new": 1
    },
    "reasons": {
-    "market:too_new": 2,
-    "market:liquidity_low": 4,
+    "market:too_new": 3,
+    "market:liquidity_low": 5,
     "market:pumpfun_bonding_curve": 6,
     "rugcheck:insiders": 1,
     "market:mcap_too_low": 6,
