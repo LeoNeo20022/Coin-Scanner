@@ -4072,6 +4072,24 @@
    "age_hours": 0.43,
    "checks": {},
    "done": false
+  },
+  "9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump": {
+   "mint": "9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump",
+   "symbol": "J*B",
+   "pair": "AonTRyCj54BaZWb1KVRSxYYyuUvLpAmZHCw5Kyt8DpxT",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-22T03:46:21+00:00",
+   "rejected_ts": 1797911181,
+   "stage": "rugcheck",
+   "reason": "insiders",
+   "reason_key": "rugcheck:insiders",
+   "sources": "token-profiles",
+   "price_usd": 0.000156,
+   "mcap_usd": 155753,
+   "liquidity_usd": 34010,
+   "age_hours": 1.03,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4387,7 +4405,7 @@
    }
   },
   "2026-12-22": {
-   "total": 3,
+   "total": 4,
    "hours": {
     "03": 3,
     "03|market:too_new": 1,
@@ -4397,7 +4415,8 @@
    "reasons": {
     "market:too_new": 1,
     "market:liquidity_low": 1,
-    "market:pumpfun_bonding_curve": 1
+    "market:pumpfun_bonding_curve": 1,
+    "rugcheck:insiders": 1
    }
   }
  }
