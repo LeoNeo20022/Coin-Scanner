@@ -4005,6 +4005,24 @@
    "age_hours": 23.06,
    "checks": {},
    "done": false
+  },
+  "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": {
+   "mint": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
+   "symbol": "ROBO",
+   "pair": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-22T22:41:35+00:00",
+   "rejected_ts": 1797979295,
+   "stage": "rugcheck",
+   "reason": "lp_unlocked",
+   "reason_key": "rugcheck:lp_unlocked",
+   "sources": "token-profiles",
+   "price_usd": 0.0001912,
+   "mcap_usd": 191121,
+   "liquidity_usd": 59599.94,
+   "age_hours": 1.06,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4320,7 +4338,7 @@
    }
   },
   "2026-12-22": {
-   "total": 29,
+   "total": 30,
    "hours": {
     "03": 3,
     "03|market:too_new": 1,
@@ -4360,7 +4378,7 @@
     "grok:skip": 2,
     "rugcheck:danger": 2,
     "market:volume_h1_low": 1,
-    "rugcheck:lp_unlocked": 3,
+    "rugcheck:lp_unlocked": 4,
     "rugcheck:top10": 1
    }
   }
