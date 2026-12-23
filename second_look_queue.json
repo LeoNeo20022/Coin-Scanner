@@ -3249,7 +3249,14 @@
    "mcap_usd": 11019,
    "liquidity_usd": 5712.83,
    "age_hours": 0.87,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-23T09:11:01+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump": {
@@ -3267,7 +3274,14 @@
    "mcap_usd": 382094,
    "liquidity_usd": 39145.15,
    "age_hours": 1.46,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-23T09:11:01+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "mcap_too_low"
+    }
+   },
    "done": false
   },
   "9mLsqiSZNVoFZuMsjXHr1RWhdo83NF7sFYrBNHz9pump": {
@@ -3917,6 +3931,24 @@
    "age_hours": 3.47,
    "checks": {},
    "done": false
+  },
+  "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump": {
+   "mint": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
+   "symbol": "BTCC",
+   "pair": "2QvJEMxwDaTLyVP6J4uasriMxT2zJHi4mXqdTMcgJX5c",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-23T09:11:00+00:00",
+   "rejected_ts": 1798017060,
+   "stage": "rugcheck",
+   "reason": "danger:Creator history of rugged tokens",
+   "reason_key": "rugcheck:danger",
+   "sources": "token-boosts,token-boosts/top",
+   "price_usd": 0.0003637,
+   "mcap_usd": 363761,
+   "liquidity_usd": 38815.2,
+   "age_hours": 5.63,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4264,7 +4296,7 @@
    }
   },
   "2026-12-23": {
-   "total": 11,
+   "total": 12,
    "hours": {
     "02": 3,
     "02|market:pumpfun_bonding_curve": 1,
@@ -4284,7 +4316,7 @@
     "market:liquidity_low": 3,
     "market:mcap_too_low": 3,
     "grok:skip": 1,
-    "rugcheck:danger": 1
+    "rugcheck:danger": 2
    }
   }
  }
