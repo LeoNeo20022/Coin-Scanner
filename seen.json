@@ -662,7 +662,7 @@
   "market_reason": "missing:volume_h1_usd"
  },
  "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": {
-  "market_logged": 1797623696.3864777,
+  "market_logged": 1797993658.0051453,
   "market_reason": "too_old"
  },
  "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump": {
@@ -3309,15 +3309,15 @@
   "market_reason": "missing:liquidity_usd"
  },
  "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump": {
-  "market_logged": 1797979590.8190176,
-  "market_reason": "liquidity_low"
+  "market_logged": 1797993658.0051453,
+  "market_reason": "mcap_too_low"
  },
  "GfKbykXsVCALHFCBx51PxmzZDXQmTf5EKWV9s3bYpump": {
-  "market_logged": 1797833981.653299,
+  "market_logged": 1797993658.0051453,
   "market_reason": "pumpfun_bonding_curve"
  },
  "AoBLZcQbpTN8aowwyrcGxcfrxwoPjqrLsgro4853S53E": {
-  "market_logged": 1797894913.5406172,
+  "market_logged": 1797993658.0051453,
   "market_reason": "mcap_too_low"
  },
  "C5XduBG4dansdzKC6Hg31obuGdvooDZNa4wD8tntoooo": {
@@ -4050,7 +4050,9 @@
  },
  "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": {
   "market_logged": 1797978394.360612,
-  "market_reason": "too_new"
+  "market_reason": "too_new",
+  "symbol": "ZSHIB",
+  "judged": 1797993658.0051453
  },
  "ECMi7zsSKzx8s5YVLFtaosLNtmhbS6f2Dwfp16n7pump": {
   "market_logged": 1797978394.360612,
@@ -4075,8 +4077,8 @@
   "market_reason": "mcap_too_low"
  },
  "BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump": {
-  "market_logged": 1797978394.360612,
-  "market_reason": "pumpfun_bonding_curve"
+  "market_logged": 1797993658.0051453,
+  "market_reason": "mcap_too_low"
  },
  "2oCtsHsGwehVFkzA3MUQXiW3qetnytPXJ2evxqHbfT1B": {
   "market_logged": 1797978394.360612,
@@ -4198,5 +4200,98 @@
  "6JzYqBER9cBhroA4ipVX6oR7JJAgnGdR9Es8YDakRuqS": {
   "market_logged": 1797980194.6052477,
   "market_reason": "missing:liquidity_usd"
+ },
+ "CJgEDRYr7PG9dAaPyt44RmZ6ZHuoP2pniPiS9NrPpump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "pumpfun_bonding_curve"
+ },
+ "7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "pumpfun_bonding_curve"
+ },
+ "DxfHYXgSoR35cBVtp6qb7Nb5ND6MqajpQMRrwmHLpump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "pumpfun_bonding_curve"
+ },
+ "2T7JCN57FrKQK9wjw4ECuDKmDk86tnwxtv4C69dqpump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "liquidity_low"
+ },
+ "GTb3AATcMYLAfipwJewez7TrMmVeYf333rv2Fhwfpump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "liquidity_low"
+ },
+ "HHnvuJNVQgjvumTBbNNwiZQhifHvM1hTmvJ91qmB6JYJ": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "mcap_too_low"
+ },
+ "HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "too_new"
+ },
+ "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "mcap_too_low"
+ },
+ "H5XqmkxGAgMBVB2CQHn3u65RvqYexpBZz8QQLm6pump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "too_new"
+ },
+ "GoC8yNZ5gyqCyC5QzkwDrW7DVS5TnZCQ5RBptLpyBAGS": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "missing:liquidity_usd"
+ },
+ "FeyC1kmxxz1frKvRqWV8NRRH17wnVs5TK8YDyKk4pump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "volume_h1_low"
+ },
+ "9i552EbSW4LVx19MMzGYNBNdwpkmV5NiyjACKzcApump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "mcap_too_low"
+ },
+ "86aw9n2H8AfxCuAu3jFpTyZxBCRWsvgYtXXbAoyqLEMM": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "pumpfun_bonding_curve"
+ },
+ "Fx9d55Xk1wAsCxxhLKFkTrQThAnt3rg7fkRqSXHgpump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "pumpfun_bonding_curve"
+ },
+ "42MPyfK7micdr7ERoey8EXkdhywysHZ5FPEsxWrhpump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "mcap_too_low"
+ },
+ "AjoikbeSLg9Eag2MhRiQGe4n93Tm1Gf7cXrUwy6ATCvs": {
+  "market_logged": 1797993658.0051453
+ },
+ "4UjdmaEgujRqbBB2DUfTWwR3xfm3s1VU79uWZK8R5P2p": {
+  "market_logged": 1797993658.0051453
+ },
+ "F2waa4xVt4djKCX6awfytoakmgXbxMTT5AZTvti3ZEC": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "pumpfun_bonding_curve"
+ },
+ "4zC194quSZcZWvZaifjngHYGPHa1fSkLk5DAB1ekpump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "pumpfun_bonding_curve"
+ },
+ "HBbdQbXMUX457E1C36jLJYqGoVXtJpFisKqExQJcE9to": {
+  "market_logged": 1797993658.0051453
+ },
+ "9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "mcap_too_low"
+ },
+ "2KMKKTqXuaM2tQktwvBDiR2CFkAp8PatNVP6qhiBknot": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "mcap_too_low"
+ },
+ "3ERKoiBvBXNtggXPcXWNVzqbzER2KT4MkK4qkBbHpump": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "mcap_too_low"
+ },
+ "46r3nAckeanGNMkG9StKwwhHye6qHS6LtwkkDg1SETCH": {
+  "market_logged": 1797993658.0051453,
+  "market_reason": "mcap_too_low"
  }
 }
