@@ -3951,6 +3951,42 @@
    "age_hours": 27.98,
    "checks": {},
    "done": false
+  },
+  "HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump": {
+   "mint": "HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump",
+   "symbol": "ZOLC",
+   "pair": "DWndpLU8KKE3etZNLASysciRfyi2b6nafD1pWv615SXS",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-23T16:59:46+00:00",
+   "rejected_ts": 1798045186,
+   "stage": "grok",
+   "reason": "Massive 477% h6 / 148% h1 gains with +47% still in m5 point to blow-off top. Extremely fresh token already showing classic exit liquidity pattern.",
+   "reason_key": "grok:skip",
+   "sources": "token-profiles",
+   "price_usd": 0.0003351,
+   "mcap_usd": 335103,
+   "liquidity_usd": 37720.31,
+   "age_hours": 1.01,
+   "checks": {},
+   "done": false
+  },
+  "y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": {
+   "mint": "y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump",
+   "symbol": "SOLQ",
+   "pair": "GfZzd5JABLAP9ceiMsm9kFZYCb2E3y6ZavYEXpKRbiSW",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-23T16:59:49+00:00",
+   "rejected_ts": 1798045189,
+   "stage": "rugcheck",
+   "reason": "danger:Top 10 holders high ownership",
+   "reason_key": "rugcheck:danger",
+   "sources": "token-profiles",
+   "price_usd": 0.0001904,
+   "mcap_usd": 190478,
+   "liquidity_usd": 27295.81,
+   "age_hours": 1.08,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4298,7 +4334,7 @@
    }
   },
   "2026-12-23": {
-   "total": 17,
+   "total": 19,
    "hours": {
     "02": 3,
     "02|market:pumpfun_bonding_curve": 1,
@@ -4321,8 +4357,8 @@
     "market:pumpfun_bonding_curve": 4,
     "market:liquidity_low": 4,
     "market:mcap_too_low": 3,
-    "grok:skip": 2,
-    "rugcheck:danger": 2,
+    "grok:skip": 3,
+    "rugcheck:danger": 3,
     "market:too_new": 1,
     "rugcheck:lp_unlocked": 1
    }

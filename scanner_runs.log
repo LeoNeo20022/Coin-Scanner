@@ -1,13 +1,3 @@
-[2026-12-03T11:18:47+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-12-03T11:18:56+00:00] scout: feed error new_pools?page=1: 429
-[2026-12-03T11:19:22+00:00] scout: pass end {"watch": 100, "a_qualify": 24, "a_open": 0, "b_eval": 2, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=34s
-[2026-12-03T11:23:34+00:00] run start (LOG ONLY)
-[2026-12-03T11:23:47+00:00] discovered=41 fresh=37 market_pass=0
-[2026-12-03T11:23:47+00:00] grok daily budget 2/40 used, 0 no-response, $0.0053 (2026-12-03 UTC)
-[2026-12-03T11:23:47+00:00] run end {"discovered": 41, "skipped_recent": 4, "no_pair": 1, "market": {"pumpfun_bonding_curve": 17, "mcap_too_low": 13, "liquidity_low": 1, "mcap_too_high": 2, "volume_h1_low": 2, "missing:volume_h1_usd": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=13s
-[2026-12-03T11:23:47+00:00] second_look: pass end {"queued": 81, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
-[2026-12-03T11:23:47+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-12-03T11:23:56+00:00] scout: feed error new_pools?page=1: 429
 [2026-12-03T11:25:08+00:00] scout: pass end {"watch": 102, "a_qualify": 25, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=81s
 [2026-12-03T11:28:35+00:00] run start (LOG ONLY)
 [2026-12-03T11:28:47+00:00] discovered=42 fresh=38 market_pass=0
@@ -4998,3 +4988,13 @@
 [2026-12-23T16:54:35+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
 [2026-12-23T16:54:45+00:00] scout: feed error new_pools?page=1: 429
 [2026-12-23T16:56:04+00:00] scout: pass end {"watch": 279, "a_qualify": 38, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=89s
+[2026-12-23T16:59:25+00:00] run start (LOG ONLY)
+[2026-12-23T16:59:34+00:00] discovered=49 fresh=41 market_pass=2
+[2026-12-23T16:59:34+00:00] grok daily budget 3/40 used, 0 no-response, $0.0080 (2026-12-23 UTC)
+[2026-12-23T16:59:46+00:00] grok call 9.6s model=grok-4.3 tokens=998+79 reasoning=795
+[2026-12-23T16:59:46+00:00] grok [rugcheck] ZOLC HB2dpKwa… -> SKIP (0.75) Massive 477% h6 / 148% h1 gains with +47% still in m5 point to blow-off top. Extremely fresh token already showing classic exit liquidity pattern. | risk: Hyper-pumped price action likely to reverse sharply on first wave of profit taking
+[2026-12-23T16:59:49+00:00] run end {"discovered": 49, "skipped_recent": 8, "no_pair": 1, "market": {"pumpfun_bonding_curve": 11, "liquidity_low": 4, "too_new": 1, "mcap_too_low": 15, "missing:liquidity_usd": 1, "too_old": 3, "mcap_too_high": 1, "missing:age_hours": 1, "missing:volume_h1_usd": 1}, "rug": {"danger:Top 10 holders high ownership": 1}, "grok": 1, "BUY": 0, "SKIP": 1, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 2} elapsed=24s
+[2026-12-23T16:59:49+00:00] second_look: pass end {"queued": 148, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
+[2026-12-23T16:59:49+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-23T16:59:59+00:00] scout: feed error new_pools?page=1: 429
+[2026-12-23T17:01:03+00:00] scout: pass end {"watch": 281, "a_qualify": 36, "a_open": 1, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=74s
