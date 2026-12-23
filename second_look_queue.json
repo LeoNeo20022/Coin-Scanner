@@ -1,129 +1,5 @@
 {
  "entries": {
-  "62144y6K6ua6vEWA62zjp1jogC1qkgJ1u7rmJwpypump": {
-   "mint": "62144y6K6ua6vEWA62zjp1jogC1qkgJ1u7rmJwpypump",
-   "symbol": "ZAZU",
-   "pair": "96UeU7qPbSKMFxvccGLwnX6YYtxv2VwgjzNWiNeFaRF7",
-   "dex": "pumpfun",
-   "rejected_at": "2026-12-18T02:48:46+00:00",
-   "rejected_ts": 1797562126,
-   "stage": "market",
-   "reason": "pumpfun_bonding_curve",
-   "reason_key": "market:pumpfun_bonding_curve",
-   "sources": "token-profiles",
-   "price_usd": 5.537e-06,
-   "mcap_usd": 5537.87,
-   "liquidity_usd": null,
-   "age_hours": 0.21,
-   "checks": {
-    "24h": {
-     "time": "2026-12-19T07:50:09+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "pumpfun_bonding_curve"
-    },
-    "48h": {
-     "time": "2026-12-20T07:58:03+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "pumpfun_bonding_curve"
-    }
-   },
-   "done": true
-  },
-  "4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump": {
-   "mint": "4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump",
-   "symbol": "Santadia",
-   "pair": "HgqMBng1AtHa89uCkpUFAe7Hv2ofgfXKDzTMJ1pfHBNp",
-   "dex": "pumpswap",
-   "rejected_at": "2026-12-18T02:48:46+00:00",
-   "rejected_ts": 1797562126,
-   "stage": "market",
-   "reason": "too_new",
-   "reason_key": "market:too_new",
-   "sources": "token-profiles",
-   "price_usd": 0.000229,
-   "mcap_usd": 229029,
-   "liquidity_usd": 29683.61,
-   "age_hours": 0.34,
-   "checks": {
-    "24h": {
-     "time": "2026-12-19T07:50:09+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    },
-    "48h": {
-     "time": "2026-12-20T07:58:03+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    }
-   },
-   "done": true
-  },
-  "G691qqUAW9f9tb5kxYXchVgxmi9551536KAiGfsZpump": {
-   "mint": "G691qqUAW9f9tb5kxYXchVgxmi9551536KAiGfsZpump",
-   "symbol": "Vanya",
-   "pair": "3D5751QyxCd6f86ay23qucLkqMzaXQLNcNfAwbZa4bxw",
-   "dex": "pumpswap",
-   "rejected_at": "2026-12-18T02:48:46+00:00",
-   "rejected_ts": 1797562126,
-   "stage": "market",
-   "reason": "mcap_too_low",
-   "reason_key": "market:mcap_too_low",
-   "sources": "token-profiles",
-   "price_usd": 1.021e-05,
-   "mcap_usd": 10194,
-   "liquidity_usd": 5330.66,
-   "age_hours": 0.51,
-   "checks": {
-    "24h": {
-     "time": "2026-12-19T07:50:09+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "missing:volume_h1_usd"
-    },
-    "48h": {
-     "time": "2026-12-20T07:58:03+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "missing:volume_h1_usd"
-    }
-   },
-   "done": true
-  },
-  "2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump": {
-   "mint": "2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump",
-   "symbol": "BTC",
-   "pair": "52h6DeHBozsQSpVEbiqMdB4x5eomdTG6HuoxB3afibN",
-   "dex": "pumpswap",
-   "rejected_at": "2026-12-18T02:58:48+00:00",
-   "rejected_ts": 1797562728,
-   "stage": "rugcheck",
-   "reason": "danger:Low Liquidity",
-   "reason_key": "rugcheck:danger",
-   "sources": "token-profiles",
-   "price_usd": 0.0001186,
-   "mcap_usd": 118604,
-   "liquidity_usd": 21055.79,
-   "age_hours": 1.21,
-   "checks": {
-    "24h": {
-     "time": "2026-12-19T07:55:02+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    },
-    "48h": {
-     "time": "2026-12-20T07:58:03+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    }
-   },
-   "done": true
-  },
   "7Q54fKGZ7p95Ny5vRs8GzjNGRav8jJNDTivqYZbYpump": {
    "mint": "7Q54fKGZ7p95Ny5vRs8GzjNGRav8jJNDTivqYZbYpump",
    "symbol": "SENTIEL",
@@ -4128,6 +4004,60 @@
    "age_hours": 1.01,
    "checks": {},
    "done": false
+  },
+  "7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump": {
+   "mint": "7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump",
+   "symbol": "ZECVIRUS",
+   "pair": "DyVK4Qh4XZX1Mb47tKyyVdxbEsuZ8s2iWEaF71jAJsam",
+   "dex": "pumpfun",
+   "rejected_at": "2026-12-23T03:01:01+00:00",
+   "rejected_ts": 1797994861,
+   "stage": "market",
+   "reason": "pumpfun_bonding_curve",
+   "reason_key": "market:pumpfun_bonding_curve",
+   "sources": "token-profiles",
+   "price_usd": 3.155e-06,
+   "mcap_usd": 3155.81,
+   "liquidity_usd": null,
+   "age_hours": 0.72,
+   "checks": {},
+   "done": false
+  },
+  "GTb3AATcMYLAfipwJewez7TrMmVeYf333rv2Fhwfpump": {
+   "mint": "GTb3AATcMYLAfipwJewez7TrMmVeYf333rv2Fhwfpump",
+   "symbol": "zANT",
+   "pair": "Bw4xEBdDK7zcAKPseihAgTgLM3kyXYqkbktRLcyTiK3w",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-23T03:01:01+00:00",
+   "rejected_ts": 1797994861,
+   "stage": "market",
+   "reason": "mcap_too_low",
+   "reason_key": "market:mcap_too_low",
+   "sources": "token-profiles",
+   "price_usd": 1.173e-06,
+   "mcap_usd": 1173,
+   "liquidity_usd": 1248.22,
+   "age_hours": 0.84,
+   "checks": {},
+   "done": false
+  },
+  "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump": {
+   "mint": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+   "symbol": "SOLG",
+   "pair": "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-23T03:01:01+00:00",
+   "rejected_ts": 1797994861,
+   "stage": "market",
+   "reason": "liquidity_low",
+   "reason_key": "market:liquidity_low",
+   "sources": "token-profiles",
+   "price_usd": 7.147e-05,
+   "mcap_usd": 71417,
+   "liquidity_usd": 17154.89,
+   "age_hours": 1.02,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4475,17 +4405,21 @@
    }
   },
   "2026-12-23": {
-   "total": 5,
+   "total": 8,
    "hours": {
     "02": 3,
     "02|market:pumpfun_bonding_curve": 1,
     "02|market:liquidity_low": 1,
-    "02|market:mcap_too_low": 1
+    "02|market:mcap_too_low": 1,
+    "03": 3,
+    "03|market:pumpfun_bonding_curve": 1,
+    "03|market:mcap_too_low": 1,
+    "03|market:liquidity_low": 1
    },
    "reasons": {
-    "market:pumpfun_bonding_curve": 1,
-    "market:liquidity_low": 1,
-    "market:mcap_too_low": 1,
+    "market:pumpfun_bonding_curve": 2,
+    "market:liquidity_low": 2,
+    "market:mcap_too_low": 2,
     "grok:skip": 1,
     "rugcheck:danger": 1
    }
