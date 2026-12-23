@@ -3028,9 +3028,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "mcap_too_low"
+    },
+    "48h": {
+     "time": "2026-12-23T02:46:02+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_low"
     }
    },
-   "done": false
+   "done": true
   },
   "93YkvFe1dnmLCVJGZwkc65ErqF3rFfapaBoAWJE4pump": {
    "mint": "93YkvFe1dnmLCVJGZwkc65ErqF3rFfapaBoAWJE4pump",
@@ -4104,6 +4110,24 @@
    "age_hours": 4.58,
    "checks": {},
    "done": false
+  },
+  "H5XqmkxGAgMBVB2CQHn3u65RvqYexpBZz8QQLm6pump": {
+   "mint": "H5XqmkxGAgMBVB2CQHn3u65RvqYexpBZz8QQLm6pump",
+   "symbol": "Blizzard",
+   "pair": "2huYuc5Af2XxWYwP7aTFHgPE1ZP39TitMksbKGXdJHET",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-23T02:46:00+00:00",
+   "rejected_ts": 1797993960,
+   "stage": "rugcheck",
+   "reason": "danger:Top 10 holders high ownership",
+   "reason_key": "rugcheck:danger",
+   "sources": "token-profiles",
+   "price_usd": 0.0001127,
+   "mcap_usd": 112695,
+   "liquidity_usd": 20520.29,
+   "age_hours": 1.01,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4451,7 +4475,7 @@
    }
   },
   "2026-12-23": {
-   "total": 4,
+   "total": 5,
    "hours": {
     "02": 3,
     "02|market:pumpfun_bonding_curve": 1,
@@ -4462,7 +4486,8 @@
     "market:pumpfun_bonding_curve": 1,
     "market:liquidity_low": 1,
     "market:mcap_too_low": 1,
-    "grok:skip": 1
+    "grok:skip": 1,
+    "rugcheck:danger": 1
    }
   }
  }
