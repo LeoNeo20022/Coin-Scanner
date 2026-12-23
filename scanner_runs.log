@@ -1,24 +1,3 @@
-[2026-12-04T07:17:28+00:00] run start (LOG ONLY)
-[2026-12-04T07:17:30+00:00] paper: MARS: closed (stop_loss) at -84.4%
-[2026-12-04T07:17:33+00:00] paper: [target5] MARS: closed (take_profit) at +50.0% [candles_1m]
-[2026-12-04T07:17:33+00:00] paper: [scalp] MARS: closed (time_exit) at +3.8% [candles_1m]
-[2026-12-04T07:17:42+00:00] discovered=47 fresh=47 market_pass=4
-[2026-12-04T07:17:42+00:00] grok daily budget 0/40 used, 0 no-response, $0.0000 (2026-12-04 UTC)
-[2026-12-04T07:17:54+00:00] grok call 6.2s model=grok-4.3 tokens=1002+69 reasoning=571
-[2026-12-04T07:17:54+00:00] grok [rugcheck] Emmy 4CZuQ8Db… -> SKIP (0.85) 1327% 6h pump now reversing with m5/h1 red candles; high holder correlation warning on top of thin 6% liq. | risk: Classic blow-off top exit liquidity with correlated holders ready to dump
-[2026-12-04T07:17:58+00:00] run end {"discovered": 47, "skipped_recent": 0, "no_pair": 0, "market": {"pumpfun_bonding_curve": 14, "mcap_too_low": 17, "volume_h1_low": 3, "too_old": 4, "missing:volume_h1_usd": 2, "missing:mcap_usd": 1, "liquidity_low": 1, "mcap_too_high": 1}, "rug": {"insiders": 2, "lp_unlocked": 1}, "grok": 1, "BUY": 0, "SKIP": 1, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 7} elapsed=30s
-[2026-12-04T07:17:58+00:00] second_look: pass end {"queued": 68, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
-[2026-12-04T07:17:58+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-12-04T07:18:00+00:00] scout: paper: [pool/tp50_sl30] S-CLAUDIA closed stop_loss -3.16 after fees
-[2026-12-04T07:18:00+00:00] scout: paper: [pool/target5] S-CLAUDIA closed stop_loss -5.11 after fees
-[2026-12-04T07:18:00+00:00] scout: paper: [pool/hold] S-CLAUDIA closed stop_loss -5.11 after fees
-[2026-12-04T07:18:07+00:00] scout: feed error new_pools?page=1: 429
-[2026-12-04T07:19:45+00:00] scout: pass end {"watch": 132, "a_qualify": 36, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=107s
-[2026-12-04T07:22:29+00:00] run start (LOG ONLY)
-[2026-12-04T07:22:38+00:00] discovered=46 fresh=42 market_pass=0
-[2026-12-04T07:22:38+00:00] grok daily budget 1/40 used, 0 no-response, $0.0027 (2026-12-04 UTC)
-[2026-12-04T07:22:38+00:00] run end {"discovered": 46, "skipped_recent": 4, "no_pair": 0, "market": {"mcap_too_high": 2, "pumpfun_bonding_curve": 14, "mcap_too_low": 16, "liquidity_low": 2, "too_old": 4, "missing:volume_h1_usd": 1, "volume_h1_low": 2, "missing:mcap_usd": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=9s
-[2026-12-04T07:22:38+00:00] second_look: pass end {"queued": 68, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
 [2026-12-04T07:22:38+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
 [2026-12-04T07:23:57+00:00] scout: pass end {"watch": 134, "a_qualify": 32, "a_open": 1, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=79s
 [2026-12-04T07:27:30+00:00] run start (LOG ONLY)
@@ -4998,3 +4977,24 @@
 [2026-12-23T17:04:48+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
 [2026-12-23T17:04:48+00:00] scout: feed error new_pools?page=1: 429
 [2026-12-23T17:06:03+00:00] scout: pass end {"watch": 285, "a_qualify": 35, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=89s
+[2026-12-23T21:26:49+00:00] run start (LOG ONLY)
+[2026-12-23T21:26:59+00:00] discovered=53 fresh=48 market_pass=4
+[2026-12-23T21:26:59+00:00] grok daily budget 4/40 used, 0 no-response, $0.0113 (2026-12-23 UTC)
+[2026-12-23T21:27:12+00:00] grok call 7.8s model=grok-4.3 tokens=993+70 reasoning=628
+[2026-12-23T21:27:12+00:00] grok [rugcheck] Assthropic 6EEd5FL8… -> SKIP (0.85) 265% h6 and 118% h1 gains on 1h-old token signal blow-off top. Strong buy/sell ratio but volume and price action already exhausted. | risk: Entering after parabolic move means catching the exit liquidity
+[2026-12-23T21:27:15+00:00] run end {"discovered": 53, "skipped_recent": 5, "no_pair": 0, "market": {"too_new": 1, "pumpfun_bonding_curve": 9, "liquidity_low": 3, "missing:mcap_usd": 2, "mcap_too_low": 17, "missing:volume_h1_usd": 2, "mcap_too_high": 2, "volume_h1_low": 1, "too_old": 6, "missing:age_hours": 1}, "rug": {"insiders": 2, "lp_unlocked": 1}, "grok": 1, "BUY": 0, "SKIP": 1, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 7} elapsed=26s
+[2026-12-23T21:27:17+00:00] second_look: 24h KIN EYtgo8sT… (rejected market:mcap_too_low) -> fail: mcap_too_low
+[2026-12-23T21:27:17+00:00] second_look: 24h OCTC 9DZaFugZ… (rejected market:pumpfun_bonding_curve) -> fail: pumpfun_bonding_curve
+[2026-12-23T21:27:17+00:00] second_look: 24h USERZERO 5zqj7o6u… (rejected market:liquidity_low) -> fail: mcap_too_low [dead: price_-90%]
+[2026-12-23T21:27:17+00:00] second_look: 24h SWEENY GPQDTzYR… (rejected grok:skip) -> fail: mcap_too_low [dead: price_-90%]
+[2026-12-23T21:27:17+00:00] second_look: 24h frank 296dmNfn… (rejected market:pumpfun_bonding_curve) -> fail: pumpfun_bonding_curve [dead: no_volume_24h]
+[2026-12-23T21:27:18+00:00] second_look: 24h Qavvi F1GWmp72… (rejected market:liquidity_low) -> fail: lp_unlocked
+[2026-12-23T21:27:18+00:00] second_look: 24h cheddar DM2uMTjV… (rejected market:mcap_too_low) -> fail: mcap_too_low
+[2026-12-23T21:27:18+00:00] second_look: pass end {"queued": 152, "due": 7, "rechecked": 7, "pass": 0, "opened": 0} elapsed=3s
+[2026-12-23T21:27:19+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-23T21:27:23+00:00] scout: paper: [pool/tp50_sl30] NOCLAUDE closed stop_loss -3.16 after fees
+[2026-12-23T21:27:23+00:00] scout: paper: [pool/scalp] NOCLAUDE closed stop_loss -1.20 after fees
+[2026-12-23T21:27:32+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
+[2026-12-23T21:27:32+00:00] scout: feed error new_pools?page=1: 429
+[2026-12-23T21:28:12+00:00] scout: wait3 candles error BEALaZLe RuntimeError
+[2026-12-23T21:28:56+00:00] scout: pass end {"watch": 302, "a_qualify": 42, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=97s
