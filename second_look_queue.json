@@ -4030,6 +4030,24 @@
    "age_hours": 1.25,
    "checks": {},
    "done": false
+  },
+  "76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump": {
+   "mint": "76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump",
+   "symbol": "JENTRI",
+   "pair": "6A9CsGGYhmrvJVdC3uffUjRh9Ux2Xpvg19J7HNQqb3Kp",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-23T22:01:59+00:00",
+   "rejected_ts": 1798063319,
+   "stage": "market",
+   "reason": "mcap_too_low",
+   "reason_key": "market:mcap_too_low",
+   "sources": "token-profiles,token-boosts,token-boosts/top",
+   "price_usd": 1.563e-06,
+   "mcap_usd": 1561,
+   "liquidity_usd": 1522.11,
+   "age_hours": 0.24,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4377,7 +4395,7 @@
    }
   },
   "2026-12-23": {
-   "total": 29,
+   "total": 30,
    "hours": {
     "02": 3,
     "02|market:pumpfun_bonding_curve": 1,
@@ -4402,12 +4420,14 @@
     "21": 3,
     "21|market:too_new": 1,
     "21|market:pumpfun_bonding_curve": 1,
-    "21|market:liquidity_low": 1
+    "21|market:liquidity_low": 1,
+    "22": 1,
+    "22|market:mcap_too_low": 1
    },
    "reasons": {
     "market:pumpfun_bonding_curve": 6,
     "market:liquidity_low": 6,
-    "market:mcap_too_low": 3,
+    "market:mcap_too_low": 4,
     "grok:skip": 4,
     "rugcheck:danger": 3,
     "market:too_new": 3,
