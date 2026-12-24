@@ -1,17 +1,3 @@
-[2026-12-05T13:37:45+00:00] second_look: pass end {"queued": 63, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
-[2026-12-05T13:37:45+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-12-05T13:37:55+00:00] scout: feed error new_pools?page=1: 429
-[2026-12-05T13:39:10+00:00] scout: pass end {"watch": 229, "a_qualify": 23, "a_open": 1, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=84s
-[2026-12-05T13:42:36+00:00] run start (LOG ONLY)
-[2026-12-05T13:42:45+00:00] discovered=43 fresh=39 market_pass=0
-[2026-12-05T13:42:45+00:00] grok daily budget 2/40 used, 0 no-response, $0.0054 (2026-12-05 UTC)
-[2026-12-05T13:42:45+00:00] run end {"discovered": 43, "skipped_recent": 4, "no_pair": 0, "market": {"liquidity_low": 2, "mcap_too_low": 14, "pumpfun_bonding_curve": 13, "missing:mcap_usd": 1, "missing:volume_h1_usd": 5, "mcap_too_high": 1, "missing:liquidity_usd": 1, "too_old": 2}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=9s
-[2026-12-05T13:42:45+00:00] second_look: pass end {"queued": 63, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
-[2026-12-05T13:42:45+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-12-05T13:42:59+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
-[2026-12-05T13:42:59+00:00] scout: feed error new_pools?page=1: 429
-[2026-12-05T13:43:22+00:00] scout: pass end {"watch": 229, "a_qualify": 19, "a_open": 0, "b_eval": 2, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=37s
-[2026-12-05T13:47:36+00:00] run start (LOG ONLY)
 [2026-12-05T13:47:45+00:00] discovered=43 fresh=39 market_pass=0
 [2026-12-05T13:47:45+00:00] grok daily budget 2/40 used, 0 no-response, $0.0054 (2026-12-05 UTC)
 [2026-12-05T13:47:45+00:00] run end {"discovered": 43, "skipped_recent": 4, "no_pair": 0, "market": {"liquidity_low": 4, "pumpfun_bonding_curve": 13, "mcap_too_low": 12, "missing:mcap_usd": 1, "missing:volume_h1_usd": 5, "mcap_too_high": 1, "missing:liquidity_usd": 1, "too_old": 2}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=9s
@@ -4998,3 +4984,17 @@
 [2026-12-24T15:34:25+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
 [2026-12-24T15:34:25+00:00] scout: feed error new_pools?page=1: 429
 [2026-12-24T15:34:35+00:00] scout: pass end {"watch": 276, "a_qualify": 38, "a_open": 0, "b_eval": 0, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=24s
+[2026-12-24T15:39:01+00:00] run start (LOG ONLY)
+[2026-12-24T15:39:10+00:00] discovered=42 fresh=41 market_pass=1
+[2026-12-24T15:39:10+00:00] grok daily budget 1/40 used, 0 no-response, $0.0027 (2026-12-24 UTC)
+[2026-12-24T15:39:21+00:00] grok call 9.3s model=grok-4.3 tokens=995+69 reasoning=635
+[2026-12-24T15:39:21+00:00] grok [rugcheck] KEKIUS 2FimStHz… -> BUY (0.75) Strong sustained buys (1038/211 h1) with low risk score, 100% LP lock and top-10 at 15%. | risk: 51% h1 pump risks being a short-term momentum peak
+[2026-12-24T15:39:21+00:00] paper BUY $10 KEKIUS @ 0.0001318
+[2026-12-24T15:39:21+00:00] paper SHADOW BUY [target5] $10 KEKIUS @ 0.0001318
+[2026-12-24T15:39:21+00:00] paper SHADOW BUY [scalp] $10 KEKIUS @ 0.0001318
+[2026-12-24T15:39:23+00:00] run end {"discovered": 42, "skipped_recent": 1, "no_pair": 0, "market": {"liquidity_low": 3, "pumpfun_bonding_curve": 12, "mcap_too_low": 17, "missing:mcap_usd": 3, "volume_h1_low": 1, "sells_ge_buys_h1": 1, "too_old": 2, "mcap_too_high": 1}, "rug": {}, "grok": 1, "BUY": 1, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=22s
+[2026-12-24T15:39:23+00:00] second_look: pass end {"queued": 146, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
+[2026-12-24T15:39:23+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-24T15:39:36+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
+[2026-12-24T15:39:36+00:00] scout: feed error new_pools?page=1: 429
+[2026-12-24T15:41:06+00:00] scout: pass end {"watch": 277, "a_qualify": 36, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=103s
