@@ -3970,6 +3970,24 @@
    "age_hours": 1.1,
    "checks": {},
    "done": false
+  },
+  "3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump": {
+   "mint": "3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump",
+   "symbol": "KEKIUS",
+   "pair": "Co6UM8S35F9jjtvrxvjvYf6RxYQstSmAJGVAwkDcp9uM",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-24T08:11:34+00:00",
+   "rejected_ts": 1798099894,
+   "stage": "grok",
+   "reason": "137% m5 / 184% h1 gains with buys spiking in last 5min indicate blow-off top, not steady accumulation.",
+   "reason_key": "grok:skip",
+   "sources": "token-profiles",
+   "price_usd": 0.0001317,
+   "mcap_usd": 131727,
+   "liquidity_usd": 23361.34,
+   "age_hours": 1.71,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4331,7 +4349,7 @@
    }
   },
   "2026-12-24": {
-   "total": 15,
+   "total": 16,
    "hours": {
     "01": 3,
     "01|market:pumpfun_bonding_curve": 1,
@@ -4357,7 +4375,8 @@
     "rugcheck:danger": 1,
     "rugcheck:top10": 1,
     "rugcheck:lp_unlocked": 1,
-    "market:too_new": 1
+    "market:too_new": 1,
+    "grok:skip": 1
    }
   }
  }
