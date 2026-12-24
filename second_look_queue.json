@@ -3120,7 +3120,14 @@
    "mcap_usd": 5509.19,
    "liquidity_usd": null,
    "age_hours": 0.26,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-24T15:14:12+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "pumpfun_bonding_curve"
+    }
+   },
    "done": false
   },
   "BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump": {
@@ -3138,7 +3145,14 @@
    "mcap_usd": 1498,
    "liquidity_usd": 1496.83,
    "age_hours": 0.32,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-24T15:14:12+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND": {
@@ -3156,7 +3170,14 @@
    "mcap_usd": 59947,
    "liquidity_usd": 18629.96,
    "age_hours": 3.47,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-24T15:14:12+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "volume_h1_low"
+    }
+   },
    "done": false
   },
   "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump": {
@@ -3174,7 +3195,14 @@
    "mcap_usd": 363761,
    "liquidity_usd": 38815.2,
    "age_hours": 5.63,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-24T15:14:12+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "EqFwwkh2aBPo6VPYUGQjwpuYXbU7KJpWv3xztjfCpump": {
