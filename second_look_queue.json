@@ -3939,6 +3939,24 @@
    "age_hours": 1.84,
    "checks": {},
    "done": false
+  },
+  "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": {
+   "mint": "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump",
+   "symbol": "MEMEMAS",
+   "pair": "7KhVoc2NVS38GjrAttDicWTbCBQo2RHMY9KwCodfZorm",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-25T20:20:33+00:00",
+   "rejected_ts": 1798230033,
+   "stage": "rugcheck",
+   "reason": "danger:Creator history of rugged tokens",
+   "reason_key": "rugcheck:danger",
+   "sources": "token-profiles",
+   "price_usd": 0.000157,
+   "mcap_usd": 156982,
+   "liquidity_usd": 37354.5,
+   "age_hours": 1.04,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4325,7 +4343,7 @@
    }
   },
   "2026-12-25": {
-   "total": 28,
+   "total": 29,
    "hours": {
     "00": 3,
     "00|market:pumpfun_bonding_curve": 1,
@@ -4362,7 +4380,7 @@
     "rugcheck:top10": 4,
     "rugcheck:insiders": 1,
     "market:liquidity_low": 3,
-    "rugcheck:danger": 1,
+    "rugcheck:danger": 2,
     "rugcheck:lp_unlocked": 1,
     "market:volume_h1_low": 1,
     "grok:skip": 1
