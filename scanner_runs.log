@@ -1,22 +1,3 @@
-[2026-12-07T08:59:00+00:00] grok call 6.4s model=grok-4.3 tokens=1002+63 reasoning=515
-[2026-12-07T08:59:00+00:00] grok [rugcheck] SATINU wjtfbqJa… -> SKIP (0.85) 640% h6 pump with ongoing buys but high holder correlation warn; thin 8% liq/mcap on 4h token. | risk: High holder correlation + blow-off top exit risk
-[2026-12-07T08:59:11+00:00] grok call 7.0s model=grok-4.3 tokens=1001+70 reasoning=518
-[2026-12-07T08:59:11+00:00] grok [rugcheck] MEME 6sqbUWRH… -> SKIP (0.85) 1169% h6 gain with still-elevated h1 momentum signals blow-off top. Volume and buys remain strong but concentrated after the initial spike. | risk: Entering late on a parabolic chart with thin liquidity relative to mcap
-[2026-12-07T08:59:12+00:00] run end {"discovered": 52, "skipped_recent": 1, "no_pair": 1, "market": {"pumpfun_bonding_curve": 12, "liquidity_low": 6, "mcap_too_low": 20, "volume_h1_low": 1, "missing:mcap_usd": 1, "too_old": 5, "sells_ge_buys_h1": 1, "mcap_too_high": 1, "missing:volume_h1_usd": 1}, "rug": {}, "grok": 2, "BUY": 0, "SKIP": 2, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 5} elapsed=33s
-[2026-12-07T08:59:14+00:00] second_look: 48h callout 7tniSTzD… (rejected market:pumpfun_bonding_curve) -> fail: pumpfun_bonding_curve [dead: no_volume_24h]
-[2026-12-07T08:59:14+00:00] second_look: 48h SOLmas 8Auskoch… (rejected market:mcap_too_low) -> fail: missing:volume_h1_usd
-[2026-12-07T08:59:14+00:00] second_look: 48h PQSB DiuqGHDN… (rejected market:liquidity_low) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
-[2026-12-07T08:59:14+00:00] second_look: 48h bro AX9XjCfx… (rejected rugcheck:insiders) -> fail: mcap_too_low [dead: price_-90%]
-[2026-12-07T08:59:14+00:00] second_look: 48h P=NIS 8qaUqpEv… (rejected rugcheck:lp_unlocked) -> fail: volume_h1_low
-[2026-12-07T08:59:14+00:00] second_look: 48h safecoin CYhqr7b3… (rejected rugcheck:top10) -> fail: mcap_too_low
-[2026-12-07T08:59:14+00:00] second_look: 48h QBTC HuY8cSA6… (rejected grok:skip) -> fail: missing:volume_h1_usd [dead: price_-90%]
-[2026-12-07T08:59:14+00:00] second_look: 48h Potatude 572jdVsa… (rejected grok:skip) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
-[2026-12-07T08:59:14+00:00] second_look: pass end {"queued": 86, "due": 16, "rechecked": 8, "pass": 0, "opened": 0} elapsed=2s
-[2026-12-07T08:59:14+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-12-07T08:59:16+00:00] scout: paper: [pool/tp50_sl30] WBTC closed stop_loss -3.16 after fees
-[2026-12-07T08:59:16+00:00] scout: paper: [pool/target5] WBTC closed stop_loss -5.11 after fees
-[2026-12-07T08:59:16+00:00] scout: paper: [pool/hold] WBTC closed stop_loss -5.11 after fees
-[2026-12-07T09:00:01+00:00] scout: wait3 candles error CiYjMv6g RuntimeError
 [2026-12-07T09:01:00+00:00] scout: pass end {"watch": 280, "a_qualify": 43, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=106s
 [2026-12-07T09:03:39+00:00] run start (LOG ONLY)
 [2026-12-07T09:03:49+00:00] discovered=52 fresh=49 market_pass=0
@@ -4998,3 +4979,22 @@
 [2026-12-25T20:35:44+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
 [2026-12-25T20:35:44+00:00] scout: feed error new_pools?page=1: 429
 [2026-12-25T20:37:09+00:00] scout: pass end {"watch": 269, "a_qualify": 36, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=98s
+[2026-12-25T23:47:04+00:00] run start (LOG ONLY)
+[2026-12-25T23:47:13+00:00] discovered=44 fresh=43 market_pass=2
+[2026-12-25T23:47:13+00:00] grok daily budget 1/40 used, 0 no-response, $0.0030 (2026-12-25 UTC)
+[2026-12-25T23:47:17+00:00] run end {"discovered": 44, "skipped_recent": 1, "no_pair": 3, "market": {"pumpfun_bonding_curve": 10, "mcap_too_low": 14, "missing:volume_h1_usd": 1, "liquidity_low": 3, "missing:liquidity_usd": 1, "volume_h1_low": 1, "too_old": 6, "mcap_too_high": 1, "missing:mcap_usd": 1}, "rug": {"danger:Creator history of rugged tokens": 1, "top10": 1}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 3} elapsed=13s
+[2026-12-25T23:47:19+00:00] second_look: 48h TRUMPIUS Bb66Xoab… (rejected market:too_new) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
+[2026-12-25T23:47:19+00:00] second_look: 48h RESISTANCE HUgWgN5A… (rejected market:pumpfun_bonding_curve) -> fail: pumpfun_bonding_curve [dead: no_volume_24h]
+[2026-12-25T23:47:19+00:00] second_look: 48h READ 7xpXxUbv… (rejected market:liquidity_low) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
+[2026-12-25T23:47:19+00:00] second_look: 48h Monkey 7ytLAaDw… (rejected rugcheck:insiders) -> fail: missing:volume_h1_usd [dead: price_-90%]
+[2026-12-25T23:47:19+00:00] second_look: 48h ELONIUS BEALaZLe… (rejected rugcheck:lp_unlocked) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
+[2026-12-25T23:47:19+00:00] second_look: 48h Assthropic 6EEd5FL8… (rejected grok:skip) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
+[2026-12-25T23:47:19+00:00] second_look: 48h Elephantidae E9tNYh1T… (rejected rugcheck:insiders) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
+[2026-12-25T23:47:19+00:00] second_look: 48h JENTRI 76c99Vyj… (rejected market:mcap_too_low) -> fail: missing:volume_h1_usd [dead: no_volume_24h]
+[2026-12-25T23:47:19+00:00] second_look: pass end {"queued": 146, "due": 15, "rechecked": 8, "pass": 0, "opened": 0} elapsed=2s
+[2026-12-25T23:47:19+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-25T23:47:24+00:00] scout: paper: [pool/hold] ZSHIB closed time_exit +5.32 after fees
+[2026-12-25T23:47:32+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
+[2026-12-25T23:47:32+00:00] scout: feed error new_pools?page=1: 429
+[2026-12-25T23:48:12+00:00] scout: wait3 candles error BWRoQeGz RuntimeError
+[2026-12-25T23:48:56+00:00] scout: pass end {"watch": 259, "a_qualify": 36, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=97s
