@@ -3468,7 +3468,14 @@
    "mcap_usd": 67921,
    "liquidity_usd": 16531.71,
    "age_hours": 0.46,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-26T23:50:23+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "mcap_too_low"
+    }
+   },
    "done": false
   },
   "8bHRPhMpciDudYhbQ8q1p6LM73FNuhf7A8Cx5b2cpump": {
@@ -3486,7 +3493,14 @@
    "mcap_usd": 182107,
    "liquidity_usd": 26971.82,
    "age_hours": 1.81,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-26T23:50:23+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "mcap_too_low"
+    }
+   },
    "done": false
   },
   "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump": {
@@ -3504,7 +3518,14 @@
    "mcap_usd": 103081,
    "liquidity_usd": 21398.22,
    "age_hours": 3.26,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-26T23:50:23+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump": {
@@ -4082,6 +4103,24 @@
    "age_hours": 1.67,
    "checks": {},
    "done": false
+  },
+  "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump": {
+   "mint": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
+   "symbol": "$1T",
+   "pair": "FE58hQfCyB2GGRtW9FscJvR3vHkxqhfSKtS5rgVZDAC9",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-26T23:50:21+00:00",
+   "rejected_ts": 1798329021,
+   "stage": "rugcheck",
+   "reason": "top10",
+   "reason_key": "rugcheck:top10",
+   "sources": "token-profiles",
+   "price_usd": 0.0003981,
+   "mcap_usd": 398081,
+   "liquidity_usd": 42036.11,
+   "age_hours": 1.02,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4490,7 +4529,7 @@
    }
   },
   "2026-12-26": {
-   "total": 31,
+   "total": 32,
    "hours": {
     "00": 3,
     "00|market:mcap_too_low": 1,
@@ -4526,7 +4565,7 @@
     "market:mcap_too_low": 6,
     "market:pumpfun_bonding_curve": 6,
     "market:liquidity_low": 6,
-    "rugcheck:top10": 2,
+    "rugcheck:top10": 3,
     "grok:skip": 3,
     "rugcheck:lp_unlocked": 3,
     "rugcheck:insiders": 2,
