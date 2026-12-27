@@ -4371,6 +4371,24 @@
    "age_hours": 1.55,
    "checks": {},
    "done": false
+  },
+  "2bcKjAZC6PmNe9qBzZzifs6S3MDAb6Sm6Umv9DtXpump": {
+   "mint": "2bcKjAZC6PmNe9qBzZzifs6S3MDAb6Sm6Umv9DtXpump",
+   "symbol": "clark",
+   "pair": "DCA5H2Arei4LeVFauLzwtebYHCueetQtJo7zw2p4s7Ng",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-27T16:56:01+00:00",
+   "rejected_ts": 1798390561,
+   "stage": "rugcheck",
+   "reason": "top10",
+   "reason_key": "rugcheck:top10",
+   "sources": "token-profiles",
+   "price_usd": 0.0001009,
+   "mcap_usd": 100794,
+   "liquidity_usd": 21180.63,
+   "age_hours": 1.25,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4783,7 +4801,7 @@
    }
   },
   "2026-12-27": {
-   "total": 22,
+   "total": 23,
    "hours": {
     "00": 3,
     "00|market:mcap_too_low": 1,
@@ -4816,7 +4834,7 @@
     "market:liquidity_low": 5,
     "rugcheck:danger": 1,
     "rugcheck:lp_unlocked": 1,
-    "rugcheck:top10": 2,
+    "rugcheck:top10": 3,
     "market:too_new": 1
    }
   }
