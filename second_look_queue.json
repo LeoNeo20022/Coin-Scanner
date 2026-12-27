@@ -4270,6 +4270,24 @@
    "age_hours": 4.72,
    "checks": {},
    "done": false
+  },
+  "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE": {
+   "mint": "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE",
+   "symbol": "RUSHPAD",
+   "pair": "6gzcYRrJ6ftABxoHapEnCMYsTs9uBQ8R16YfE1T3ZLeb",
+   "dex": "raydium",
+   "rejected_at": "2026-12-27T20:59:49+00:00",
+   "rejected_ts": 1798405189,
+   "stage": "market",
+   "reason": "too_new",
+   "reason_key": "market:too_new",
+   "sources": "token-profiles",
+   "price_usd": 0.000192,
+   "mcap_usd": 192034,
+   "liquidity_usd": 31206.83,
+   "age_hours": 0.5,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4682,7 +4700,7 @@
    }
   },
   "2026-12-27": {
-   "total": 26,
+   "total": 27,
    "hours": {
     "00": 3,
     "00|market:mcap_too_low": 1,
@@ -4710,7 +4728,9 @@
     "16|market:mcap_too_low": 1,
     "17": 2,
     "17|market:liquidity_low": 1,
-    "17|market:too_new": 1
+    "17|market:too_new": 1,
+    "20": 1,
+    "20|market:too_new": 1
    },
    "reasons": {
     "market:mcap_too_low": 6,
@@ -4719,7 +4739,7 @@
     "rugcheck:danger": 1,
     "rugcheck:lp_unlocked": 1,
     "rugcheck:top10": 4,
-    "market:too_new": 2
+    "market:too_new": 3
    }
   }
  }
