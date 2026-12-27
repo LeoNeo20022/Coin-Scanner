@@ -1,11 +1,3 @@
-[2026-12-11T15:41:04+00:00] scout: paper: [pool/target5] BITPE closed take_profit +4.66 after fees
-[2026-12-11T15:41:14+00:00] scout: feed error trending_pools?page=1: 429
-[2026-12-11T15:41:14+00:00] scout: feed error trending_pools?page=1&duration=1h: 429
-[2026-12-11T15:41:14+00:00] scout: feed error dexes/pumpswap/pools?page=1&sort=h24_volume_usd_desc: 429
-[2026-12-11T15:41:53+00:00] scout: wait3 candles error 8tR4eGDX RuntimeError
-[2026-12-11T15:42:24+00:00] scout: wait3 candles error F8qwE875 RuntimeError
-[2026-12-11T15:42:55+00:00] scout: wait3 candles error BbYjj2md RuntimeError
-[2026-12-11T15:42:56+00:00] scout: pass end {"watch": 173, "a_qualify": 25, "a_open": 0, "b_eval": 3, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=115s
 [2026-12-11T15:45:34+00:00] run start (LOG ONLY)
 [2026-12-11T15:46:01+00:00] discovered=44 fresh=41 market_pass=0
 [2026-12-11T15:46:01+00:00] grok daily budget 1/40 used, 0 no-response, $0.0026 (2026-12-11 UTC)
@@ -4998,3 +4990,11 @@
 [2026-12-27T16:41:04+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
 [2026-12-27T16:41:52+00:00] scout: wait3 candles error L9B9aPcf RuntimeError
 [2026-12-27T16:42:39+00:00] scout: pass end {"watch": 312, "a_qualify": 37, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=95s
+[2026-12-27T16:45:50+00:00] run start (LOG ONLY)
+[2026-12-27T16:45:59+00:00] discovered=41 fresh=37 market_pass=0
+[2026-12-27T16:45:59+00:00] grok daily budget 0/40 used, 0 no-response, $0.0000 (2026-12-27 UTC)
+[2026-12-27T16:45:59+00:00] run end {"discovered": 41, "skipped_recent": 4, "no_pair": 0, "market": {"liquidity_low": 2, "missing:liquidity_usd": 1, "pumpfun_bonding_curve": 10, "mcap_too_low": 15, "missing:age_hours": 1, "missing:volume_h1_usd": 3, "too_old": 2, "mcap_too_high": 2, "volume_h1_low": 1}, "rug": {}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 0} elapsed=9s
+[2026-12-27T16:45:59+00:00] second_look: pass end {"queued": 160, "due": 0, "rechecked": 0, "pass": 0, "opened": 0} elapsed=0s
+[2026-12-27T16:45:59+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-27T16:46:48+00:00] scout: wait3 candles error 2tCcEZEB RuntimeError
+[2026-12-27T16:47:29+00:00] scout: pass end {"watch": 311, "a_qualify": 35, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=90s
