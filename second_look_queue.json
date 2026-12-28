@@ -1,439 +1,5 @@
 {
  "entries": {
-  "DYNwm3BCiYjDzouoK78CRKaNL74KEZAzJYaZ7T46of5q": {
-   "mint": "DYNwm3BCiYjDzouoK78CRKaNL74KEZAzJYaZ7T46of5q",
-   "symbol": "qGLOW",
-   "pair": "HdZk63cDj67w2uhMRALfZe3q6sdxtUEgNssQczUDnVfD",
-   "dex": "pumpfun",
-   "rejected_at": "2026-12-23T09:06:01+00:00",
-   "rejected_ts": 1798016761,
-   "stage": "market",
-   "reason": "pumpfun_bonding_curve",
-   "reason_key": "market:pumpfun_bonding_curve",
-   "sources": "token-profiles",
-   "price_usd": 5.509e-06,
-   "mcap_usd": 5509.19,
-   "liquidity_usd": null,
-   "age_hours": 0.26,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T15:14:12+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "pumpfun_bonding_curve"
-    },
-    "48h": {
-     "time": "2026-12-25T14:29:06+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "pumpfun_bonding_curve"
-    }
-   },
-   "done": true
-  },
-  "BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump": {
-   "mint": "BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump",
-   "symbol": "zChat",
-   "pair": "HfauHsYayQbbXc7vKYBdpMRg6QRdYpAXRWfE2sdikura",
-   "dex": "pumpswap",
-   "rejected_at": "2026-12-23T09:06:01+00:00",
-   "rejected_ts": 1798016761,
-   "stage": "market",
-   "reason": "mcap_too_low",
-   "reason_key": "market:mcap_too_low",
-   "sources": "token-profiles",
-   "price_usd": 1.498e-06,
-   "mcap_usd": 1498,
-   "liquidity_usd": 1496.83,
-   "age_hours": 0.32,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T15:14:12+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    },
-    "48h": {
-     "time": "2026-12-25T14:29:06+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    }
-   },
-   "done": true
-  },
-  "4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND": {
-   "mint": "4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND",
-   "symbol": "LMEOW",
-   "pair": "9jh4TC68wqsLhGzgRuKGh2yPvXTfM7qeZc2BgMQZhW21",
-   "dex": "raydium",
-   "rejected_at": "2026-12-23T09:06:01+00:00",
-   "rejected_ts": 1798016761,
-   "stage": "market",
-   "reason": "liquidity_low",
-   "reason_key": "market:liquidity_low",
-   "sources": "token-profiles",
-   "price_usd": 5.994e-07,
-   "mcap_usd": 59947,
-   "liquidity_usd": 18629.96,
-   "age_hours": 3.47,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T15:14:12+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "volume_h1_low"
-    },
-    "48h": {
-     "time": "2026-12-25T14:29:06+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "volume_h1_low"
-    }
-   },
-   "done": true
-  },
-  "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump": {
-   "mint": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
-   "symbol": "BTCC",
-   "pair": "2QvJEMxwDaTLyVP6J4uasriMxT2zJHi4mXqdTMcgJX5c",
-   "dex": "pumpswap",
-   "rejected_at": "2026-12-23T09:11:00+00:00",
-   "rejected_ts": 1798017060,
-   "stage": "rugcheck",
-   "reason": "danger:Creator history of rugged tokens",
-   "reason_key": "rugcheck:danger",
-   "sources": "token-boosts,token-boosts/top",
-   "price_usd": 0.0003637,
-   "mcap_usd": 363761,
-   "liquidity_usd": 38815.2,
-   "age_hours": 5.63,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T15:14:12+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    },
-    "48h": {
-     "time": "2026-12-25T14:29:06+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "mcap_too_low"
-    }
-   },
-   "done": true
-  },
-  "EqFwwkh2aBPo6VPYUGQjwpuYXbU7KJpWv3xztjfCpump": {
-   "mint": "EqFwwkh2aBPo6VPYUGQjwpuYXbU7KJpWv3xztjfCpump",
-   "symbol": "NOBU",
-   "pair": "AEqL9B3C4gXxX3BhugSJbJuQbg9Wjn6cUhDeWmrzfZzr",
-   "dex": "pumpfun",
-   "rejected_at": "2026-12-23T16:29:35+00:00",
-   "rejected_ts": 1798043375,
-   "stage": "market",
-   "reason": "pumpfun_bonding_curve",
-   "reason_key": "market:pumpfun_bonding_curve",
-   "sources": "token-profiles",
-   "price_usd": 9.815e-06,
-   "mcap_usd": 9815.91,
-   "liquidity_usd": null,
-   "age_hours": 0.1,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T20:36:52+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "pumpfun_bonding_curve"
-    },
-    "48h": {
-     "time": "2026-12-25T20:00:53+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "pumpfun_bonding_curve"
-    }
-   },
-   "done": true
-  },
-  "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE": {
-   "mint": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE",
-   "symbol": "CHIPS",
-   "pair": "23jeAqh57mi9Lt2pTqW6CP6ZcdjAJm8dHzjdwjwLcQZU",
-   "dex": "raydium",
-   "rejected_at": "2026-12-23T16:29:35+00:00",
-   "rejected_ts": 1798043375,
-   "stage": "market",
-   "reason": "too_new",
-   "reason_key": "market:too_new",
-   "sources": "token-profiles",
-   "price_usd": 0.000117,
-   "mcap_usd": 117089,
-   "liquidity_usd": 38767.81,
-   "age_hours": 0.84,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T20:41:49+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "mcap_too_low"
-    },
-    "48h": {
-     "time": "2026-12-25T20:00:53+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "mcap_too_low"
-    }
-   },
-   "done": true
-  },
-  "CcuiXwjv1Lm8wDwmwCZaUa3dJRHSGtV1QveasboFpump": {
-   "mint": "CcuiXwjv1Lm8wDwmwCZaUa3dJRHSGtV1QveasboFpump",
-   "symbol": "Witch",
-   "pair": "94RG5oPL8qYQy4mPLRt5bTGBSX5uDNFN4gGrVcuk8ifR",
-   "dex": "pumpswap",
-   "rejected_at": "2026-12-23T16:29:35+00:00",
-   "rejected_ts": 1798043375,
-   "stage": "market",
-   "reason": "liquidity_low",
-   "reason_key": "market:liquidity_low",
-   "sources": "token-profiles",
-   "price_usd": 6.364e-05,
-   "mcap_usd": 63535,
-   "liquidity_usd": 15603.67,
-   "age_hours": 0.47,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T20:41:49+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    },
-    "48h": {
-     "time": "2026-12-25T20:00:53+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    }
-   },
-   "done": true
-  },
-  "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump": {
-   "mint": "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump",
-   "symbol": "NOCLAUDE",
-   "pair": "2f8oMNzs6497PdBJCBmiMcLyWBuv4HdXrSWgQNZNHssy",
-   "dex": "pumpswap",
-   "rejected_at": "2026-12-23T16:29:44+00:00",
-   "rejected_ts": 1798043384,
-   "stage": "grok",
-   "reason": "Huge h6/h1 gains (+219%/+107%) followed by m5 dip signal fading pump. High holder correlation warning outweighs strong buy/sell ratio.",
-   "reason_key": "grok:skip",
-   "sources": "token-boosts,token-boosts/top",
-   "price_usd": 0.0003329,
-   "mcap_usd": 332803,
-   "liquidity_usd": 37369.53,
-   "age_hours": 12.72,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T20:41:49+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "mcap_too_low"
-    },
-    "48h": {
-     "time": "2026-12-25T20:00:53+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    }
-   },
-   "done": true
-  },
-  "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": {
-   "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
-   "symbol": "GRINCH",
-   "pair": "AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd",
-   "dex": "pumpswap",
-   "rejected_at": "2026-12-23T16:29:47+00:00",
-   "rejected_ts": 1798043387,
-   "stage": "rugcheck",
-   "reason": "lp_unlocked",
-   "reason_key": "rugcheck:lp_unlocked",
-   "sources": "token-boosts,token-boosts/top",
-   "price_usd": 0.0003892,
-   "mcap_usd": 388512,
-   "liquidity_usd": 46412.35,
-   "age_hours": 27.98,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T20:41:49+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "volume_h1_low"
-    },
-    "48h": {
-     "time": "2026-12-25T20:00:53+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "mcap_too_low"
-    }
-   },
-   "done": true
-  },
-  "HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump": {
-   "mint": "HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump",
-   "symbol": "ZOLC",
-   "pair": "DWndpLU8KKE3etZNLASysciRfyi2b6nafD1pWv615SXS",
-   "dex": "pumpswap",
-   "rejected_at": "2026-12-23T16:59:46+00:00",
-   "rejected_ts": 1798045186,
-   "stage": "grok",
-   "reason": "Massive 477% h6 / 148% h1 gains with +47% still in m5 point to blow-off top. Extremely fresh token already showing classic exit liquidity pattern.",
-   "reason_key": "grok:skip",
-   "sources": "token-profiles",
-   "price_usd": 0.0003351,
-   "mcap_usd": 335103,
-   "liquidity_usd": 37720.31,
-   "age_hours": 1.01,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T20:41:49+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    },
-    "48h": {
-     "time": "2026-12-25T20:00:53+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    }
-   },
-   "done": true
-  },
-  "y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": {
-   "mint": "y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump",
-   "symbol": "SOLQ",
-   "pair": "GfZzd5JABLAP9ceiMsm9kFZYCb2E3y6ZavYEXpKRbiSW",
-   "dex": "pumpswap",
-   "rejected_at": "2026-12-23T16:59:49+00:00",
-   "rejected_ts": 1798045189,
-   "stage": "rugcheck",
-   "reason": "danger:Top 10 holders high ownership",
-   "reason_key": "rugcheck:danger",
-   "sources": "token-profiles",
-   "price_usd": 0.0001904,
-   "mcap_usd": 190478,
-   "liquidity_usd": 27295.81,
-   "age_hours": 1.08,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T20:41:49+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    },
-    "48h": {
-     "time": "2026-12-25T20:00:53+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    }
-   },
-   "done": true
-  },
-  "7R4eTZV9gAYRgpTuWoDWfF8SAQKVjLYN7payhpwxpump": {
-   "mint": "7R4eTZV9gAYRgpTuWoDWfF8SAQKVjLYN7payhpwxpump",
-   "symbol": "EASTWOOD",
-   "pair": "GY2Y4Hy4cGDr98eP5LA2sza7Kt1hvrUsitCg6zYpx8YY",
-   "dex": "pumpfun",
-   "rejected_at": "2026-12-23T17:04:35+00:00",
-   "rejected_ts": 1798045475,
-   "stage": "market",
-   "reason": "pumpfun_bonding_curve",
-   "reason_key": "market:pumpfun_bonding_curve",
-   "sources": "token-profiles",
-   "price_usd": null,
-   "mcap_usd": null,
-   "liquidity_usd": null,
-   "age_hours": 1.16,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T20:41:49+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "pumpfun_bonding_curve"
-    },
-    "48h": {
-     "time": "2026-12-25T20:00:53+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "pumpfun_bonding_curve"
-    }
-   },
-   "done": true
-  },
-  "AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump": {
-   "mint": "AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump",
-   "symbol": "ZMAS",
-   "pair": "88otMmEFynMYhx5AK7PVVpb37JZbsmfMSxDUAikwmB4R",
-   "dex": "pumpswap",
-   "rejected_at": "2026-12-23T17:04:35+00:00",
-   "rejected_ts": 1798045475,
-   "stage": "market",
-   "reason": "liquidity_low",
-   "reason_key": "market:liquidity_low",
-   "sources": "token-profiles",
-   "price_usd": 9.369e-05,
-   "mcap_usd": 93661,
-   "liquidity_usd": 18976.74,
-   "age_hours": 0.28,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T20:41:49+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    },
-    "48h": {
-     "time": "2026-12-25T20:05:32+00:00",
-     "would_pass": "0",
-     "dead": "1",
-     "result": "missing:volume_h1_usd"
-    }
-   },
-   "done": true
-  },
-  "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": {
-   "mint": "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv",
-   "symbol": "NETCHY",
-   "pair": "Enr437pGbUwnh4ZPjB3A9UmUWkcY6xyBJxtdbq43UpMZ",
-   "dex": "raydium",
-   "rejected_at": "2026-12-23T17:04:35+00:00",
-   "rejected_ts": 1798045475,
-   "stage": "market",
-   "reason": "too_new",
-   "reason_key": "market:too_new",
-   "sources": "token-profiles",
-   "price_usd": 0.0001552,
-   "mcap_usd": 155241,
-   "liquidity_usd": 29597.04,
-   "age_hours": 0.62,
-   "checks": {
-    "24h": {
-     "time": "2026-12-24T20:46:48+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "liquidity_low"
-    },
-    "48h": {
-     "time": "2026-12-25T20:05:32+00:00",
-     "would_pass": "0",
-     "dead": "0",
-     "result": "volume_h1_low"
-    }
-   },
-   "done": true
-  },
   "Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump": {
    "mint": "Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump",
    "symbol": "TRUMPIUS",
@@ -2904,9 +2470,15 @@
      "would_pass": "0",
      "dead": "1",
      "result": "missing:volume_h1_usd"
+    },
+    "48h": {
+     "time": "2026-12-28T17:39:12+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
     }
    },
-   "done": false
+   "done": true
   },
   "2t3BMqjnqYrkYkRePCStGedE5uZpcf44gmmbr1pepump": {
    "mint": "2t3BMqjnqYrkYkRePCStGedE5uZpcf44gmmbr1pepump",
@@ -2929,9 +2501,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "pumpfun_bonding_curve"
+    },
+    "48h": {
+     "time": "2026-12-28T17:39:12+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "pumpfun_bonding_curve"
     }
    },
-   "done": false
+   "done": true
   },
   "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump": {
    "mint": "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump",
@@ -2954,9 +2532,15 @@
      "would_pass": "0",
      "dead": "1",
      "result": "missing:volume_h1_usd"
+    },
+    "48h": {
+     "time": "2026-12-28T17:39:12+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
     }
    },
-   "done": false
+   "done": true
   },
   "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": {
    "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
@@ -2979,9 +2563,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "liquidity_low"
+    },
+    "48h": {
+     "time": "2026-12-28T17:39:12+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "volume_h1_low"
     }
    },
-   "done": false
+   "done": true
   },
   "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": {
    "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
@@ -3004,9 +2594,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "liquidity_low"
+    },
+    "48h": {
+     "time": "2026-12-28T17:39:12+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_low"
     }
    },
-   "done": false
+   "done": true
   },
   "CvUcSSchra9LkFjJTAHr6hLdSF92BhtmQJmE8pAKpump": {
    "mint": "CvUcSSchra9LkFjJTAHr6hLdSF92BhtmQJmE8pAKpump",
@@ -3029,9 +2625,15 @@
      "would_pass": "0",
      "dead": "1",
      "result": "missing:volume_h1_usd"
+    },
+    "48h": {
+     "time": "2026-12-28T17:39:12+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
     }
    },
-   "done": false
+   "done": true
   },
   "28xZEyvhuDAvW867pvrXmASVM2qJL19EybynGMiAETCH": {
    "mint": "28xZEyvhuDAvW867pvrXmASVM2qJL19EybynGMiAETCH",
@@ -3054,9 +2656,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "pumpfun_bonding_curve"
+    },
+    "48h": {
+     "time": "2026-12-28T17:39:12+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "pumpfun_bonding_curve"
     }
    },
-   "done": false
+   "done": true
   },
   "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump": {
    "mint": "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump",
@@ -3079,9 +2687,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "top10"
+    },
+    "48h": {
+     "time": "2026-12-28T17:39:12+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "liquidity_low"
     }
    },
-   "done": false
+   "done": true
   },
   "3sBWZvBCQXgpSL5f6E5Sc1yW7HXvbbNK6RnxJRSppump": {
    "mint": "3sBWZvBCQXgpSL5f6E5Sc1yW7HXvbbNK6RnxJRSppump",
@@ -4179,6 +3793,60 @@
    "age_hours": 6.02,
    "checks": {},
    "done": false
+  },
+  "5Zsd8scpsoaSGymP9i4rF8sMNchW3BL3eaRc2cx4pump": {
+   "mint": "5Zsd8scpsoaSGymP9i4rF8sMNchW3BL3eaRc2cx4pump",
+   "symbol": "SPAWN",
+   "pair": "4AzPSSro3Yyk4hsDHTeSHcZDQvV1trCf1pKrZ35B6aZ9",
+   "dex": "pumpfun",
+   "rejected_at": "2026-12-28T17:39:10+00:00",
+   "rejected_ts": 1798479550,
+   "stage": "market",
+   "reason": "pumpfun_bonding_curve",
+   "reason_key": "market:pumpfun_bonding_curve",
+   "sources": "token-profiles",
+   "price_usd": 5.499e-06,
+   "mcap_usd": 5499.62,
+   "liquidity_usd": null,
+   "age_hours": 0.21,
+   "checks": {},
+   "done": false
+  },
+  "5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump": {
+   "mint": "5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump",
+   "symbol": "BULLY",
+   "pair": "D7wT6fPUeV6s4BTYiNDtZvAj9B2nhEDMUZZKiNLuCnX1",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-28T17:39:10+00:00",
+   "rejected_ts": 1798479550,
+   "stage": "market",
+   "reason": "liquidity_low",
+   "reason_key": "market:liquidity_low",
+   "sources": "token-profiles",
+   "price_usd": 9.828e-05,
+   "mcap_usd": 98282,
+   "liquidity_usd": 19765.74,
+   "age_hours": 0.24,
+   "checks": {},
+   "done": false
+  },
+  "4u9MJv5vURW55hBiZdj2t9Z1dtL3YMLktZ2UJQ9ypump": {
+   "mint": "4u9MJv5vURW55hBiZdj2t9Z1dtL3YMLktZ2UJQ9ypump",
+   "symbol": "MARVIN",
+   "pair": "6DbSc2RVNbmBj7c5gAg7RzDd4vaFYcb12o634mAaViH3",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-28T17:39:10+00:00",
+   "rejected_ts": 1798479550,
+   "stage": "market",
+   "reason": "mcap_too_low",
+   "reason_key": "market:mcap_too_low",
+   "sources": "token-profiles",
+   "price_usd": 2.402e-05,
+   "mcap_usd": 23993,
+   "liquidity_usd": 9140.15,
+   "age_hours": 0.58,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4581,7 +4249,7 @@
    }
   },
   "2026-12-28": {
-   "total": 13,
+   "total": 16,
    "hours": {
     "00": 3,
     "00|market:pumpfun_bonding_curve": 1,
@@ -4590,12 +4258,16 @@
     "07": 3,
     "07|market:pumpfun_bonding_curve": 1,
     "07|market:mcap_too_low": 1,
-    "07|market:volume_h1_low": 1
+    "07|market:volume_h1_low": 1,
+    "17": 3,
+    "17|market:pumpfun_bonding_curve": 1,
+    "17|market:liquidity_low": 1,
+    "17|market:mcap_too_low": 1
    },
    "reasons": {
-    "market:pumpfun_bonding_curve": 2,
-    "market:mcap_too_low": 2,
-    "market:liquidity_low": 1,
+    "market:pumpfun_bonding_curve": 3,
+    "market:mcap_too_low": 3,
+    "market:liquidity_low": 2,
     "rugcheck:lp_unlocked": 2,
     "rugcheck:insiders": 1,
     "grok:skip": 3,
