@@ -3604,7 +3604,14 @@
    "mcap_usd": 175343,
    "liquidity_usd": 35218.71,
    "age_hours": 1.11,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-29T01:25:32+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump": {
@@ -3622,7 +3629,14 @@
    "mcap_usd": 135581,
    "liquidity_usd": 23843.31,
    "age_hours": 1.72,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-29T01:25:32+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": {
@@ -3640,7 +3654,14 @@
    "mcap_usd": 1161066,
    "liquidity_usd": 72714.63,
    "age_hours": 4.81,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-29T01:25:32+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_high"
+    }
+   },
    "done": false
   },
   "8r48DftT1DVSVrCmRDrYdKDV17ssoaWxJP986Nkrpump": {
@@ -4000,6 +4021,24 @@
    "mcap_usd": 1148301,
    "liquidity_usd": 73107.26,
    "age_hours": 3.67,
+   "checks": {},
+   "done": false
+  },
+  "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": {
+   "mint": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
+   "symbol": "SUCHIR",
+   "pair": "54WYfr36oVTX2b2hEmsm8TKSM77ugaeipAHLEZrEXQ89",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-29T01:25:30+00:00",
+   "rejected_ts": 1798507530,
+   "stage": "rugcheck",
+   "reason": "insiders",
+   "reason_key": "rugcheck:insiders",
+   "sources": "token-profiles",
+   "price_usd": 0.0001211,
+   "mcap_usd": 116510,
+   "liquidity_usd": 22423.87,
+   "age_hours": 1.41,
    "checks": {},
    "done": false
   }
@@ -4388,7 +4427,7 @@
    }
   },
   "2026-12-29": {
-   "total": 7,
+   "total": 8,
    "hours": {
     "01": 3,
     "01|market:pumpfun_bonding_curve": 1,
@@ -4399,7 +4438,7 @@
     "market:pumpfun_bonding_curve": 1,
     "market:mcap_too_low": 1,
     "market:liquidity_low": 1,
-    "rugcheck:insiders": 2,
+    "rugcheck:insiders": 3,
     "rugcheck:top10": 1,
     "grok:skip": 1
    }
