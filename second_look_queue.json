@@ -3627,6 +3627,24 @@
    "age_hours": 1.56,
    "checks": {},
    "done": false
+  },
+  "2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": {
+   "mint": "2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump",
+   "symbol": "PNN",
+   "pair": "E4cPVeSHf5c1pbrXuYSHRKrBKybbhyuCSGbEApySz7it",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-30T21:06:25+00:00",
+   "rejected_ts": 1798664785,
+   "stage": "rugcheck",
+   "reason": "lp_unlocked",
+   "reason_key": "rugcheck:lp_unlocked",
+   "sources": "token-profiles",
+   "price_usd": 0.0001673,
+   "mcap_usd": 167173,
+   "liquidity_usd": 27124.3,
+   "age_hours": 2.18,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4006,7 +4024,7 @@
    }
   },
   "2026-12-30": {
-   "total": 20,
+   "total": 21,
    "hours": {
     "02": 3,
     "02|market:pumpfun_bonding_curve": 1,
@@ -4037,7 +4055,7 @@
     "market:mcap_too_low": 6,
     "market:liquidity_low": 3,
     "rugcheck:top10": 2,
-    "rugcheck:lp_unlocked": 1,
+    "rugcheck:lp_unlocked": 2,
     "market:sells_ge_buys_h1": 2
    }
   }
