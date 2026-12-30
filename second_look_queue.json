@@ -3749,6 +3749,24 @@
    "age_hours": 1.7,
    "checks": {},
    "done": false
+  },
+  "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump": {
+   "mint": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
+   "symbol": "SHLEG",
+   "pair": "6H3ChU2sQR5Tiks9LAvVogrtGPaYEhnS54BNAFbZ2qEU",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-30T10:13:22+00:00",
+   "rejected_ts": 1798625602,
+   "stage": "market",
+   "reason": "liquidity_low",
+   "reason_key": "market:liquidity_low",
+   "sources": "token-profiles",
+   "price_usd": 6.618e-05,
+   "mcap_usd": 63045,
+   "liquidity_usd": 15749.04,
+   "age_hours": 450.04,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -4128,7 +4146,7 @@
    }
   },
   "2026-12-30": {
-   "total": 12,
+   "total": 13,
    "hours": {
     "02": 3,
     "02|market:pumpfun_bonding_curve": 1,
@@ -4141,14 +4159,15 @@
     "09": 2,
     "09|market:mcap_too_low": 1,
     "09|market:pumpfun_bonding_curve": 1,
-    "10": 2,
+    "10": 3,
     "10|market:mcap_too_low": 1,
-    "10|market:pumpfun_bonding_curve": 1
+    "10|market:pumpfun_bonding_curve": 1,
+    "10|market:liquidity_low": 1
    },
    "reasons": {
     "market:pumpfun_bonding_curve": 4,
     "market:mcap_too_low": 4,
-    "market:liquidity_low": 1,
+    "market:liquidity_low": 2,
     "rugcheck:top10": 1,
     "rugcheck:lp_unlocked": 1,
     "market:sells_ge_buys_h1": 1
