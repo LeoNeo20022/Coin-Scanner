@@ -3149,7 +3149,14 @@
    "mcap_usd": 54452,
    "liquidity_usd": 19209.65,
    "age_hours": 0.71,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-30T02:55:53+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "liquidity_low"
+    }
+   },
    "done": false
   },
   "CN7oLbk8j6ANdbZ2yoTC9w2BPU74r11jhkZimka6DtUQ": {
@@ -3167,7 +3174,14 @@
    "mcap_usd": 99165,
    "liquidity_usd": 24570.07,
    "age_hours": 9.92,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-30T02:55:53+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump": {
@@ -3185,7 +3199,14 @@
    "mcap_usd": 113764,
    "liquidity_usd": 28698.3,
    "age_hours": 2.57,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-30T02:55:53+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "volume_h1_low"
+    }
+   },
    "done": false
   },
   "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump": {
@@ -3203,7 +3224,14 @@
    "mcap_usd": 153980,
    "liquidity_usd": 25446.62,
    "age_hours": 2.33,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-30T02:55:53+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": {
@@ -3221,7 +3249,14 @@
    "mcap_usd": 1148301,
    "liquidity_usd": 73107.26,
    "age_hours": 3.67,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-30T02:55:53+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": {
@@ -3239,7 +3274,14 @@
    "mcap_usd": 116510,
    "liquidity_usd": 22423.87,
    "age_hours": 1.41,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2026-12-30T02:55:53+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "717ydTUNUsCTjksiLBdFS7G28ibtx2QqdcKSNUsJpump": {
