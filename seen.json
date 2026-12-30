@@ -1930,8 +1930,8 @@
  "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": {
   "judged": 1798363905.6877222,
   "symbol": "TESTNET",
-  "market_logged": 1798665982.453775,
-  "market_reason": "mcap_too_low"
+  "market_logged": 1798671730.6571505,
+  "market_reason": "liquidity_low"
  },
  "3r5cMYNqs4HxMC8XtuTnh6TxcCEMgiREtLF2GQ8mpump": {
   "market_logged": 1798363905.6877222,
@@ -3585,8 +3585,8 @@
   "market_reason": "liquidity_low"
  },
  "6NgUd7opb4QWCvegBrCFkoiiEdGwqYCscvtpujJNpump": {
-  "market_logged": 1798671130.9283767,
-  "market_reason": "liquidity_low"
+  "market_logged": 1798671730.6571505,
+  "market_reason": "mcap_too_low"
  },
  "EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump": {
   "market_logged": 1798671130.9283767,
@@ -3609,8 +3609,8 @@
   "market_reason": "pumpfun_bonding_curve"
  },
  "9wmeF2dgsJWAUUGbpc66Z6JHmFyCArWanvCtfDYpump": {
-  "market_logged": 1798671130.9283767,
-  "market_reason": "too_new"
+  "market_logged": 1798671730.6571505,
+  "market_reason": "liquidity_low"
  },
  "7kQZNBEWpcs3BWBKZ75qxMxgAGKn6k3mb21T42Cypump": {
   "market_logged": 1798671130.9283767,
@@ -3647,5 +3647,9 @@
  "CTMV7yXV1mpucM7svPEtmVFBB8g6hqHGVPczmbYrj9Jb": {
   "market_logged": 1798671130.9283767,
   "market_reason": "too_old"
+ },
+ "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": {
+  "market_logged": 1798671730.6571505,
+  "market_reason": "sells_ge_buys_h1"
  }
 }
