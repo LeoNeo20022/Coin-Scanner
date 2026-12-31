@@ -1,12 +1,3 @@
-[2026-12-18T08:53:25+00:00] second_look: 48h Achi 7vyEg5W8… (rejected rugcheck:lp_unlocked) -> fail: top10
-[2026-12-18T08:53:25+00:00] second_look: 48h wifmas 8FL7YmzA… (rejected rugcheck:top10) -> fail: mcap_too_low [dead: price_-90%]
-[2026-12-18T08:53:25+00:00] second_look: 48h DMR 63hc4n3M… (rejected rugcheck:lp_unlocked) -> fail: volume_h1_low
-[2026-12-18T08:53:25+00:00] second_look: pass end {"queued": 82, "due": 6, "rechecked": 6, "pass": 0, "opened": 0} elapsed=4s
-[2026-12-18T08:53:25+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
-[2026-12-18T08:53:26+00:00] scout: paper: [pool/tp50_sl30] AgenX closed take_profit +4.66 after fees
-[2026-12-18T08:53:26+00:00] scout: paper: [pool/target5] AgenX closed take_profit +4.66 after fees
-[2026-12-18T08:53:26+00:00] scout: paper: [pool/hold] AgenX closed stop_loss +2.22 after fees
-[2026-12-18T08:54:13+00:00] scout: wait3 candles error 7yV9JzdV RuntimeError
 [2026-12-18T08:54:58+00:00] scout: pass end {"watch": 318, "a_qualify": 37, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=93s
 [2026-12-18T08:58:09+00:00] run start (LOG ONLY)
 [2026-12-18T08:58:19+00:00] discovered=40 fresh=38 market_pass=0
@@ -4998,3 +4989,12 @@
 [2026-12-31T18:12:46+00:00] second_look: pass end {"queued": 126, "due": 10, "rechecked": 8, "pass": 0, "opened": 0} elapsed=2s
 [2026-12-31T18:12:46+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
 [2026-12-31T18:14:10+00:00] scout: pass end {"watch": 294, "a_qualify": 56, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=84s
+[2026-12-31T18:17:32+00:00] run start (LOG ONLY)
+[2026-12-31T18:17:41+00:00] discovered=49 fresh=47 market_pass=2
+[2026-12-31T18:17:41+00:00] grok daily budget 0/40 used, 0 no-response, $0.0000 (2026-12-31 UTC)
+[2026-12-31T18:17:45+00:00] run end {"discovered": 49, "skipped_recent": 2, "no_pair": 2, "market": {"mcap_too_low": 20, "pumpfun_bonding_curve": 8, "liquidity_low": 4, "too_old": 7, "missing:liquidity_usd": 1, "volume_h1_low": 1, "sells_ge_buys_h1": 1, "mcap_too_high": 1}, "rug": {"insiders": 1, "top10": 1}, "grok": 0, "BUY": 0, "SKIP": 0, "deferred": 0, "deferred_budget": 0, "fallback": 0, "second_look_queued": 2} elapsed=13s
+[2026-12-31T18:17:47+00:00] second_look: 48h 2028 DomJ37bn… (rejected market:too_new) -> fail: mcap_too_low
+[2026-12-31T18:17:47+00:00] second_look: 48h ZEC BWrLS6oL… (rejected grok:skip) -> fail: liquidity_low
+[2026-12-31T18:17:47+00:00] second_look: pass end {"queued": 128, "due": 2, "rechecked": 2, "pass": 0, "opened": 0} elapsed=2s
+[2026-12-31T18:17:47+00:00] launch: pass end {"inbox": 0, "eligible": 0, "market_fail": 0, "rugchecked": 0, "token_fail": 0, "opened": 0, "skipped_cap": 0} today buys 0/24 elapsed=0s
+[2026-12-31T18:19:02+00:00] scout: pass end {"watch": 297, "a_qualify": 54, "a_open": 0, "b_eval": 6, "b_signal": 0, "b_open": 0, "fail": {}} elapsed=75s

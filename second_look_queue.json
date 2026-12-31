@@ -2377,9 +2377,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "danger:Creator history of rugged tokens"
+    },
+    "48h": {
+     "time": "2026-12-31T18:17:47+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_low"
     }
    },
-   "done": false
+   "done": true
   },
   "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": {
    "mint": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
@@ -2402,9 +2408,15 @@
      "would_pass": "0",
      "dead": "0",
      "result": "volume_h1_low"
+    },
+    "48h": {
+     "time": "2026-12-31T18:17:47+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "liquidity_low"
     }
    },
-   "done": false
+   "done": true
   },
   "HCeT45qzi4XTgH22jJQg7Xobg9QG1nAX2WL9kCQqiMga": {
    "mint": "HCeT45qzi4XTgH22jJQg7Xobg9QG1nAX2WL9kCQqiMga",
@@ -3409,6 +3421,42 @@
    "age_hours": 2.14,
    "checks": {},
    "done": false
+  },
+  "4fYsVrTny8UvQxo29W8phB4Rzv6JMpQfyJfqjZmMpump": {
+   "mint": "4fYsVrTny8UvQxo29W8phB4Rzv6JMpQfyJfqjZmMpump",
+   "symbol": "shitpissass",
+   "pair": "2PzThowkoc3kP5nYMDKdfuQ3E6p5tCHt5n65u3cNQnpY",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-31T18:17:43+00:00",
+   "rejected_ts": 1798741063,
+   "stage": "rugcheck",
+   "reason": "insiders",
+   "reason_key": "rugcheck:insiders",
+   "sources": "token-profiles",
+   "price_usd": 0.0001297,
+   "mcap_usd": 129762,
+   "liquidity_usd": 22809.72,
+   "age_hours": 1.33,
+   "checks": {},
+   "done": false
+  },
+  "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump": {
+   "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
+   "symbol": "ZMASK",
+   "pair": "5FLPhfFhbntbwgzbhBfz2DbiWXvZtatxNRsAmHVCGKsu",
+   "dex": "pumpswap",
+   "rejected_at": "2026-12-31T18:17:45+00:00",
+   "rejected_ts": 1798741065,
+   "stage": "rugcheck",
+   "reason": "top10",
+   "reason_key": "rugcheck:top10",
+   "sources": "token-boosts,token-boosts/top",
+   "price_usd": 9.289e-05,
+   "mcap_usd": 89597,
+   "liquidity_usd": 27000.83,
+   "age_hours": 27.68,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -3791,7 +3839,7 @@
    }
   },
   "2026-12-31": {
-   "total": 14,
+   "total": 16,
    "hours": {
     "03": 3,
     "03|market:mcap_too_low": 1,
@@ -3816,7 +3864,8 @@
     "market:sells_ge_buys_h1": 1,
     "market:liquidity_low": 3,
     "rugcheck:lp_unlocked": 1,
-    "rugcheck:top10": 1
+    "rugcheck:top10": 2,
+    "rugcheck:insiders": 1
    }
   }
  }
