@@ -93,10 +93,6 @@
   "market_logged": 1798302740.0211127,
   "market_reason": "too_old"
  },
- "5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX": {
-  "market_logged": 1798229727.8466356,
-  "market_reason": "mcap_too_low"
- },
  "AQquBdiAy8511uX5dgrAt2nU94917zhBTEoFywz5pump": {
   "market_logged": 1798230028.0061057,
   "market_reason": "mcap_too_low"
@@ -3461,8 +3457,8 @@
   "market_reason": "mcap_too_low"
  },
  "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe": {
-  "market_logged": 1798834077.9762764,
-  "market_reason": "liquidity_low"
+  "market_logged": 1798834677.7843013,
+  "market_reason": "sells_ge_buys_h1"
  },
  "9nVufKHUgpCs1WTEXchgfAAKuNHSPsvRgeARvZ21pump": {
   "market_logged": 1798805674.612779,
@@ -3634,7 +3630,9 @@
  },
  "6v5tQ1GXJ7gB9zBzMRpsHnTcYDw6b3sFTnSWZGm6pump": {
   "market_logged": 1798833478.1560264,
-  "market_reason": "liquidity_low"
+  "market_reason": "liquidity_low",
+  "judged": 1798834677.7843013,
+  "symbol": "NEMOTRON"
  },
  "4yMeyarBkne8wN3CNbb4GWGXQx1gk3yGKNDb5D3pump": {
   "market_logged": 1798833177.432631,
@@ -3725,7 +3723,15 @@
   "market_reason": "pumpfun_bonding_curve"
  },
  "3FKKtAfaMnzbdkXF2JKUzD8tmtwX9UAbMCisb8Hopump": {
-  "market_logged": 1798834378.3227546,
-  "market_reason": "liquidity_low"
+  "market_logged": 1798834677.7843013,
+  "market_reason": "mcap_too_low"
+ },
+ "DZit8zoefFmjCLCQoCK1PW9P9NxsxRi2PchHAL1ipump": {
+  "market_logged": 1798834677.7843013,
+  "market_reason": "pumpfun_bonding_curve"
+ },
+ "CEWQUzGFyt1Whfdm51eRzeqGZqBRy1DfqpN8iXJ3pump": {
+  "market_logged": 1798834677.7843013,
+  "market_reason": "pumpfun_bonding_curve"
  }
 }
