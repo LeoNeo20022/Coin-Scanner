@@ -3245,6 +3245,24 @@
    "age_hours": 5.26,
    "checks": {},
    "done": false
+  },
+  "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump": {
+   "mint": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump",
+   "symbol": "FARTYBIRD",
+   "pair": "E1ppz2gQW7iy2BSuanEnvmFPuE4GkVH1VmqFkRmRBqLQ",
+   "dex": "pumpswap",
+   "rejected_at": "2027-01-01T12:29:39+00:00",
+   "rejected_ts": 1798806579,
+   "stage": "rugcheck",
+   "reason": "insiders",
+   "reason_key": "rugcheck:insiders",
+   "sources": "token-profiles",
+   "price_usd": 0.0002527,
+   "mcap_usd": 252758,
+   "liquidity_usd": 32804.42,
+   "age_hours": 1.06,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -3613,7 +3631,7 @@
    }
   },
   "2027-01-01": {
-   "total": 12,
+   "total": 13,
    "hours": {
     "00": 3,
     "00|market:pumpfun_bonding_curve": 1,
@@ -3637,7 +3655,8 @@
     "market:volume_h1_low": 1,
     "market:too_new": 2,
     "market:liquidity_low": 1,
-    "rugcheck:top10": 1
+    "rugcheck:top10": 1,
+    "rugcheck:insiders": 1
    }
   }
  }
