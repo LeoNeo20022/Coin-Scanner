@@ -3293,6 +3293,24 @@
    "age_hours": 1.12,
    "checks": {},
    "done": false
+  },
+  "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump": {
+   "mint": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
+   "symbol": "Mogwarts",
+   "pair": "9pvDYju3ytb24MX14z8YC8GGsbw1fiuFLxXhGLbWMgtq",
+   "dex": "pumpswap",
+   "rejected_at": "2027-01-01T04:24:05+00:00",
+   "rejected_ts": 1798777445,
+   "stage": "market",
+   "reason": "too_new",
+   "reason_key": "market:too_new",
+   "sources": "token-profiles",
+   "price_usd": 0.0001374,
+   "mcap_usd": 137466,
+   "liquidity_usd": 24114.14,
+   "age_hours": 0.66,
+   "checks": {},
+   "done": false
   }
  },
  "days": {
@@ -3661,7 +3679,7 @@
    }
   },
   "2027-01-01": {
-   "total": 7,
+   "total": 8,
    "hours": {
     "00": 3,
     "00|market:pumpfun_bonding_curve": 1,
@@ -3670,14 +3688,16 @@
     "03": 2,
     "03|market:pumpfun_bonding_curve": 1,
     "03|market:mcap_too_low": 1,
-    "04": 2,
+    "04": 3,
     "04|market:pumpfun_bonding_curve": 1,
-    "04|market:mcap_too_low": 1
+    "04|market:mcap_too_low": 1,
+    "04|market:too_new": 1
    },
    "reasons": {
     "market:pumpfun_bonding_curve": 3,
     "market:mcap_too_low": 3,
-    "market:volume_h1_low": 1
+    "market:volume_h1_low": 1,
+    "market:too_new": 1
    }
   }
  }
