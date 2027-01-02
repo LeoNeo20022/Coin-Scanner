@@ -2666,7 +2666,14 @@
    "mcap_usd": 60086,
    "liquidity_usd": 15421.14,
    "age_hours": 0.92,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2027-01-02T01:06:54+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "missing:volume_h1_usd"
+    }
+   },
    "done": false
   },
   "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg": {
@@ -2684,7 +2691,14 @@
    "mcap_usd": 69369,
    "liquidity_usd": 23579.25,
    "age_hours": 3.54,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2027-01-02T01:06:54+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_low"
+    }
+   },
    "done": false
   },
   "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": {
@@ -2702,7 +2716,14 @@
    "mcap_usd": 779040,
    "liquidity_usd": 67744.44,
    "age_hours": 8.48,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2027-01-02T01:06:54+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "sells_ge_buys_h1"
+    }
+   },
    "done": false
   },
   "Cpsy35463s3HpmcYMriPGZkvwnBo4iLMVHWgZ8QWpump": {
@@ -2720,7 +2741,14 @@
    "mcap_usd": 13852.93,
    "liquidity_usd": null,
    "age_hours": 0.21,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2027-01-02T01:06:54+00:00",
+     "would_pass": "0",
+     "dead": "1",
+     "result": "pumpfun_bonding_curve"
+    }
+   },
    "done": false
   },
   "HdQxq66QZccLEv5rzfFzGFVLzfd2nqbrXUJ5DWZmpump": {
@@ -2738,7 +2766,14 @@
    "mcap_usd": 1541,
    "liquidity_usd": 1497.92,
    "age_hours": 0.15,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2027-01-02T01:06:54+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "mcap_too_low"
+    }
+   },
    "done": false
   },
   "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump": {
@@ -2756,7 +2791,14 @@
    "mcap_usd": 121883,
    "liquidity_usd": 31721.71,
    "age_hours": 18.31,
-   "checks": {},
+   "checks": {
+    "24h": {
+     "time": "2027-01-02T01:06:54+00:00",
+     "would_pass": "0",
+     "dead": "0",
+     "result": "volume_h1_low"
+    }
+   },
    "done": false
   },
   "3NVkafoTzpH5SU6WUM4ePzYcbdpf7dcS4HV3zbm2pump": {
